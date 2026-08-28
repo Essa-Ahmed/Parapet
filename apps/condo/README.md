@@ -1,4 +1,4 @@
-Condo development guide
+Parapet development guide
 =====
 
 * [Quick start](./docs/quick-start.md)
@@ -13,7 +13,7 @@ Condo development guide
 
 Sometimes, in your custom forks you need to add or override translations, for this you should write custom translations in `lang/<locale>/<locale>.custom.json`
 
-These translations then can be used just as regular translations in condo
+These translations then can be used just as regular translations in Parapet
 
 `lang/en/en.custom.json`
 ```json
@@ -31,4 +31,4 @@ console.log(TestCustomTranslation) // Test
 
 Translations inside the custom translations file **will overwrite** other translations.
 
-Best practice is to start your custom translation with prefix `custom`, that way it is guaranteed that these translations will not collide with translations in condo
+Best practice is to start your custom translation with prefix `custom`, that way it is guaranteed that these translations will not collide with translations in Parapet

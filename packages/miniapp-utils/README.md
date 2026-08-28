@@ -2,7 +2,7 @@
 [npm-pkg-link]: https://www.npmjs.com/package/@open-condo/miniapp-utils
 
 # `@open-condo/miniapp-utils` [![NPM][npm-badge-link]][npm-pkg-link]
-> A set of helper functions / components / hooks used to build new condo apps fast. \
+> A set of helper functions / components / hooks used to build new Parapet apps fast. \
 > \
 > The purpose of this package is to take away from you the tedious code
 > to set up and maintain common miniapp patterns, leaving your focus solely on the domain logic

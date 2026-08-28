@@ -1,4 +1,4 @@
-name: Condo CI
+name: Parapet CI
 
 on:
   push:
@@ -359,16 +359,16 @@ jobs:
           pip install Django psycopg2-binary
           npm i -g turbo
           yarn --no-immutable
-      - name: Build condo dependencies
+      - name: Build Parapet dependencies
         run: |
           yarn workspace @app/condo build:deps
-      - name: Prepare local condo environment
+      - name: Prepare local Parapet environment
         run: |
           node bin/prepare.js -f condo
-      - name: Build condo itself
+      - name: Build Parapet itself
         run: |
           yarn workspace @app/condo build
-      - name: Start condo app
+      - name: Start Parapet app
         run: |
           yarn workspace @app/condo start & node bin/wait-apps-apis.js -f condo
 
@@ -398,7 +398,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -425,7 +425,7 @@ jobs:
           GH_REF_NAME: ${{ github.event.pull_request.head.ref || github.ref_name }}
 
   generate-condo-test-shards:
-    name: Generate Condo test shards
+    name: Generate Parapet test shards
     needs: authorize
     runs-on: ubuntu-22.04
     outputs:
@@ -441,7 +441,7 @@ jobs:
           echo "total=$SHARD_TOTAL" >> "$GITHUB_OUTPUT"
 
   run-condo-tests:
-    name: Condo Tests
+    name: Parapet Tests
     needs:
       - authorize
       - build-image
@@ -484,7 +484,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           mkdir test_logs
           chmod -R a+rw ./test_logs
@@ -552,7 +552,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -604,7 +604,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -656,7 +656,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -708,7 +708,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -760,7 +760,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -862,7 +862,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -914,7 +914,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
@@ -995,7 +995,7 @@ jobs:
       - name: Setup Redis db
         run: |
           ${{ env.REDIS_RUN_COMMAND }}
-      - name: Run condo container with daemon
+      - name: Run Parapet container with daemon
         run: |
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps

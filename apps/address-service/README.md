@@ -52,7 +52,7 @@ DOCKER_COMPOSE_COOKIE_SECRET=random
 DOCKER_COMPOSE_SERVER_URL=http://localhost:3003
 
 # for OIDC auth (login into admin interface)
-OIDC_CONFIG='{"serverUrl":"insert condo url", "clientId":"<insert client id>", "clientSecret":"<insert secret>"}'
+OIDC_CONFIG='{"serverUrl":"insert parapet url", "clientId":"<insert client id>", "clientSecret":"<insert secret>"}'
 
 # Config for dadata suggestions api
 DADATA_SUGGESTIONS='{"url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs", "token": "<insert your token>"}'

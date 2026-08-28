@@ -1,11 +1,13 @@
 import React, { createContext, useContext, useState, useCallback, ReactNode } from 'react'
 
+import { CHAT_WITH_CONDO_FLOW_TYPE } from '@condo/domains/ai/constants'
 import { LocalStorageManager } from '@condo/domains/common/utils/localStorageManager'
 
 interface AIContextType {
     isAIOverlayOpen: boolean
     aiOverlayWidth: number
-    openAIOverlay: () => void
+    activeFlowType: string
+    openAIOverlay: (flowType?: string) => void
     closeAIOverlay: () => void
     setAIOverlayWidth: (width: number) => void
 }
@@ -24,6 +26,7 @@ export const AIProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
     const storage = new LocalStorageManager<number>()
     
     const [isAIOverlayOpen, setIsAIOverlayOpen] = useState(false)
+    const [activeFlowType, setActiveFlowType] = useState<string>(CHAT_WITH_CONDO_FLOW_TYPE)
     const [aiOverlayWidth, setAIOverlayWidthState] = useState(() => {
         return storage.getItem('ai-assistant-overlay-width') || 300
     })
@@ -33,11 +36,14 @@ export const AIProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
         storage.setItem('ai-assistant-overlay-width', width)
     }
 
-    const openAIOverlay = useCallback(() => setIsAIOverlayOpen(true), [])
+    const openAIOverlay = useCallback((flowType: string = CHAT_WITH_CONDO_FLOW_TYPE) => {
+        setActiveFlowType(flowType)
+        setIsAIOverlayOpen(true)
+    }, [])
     const closeAIOverlay = useCallback(() => setIsAIOverlayOpen(false), [])
 
     return (
-        <AIContext.Provider value={{ isAIOverlayOpen, aiOverlayWidth, openAIOverlay, closeAIOverlay, setAIOverlayWidth }}>
+        <AIContext.Provider value={{ isAIOverlayOpen, aiOverlayWidth, activeFlowType, openAIOverlay, closeAIOverlay, setAIOverlayWidth }}>
             {children}
         </AIContext.Provider>
     )

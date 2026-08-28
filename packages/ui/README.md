@@ -2,7 +2,7 @@
 [npm-pkg-link]: https://www.npmjs.com/package/@open-condo/ui
 
 # `@open-condo/ui` [![NPM][npm-badge-link]][npm-pkg-link]
-> A set of React UI components for developing applications inside the condo ecosystem
+> A set of React UI components for developing applications inside the Parapet ecosystem
 
 ## Table of contents
 [Installation](#installation)\

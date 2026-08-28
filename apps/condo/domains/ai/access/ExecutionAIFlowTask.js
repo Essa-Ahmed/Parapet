@@ -6,7 +6,8 @@ const conf = require('@open-condo/config')
 const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
 const { getById } = require('@open-condo/keystone/schema')
 
-const { TASK_STATUSES } = require('@condo/domains/ai/constants')
+const { TASK_STATUSES, ASSISTANT_FLOW_TYPE } = require('@condo/domains/ai/constants')
+const { STAFF } = require('@condo/domains/user/constants/common')
 
 
 async function canReadExecutionAIFlowTasks ({ authentication: { item: user } }) {
@@ -27,6 +28,13 @@ async function canManageExecutionAIFlowTasks ({ authentication: { item: user }, 
     if (user.isAdmin) return true
 
     if (operation === 'create') {
+        // NOTE: defense-in-depth for write-capable flows -- the real authorization boundary for
+        // what a flow's tools can do is enforced per-tool-call via execGqlAsUser against the
+        // normal access/*.js rules (see AnthropicToolCallingAdapter's tools), but gating flow-task
+        // creation itself to STAFF here means a resident can't even start an assistant run that's
+        // meant to act on staff-only data, rather than relying solely on every tool getting it right.
+        if (originalInput?.flowType === ASSISTANT_FLOW_TYPE && user.type !== STAFF) return false
+
         return originalInput?.user?.connect?.id === user.id
     } else if (operation === 'update') {
         const task = await getById('ExecutionAIFlowTask', itemId)

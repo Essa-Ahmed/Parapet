@@ -1,6 +1,6 @@
-# CONDO
+# PARAPET
 
-[Condo](https://github.com/open-condo-software/condo) is an Open Source property management SaaS 
+[Parapet](https://github.com/open-condo-software/condo) is an Open Source property management SaaS 
 that allows users to manage tickets, resident contacts, properties, 
 payment tracking, create invoices, and oversee a service marketplace, 
 all while offering an extension system for mini-apps, 
@@ -83,7 +83,7 @@ pip install Django psycopg2-binary
 
 ### 4. Building `@open-condo` dependencies
 
-Condo depends on several packages located in `./packages` directory, 
+Parapet depends on several packages located in `./packages` directory, 
 so it is required to build them before launching the main application. 
 You can do it using this command:
 

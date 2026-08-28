@@ -1,6 +1,6 @@
 # @open-condo/messaging
 
-Real-time messaging package for the condo platform. Delivers entity change notifications to browser clients over WebSocket (NATS).
+Real-time messaging package for the Parapet platform. Delivers entity change notifications to browser clients over WebSocket (NATS).
 
 ## Channels
 

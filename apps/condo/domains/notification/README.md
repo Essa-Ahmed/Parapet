@@ -92,7 +92,7 @@ Inline CID images can be passed via `meta.inlineAttachments` (Mailgun uses `inli
 Required: `api_url`, `token`, `from`.
 
 ```bash
-EMAIL_API_CONFIG='{"api_url":"https://api.mailgun.net/v3/<domain>/messages","token":"<api-key>","from":"Condo <noreply@example.com>","useTags":true,"useAttachingData":true}'
+EMAIL_API_CONFIG='{"api_url":"https://api.mailgun.net/v3/<domain>/messages","token":"<api-key>","from":"Parapet <noreply@example.com>","useTags":true,"useAttachingData":true}'
 ```
 
 ## Unisender Go
@@ -105,7 +105,7 @@ Pick `api_url` for the data center where the account is registered (for example 
 Wrong data center typically returns API error code `114` (“User with id … not found”).
 
 ```bash
-EMAIL_API_CONFIG='{"type":"unisendergo","api_url":"https://go1.unisender.ru/ru/transactional/api/v1","token":"<api-key>","from":"Condo <noreply@example.com>","useTags":true,"useAttachingData":true}'
+EMAIL_API_CONFIG='{"type":"unisendergo","api_url":"https://go1.unisender.ru/ru/transactional/api/v1","token":"<api-key>","from":"Parapet <noreply@example.com>","useTags":true,"useAttachingData":true}'
 ```
 
 - `token` — Unisender Go API key (`X-API-KEY`)
@@ -123,7 +123,7 @@ Uses Sendsay transactional API via `issue.send` with `group: "personal"`.
 Required: `type`, `api_url`, `login`, `passwd`, `from`.
 
 ```bash
-EMAIL_API_CONFIG='{"type":"sendsay","api_url":"https://api.sendsay.ru/general/api/v100/json","login":"<login>","sublogin":"<sublogin>","passwd":"<password>","from":"Condo <noreply@example.com>","useTags":true,"useAttachingData":true}'
+EMAIL_API_CONFIG='{"type":"sendsay","api_url":"https://api.sendsay.ru/general/api/v100/json","login":"<login>","sublogin":"<sublogin>","passwd":"<password>","from":"Parapet <noreply@example.com>","useTags":true,"useAttachingData":true}'
 ```
 
 - `api_url` — JSON endpoint base (`.../json`); account login is appended automatically as `.../json/<login>`

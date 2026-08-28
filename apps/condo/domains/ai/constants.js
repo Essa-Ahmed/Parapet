@@ -8,6 +8,7 @@ const TASK_STATUSES = {
 const FLOW_ADAPTERS = {
     FLOWISE: 'flowise',
     N8N: 'n8n',
+    ANTHROPIC_TOOL_CALLING: 'anthropic-tool-calling',
 }
 
 const EVENT_TYPES = {
@@ -35,6 +36,7 @@ const NEWS_REWRITE_TEXT_FLOW_TYPE = 'news_rewrite_text_flow'
 const INCIDENT_REWRITE_TEXT_FOR_RESIDENT_FLOW_TYPE = 'incident_rewrite_text_for_resident_flow'
 const GENERATE_NEWS_BY_INCIDENT_FLOW_TYPE = 'generate_news_by_incident_flow'
 const CHAT_WITH_CONDO_FLOW_TYPE = 'chat-with-condo'
+const ASSISTANT_FLOW_TYPE = 'assistant_flow'
 
 // Attachment constants
 const EXECUTION_AI_FLOW_TASK_FILE_MODEL_NAME = 'ExecutionAIFlowTaskFile'
@@ -64,6 +66,7 @@ const FLOW_TYPES = {
     INCIDENT_REWRITE_TEXT_FOR_RESIDENT: INCIDENT_REWRITE_TEXT_FOR_RESIDENT_FLOW_TYPE,
     GENERATE_NEWS_BY_INCIDENT: GENERATE_NEWS_BY_INCIDENT_FLOW_TYPE,
     CHAT_WITH_CONDO: CHAT_WITH_CONDO_FLOW_TYPE,
+    ASSISTANT: ASSISTANT_FLOW_TYPE,
 }
 const FLOW_TYPES_LIST = Object.values(FLOW_TYPES)
 
@@ -255,6 +258,33 @@ const FLOW_META_SCHEMAS = {
             additionalProperties: true,
         },
     },
+    [FLOW_TYPES.ASSISTANT]: {
+        input: {
+            type: 'object',
+            properties: {
+                userInput: { type: 'string' },
+                userData: {
+                    type: 'object',
+                    additionalProperties: true,
+                    properties: {
+                        userId: { type: 'string' },
+                        organizationId: { type: 'string' },
+                    },
+                    required: ['userId', 'organizationId'],
+                },
+            },
+            required: ['userInput', 'userData'],
+            additionalProperties: true,
+        },
+        output: {
+            type: 'object',
+            properties: {
+                answer: { type: 'string' },
+            },
+            required: ['answer'],
+            additionalProperties: true,
+        },
+    },
     [CUSTOM_FLOW_TYPE]: {
         // Data for custom flows is only checked to ensure that it is an object
         input: {
@@ -298,6 +328,7 @@ module.exports = {
     CUSTOM_FLOW_TYPE,
     FLOW_ADAPTERS,
     CHAT_WITH_CONDO_FLOW_TYPE,
+    ASSISTANT_FLOW_TYPE,
     FLOW_TOKEN_SCOPES,
     EXECUTION_AI_FLOW_TASK_FILE_MODEL_NAME,
     CHAT_WITH_CONDO_MAX_ATTACHMENTS,

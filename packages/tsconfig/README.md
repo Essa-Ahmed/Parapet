@@ -3,7 +3,7 @@
 
 # `@open-condo/tsconfig` [![NPM][npm-badge-link]][npm-pkg-link]
 
-> A set of frequently used tsconfig.json for various typescript applications within the condo ecosystem.
+> A set of frequently used tsconfig.json for various typescript applications within the Parapet ecosystem.
 
 ## Table of contents
 [Installation](#installation)\

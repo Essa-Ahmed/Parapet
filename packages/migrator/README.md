@@ -2,7 +2,7 @@
 [npm-pkg-link]: https://www.npmjs.com/package/@open-condo/migrator
 
 # `@open-condo/migrator` [![NPM][npm-badge-link]][npm-pkg-link]
-> CLI util to run code and infrastructure migrations for condo-based applications.
+> CLI util to run code and infrastructure migrations for Parapet-based applications.
 > 
 > **NOTE**: The documentation below describes how to use these package, 
 > but does not describe which migrations you need to run and why. 

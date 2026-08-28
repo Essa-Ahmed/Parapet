@@ -55,10 +55,12 @@ type ExecuteAIMessageOptions = {
 
 type AIChatProps = {
     aiSessionId: string
+    flowType?: string
 }
 
 export const AIChat: React.FC<AIChatProps> = ({
     aiSessionId,
+    flowType = CHAT_WITH_CONDO_FLOW_TYPE,
 }) => {
     const intl = useIntl()
     const welcomeMessage = intl.formatMessage({ id: 'ai.chat.welcome' })
@@ -69,7 +71,12 @@ export const AIChat: React.FC<AIChatProps> = ({
 
     const { user } = useAuth()
     const { organization } = useOrganization()
-    const buttonConfig = useChatWithCondoButtonConfig()
+    // CHAT_WITH_CONDO_BUTTON_CONFIG is a single global flag, not scoped per flow type -- only
+    // apply it to the flow it was actually written for, so its scenario buttons/welcome text
+    // don't leak into other flows' sessions.
+    const isChatWithCondoFlow = flowType === CHAT_WITH_CONDO_FLOW_TYPE
+    const chatWithCondoButtonConfig = useChatWithCondoButtonConfig()
+    const buttonConfig = isChatWithCondoFlow ? chatWithCondoButtonConfig : null
     const scenarioButtons = buttonConfig?.buttons ?? []
     const welcomeDisplayMessage = useMemo<Message | null>(() => {
         const text = (buttonConfig?.welcomeMessage || welcomeMessage).trim()
@@ -99,7 +106,7 @@ export const AIChat: React.FC<AIChatProps> = ({
 
     const [{ execute, resume }, { loading, currentTaskId, data }] = useAIFlow<{ answer: string }>({
         aiSessionId,
-        flowType: CHAT_WITH_CONDO_FLOW_TYPE,
+        flowType,
         timeout: AI_FLOW_TIMEOUT_MS,
         defaultContext: {
             userTimezoneName: Intl.DateTimeFormat().resolvedOptions().timeZone,

@@ -9,7 +9,7 @@ const { getSchemaCtx } = require('@open-condo/keystone/schema')
 const { i18n } = require('@open-condo/locales/loader')
 const { buildUserTopic, publish } = require('@open-condo/messaging')
 
-const { FlowiseAdapter, N8NAdapter } = require('@condo/domains/ai/adapters')
+const { FlowiseAdapter, N8NAdapter, AnthropicToolCallingAdapter } = require('@condo/domains/ai/adapters')
 const {
     TASK_STATUSES,
     FLOW_ADAPTERS: FLOW_ADAPTER_NAMES,
@@ -33,7 +33,11 @@ const BASE_ATTRIBUTES = { dv: 1, sender: { dv: 1, fingerprint: TASK_WORKER_FINGE
 const FLOW_ADAPTERS = {
     [FLOW_ADAPTER_NAMES.FLOWISE]: new FlowiseAdapter(),
     [FLOW_ADAPTER_NAMES.N8N]: new N8NAdapter(),
+    [FLOW_ADAPTER_NAMES.ANTHROPIC_TOOL_CALLING]: new AnthropicToolCallingAdapter(),
 }
+
+// NOTE: adapters that run in-process (no external webhook to POST to) don't need a predictionUrl.
+const ADAPTERS_WITHOUT_PREDICTION_URL = [FLOW_ADAPTER_NAMES.ANTHROPIC_TOOL_CALLING]
 
 const ajv = new Ajv()
 
@@ -75,7 +79,9 @@ const executeAIFlow = async (executionAIFlowTask, additionalContext = {}) => {
         if (!adapter.isConfigured) throw new Error(`Adapter "${adapterName}" not configured!`)
 
         const predictionUrl = adapterConfig.predictionUrl
-        if (!predictionUrl) throw new Error(`Unknown prediction url for flow "${task.flowType}"!`)
+        if (!predictionUrl && !ADAPTERS_WITHOUT_PREDICTION_URL.includes(adapterName)) {
+            throw new Error(`Unknown prediction url for flow "${task.flowType}"!`)
+        }
 
         const streaming = adapterConfig.streaming || false
 

@@ -27,6 +27,38 @@ const CLOSE_THRESHOLD = MIN_OVERLAY_WIDTH / 2
 const AI_SESSION_STORAGE_KEY = 'condo-ai-chat-session-id'
 const EMPTY_AI_SESSION_ID = ''
 
+// TEMPORARY DEBUG -- remove once the blank-panel issue is diagnosed.
+// Catches a render error inside AIChat so it shows on screen instead of
+// silently propagating up with no error boundary anywhere in the tree.
+class AIChatDebugBoundary extends React.Component<{ children: React.ReactNode }, { error: Error | null }> {
+    constructor (props: { children: React.ReactNode }) {
+        super(props)
+        this.state = { error: null }
+    }
+
+    static getDerivedStateFromError (error: Error) {
+        return { error }
+    }
+
+    componentDidCatch (error: Error, info: React.ErrorInfo) {
+        console.error('[AI DEBUG] AIChat threw during render:', error, info.componentStack)
+    }
+
+    render () {
+        if (this.state.error) {
+            return (
+                <div style={{ padding: 16, background: '#ffcccc', color: '#900', fontFamily: 'monospace', fontSize: 12, whiteSpace: 'pre-wrap' }}>
+                    [AI DEBUG] AIChat threw during render:{'\n'}
+                    {String(this.state.error.message || this.state.error)}
+                    {'\n\n'}
+                    {this.state.error.stack}
+                </div>
+            )
+        }
+        return this.props.children
+    }
+}
+
 export const AIOverlay: React.FC<AIOverlayProps> = ({ open, onClose }) => {
     const intl = useIntl()
     const { organization } = useOrganization()
@@ -35,7 +67,7 @@ export const AIOverlay: React.FC<AIOverlayProps> = ({ open, onClose }) => {
     const resetHistoryLabel = intl.formatMessage({ id: 'ai.chat.resetHistory' })
     const closeLabel = intl.formatMessage({ id: 'Close' })
 
-    const { aiOverlayWidth, setAIOverlayWidth, openAIOverlay } = useAIContext()
+    const { aiOverlayWidth, setAIOverlayWidth, openAIOverlay, activeFlowType } = useAIContext()
 
     const [isResizing, setIsResizing] = useState(false)
     const [isAtMinWidth, setIsAtMinWidth] = useState(false)
@@ -197,10 +229,26 @@ export const AIOverlay: React.FC<AIOverlayProps> = ({ open, onClose }) => {
                 [styles.atMaxWidth]: isAtMaxWidth,
             })} onMouseDown={handleResizeStart} />
             <div className={styles.content}>
+                {/* TEMPORARY DEBUG -- remove once the blank-panel issue is diagnosed */}
+                <div style={{
+                    flexShrink: 0,
+                    padding: '8px 12px',
+                    background: '#fff176',
+                    color: '#000',
+                    fontFamily: 'monospace',
+                    fontSize: 12,
+                    whiteSpace: 'pre-wrap',
+                    wordBreak: 'break-all',
+                }}>
+                    [AI DEBUG] aiSessionId={String(aiSessionId)} | activeFlowType={String(activeFlowType)} | organizationId={String(organization?.id)}
+                </div>
                 {aiSessionId && (
-                    <AIChat
-                        aiSessionId={aiSessionId}
-                    />
+                    <AIChatDebugBoundary>
+                        <AIChat
+                            aiSessionId={aiSessionId}
+                            flowType={activeFlowType}
+                        />
+                    </AIChatDebugBoundary>
                 )}
             </div>
         </div>

@@ -1,7 +1,7 @@
 Address service client
 ==
 
-The client for condo address service
+The client for the Parapet address service
 
 ***
 

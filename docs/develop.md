@@ -1,11 +1,11 @@
 # Development #
 
-This page would be helpful if you want to change something in condo. It contains core concepts and general knowledge. 
+This page would be helpful if you want to change something in Parapet. It contains core concepts and general knowledge. 
 
 
 ## Quick start for development
 
-To launch condo, or any other Keystone + Next app in development mode, use this:
+To launch Parapet, or any other Keystone + Next app in development mode, use this:
 
 `yarn workspace @app/condo dev`
 

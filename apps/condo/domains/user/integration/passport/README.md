@@ -1,11 +1,11 @@
 # Passport.js integration
 
-Condo backend supports authentication via different external providers using the protocol of [Passport.js](https://www.passportjs.org).
+Parapet backend supports authentication via different external providers using the protocol of [Passport.js](https://www.passportjs.org).
 
 For now out of the box we support authorization via:
 - [GitHub](strategies/github.js)
 - [Generic OpenID Connect provider](strategies/oidc.js)
-- [OIDC token exchange](strategies/oidcTokenUserInfo.js), where external frontend provider sends granular OIDC token from its service, and condo verifies it using OIDC userInfo endpoint
+- [OIDC token exchange](strategies/oidcTokenUserInfo.js), where external frontend provider sends granular OIDC token from its service, and Parapet verifies it using OIDC userInfo endpoint
 
 
 

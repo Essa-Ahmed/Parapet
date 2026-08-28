@@ -1,4 +1,4 @@
-# Localization for open-condo-platform
+# Localization for the Parapet platform
 
 ![hello](images/hello.jpeg)
 

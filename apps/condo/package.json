@@ -27,6 +27,7 @@
   "dependencies": {
     "@ant-design/colors": "^6.0.0",
     "@ant-design/icons": "6.0.0",
+    "@anthropic-ai/sdk": "0.117.1",
     "@apollo/client": "catalog:",
     "@condo/domains": "link:./domains",
     "@emotion/cache": "catalog:",

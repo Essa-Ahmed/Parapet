@@ -1,4 +1,4 @@
-# Server side condo-apollo-client to use in integrations
+# Server side Apollo client for Parapet, to use in integrations
 We need basic client to support
 
 1. Authentication by email/phone + password or token
@@ -9,7 +9,7 @@ We need basic client to support
 
 # Where to use
 
-In billing and acquiring mini-aps (EPS, RB...). Everywhere where we are using service type user for requests to condo
+In billing and acquiring mini-aps (EPS, RB...). Everywhere where we are using service type user for requests to Parapet
 
 # How to use
 See examples in example folder

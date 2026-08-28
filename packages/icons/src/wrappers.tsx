@@ -1,4 +1,4 @@
-import React, { CSSProperties, MouseEventHandler, SVGProps } from 'react'
+import React, { CSSProperties, MouseEventHandler, SVGProps, isValidElement, cloneElement, ReactElement } from 'react'
 
 const SMALL_ICON_SIZE = 16
 const MEDIUM_ICON_SIZE = 20
@@ -49,6 +49,18 @@ export const IconWrapper: React.FC<IconWrapperProps> = ({
         fontSize: 'inherit',
     }
 
+    // Every generated icon component (components/*.tsx) hardcodes width="inherit" height="inherit"
+    // on its <svg> -- a valid CSS value, but not a valid SVG presentation-attribute length, so
+    // browsers log "attribute width: Expected length, 'inherit'" for every icon rendered.
+    // Override with the real computed size here, once, rather than hand-editing every
+    // auto-generated icon file (which would just be overwritten on the next codegen run).
+    const sizedIcon = isValidElement(icon)
+        ? cloneElement(icon as ReactElement<{ width?: string | number, height?: string | number }>, {
+            width: iconSize,
+            height: iconSize,
+        })
+        : icon
+
     return (
         <span
             role='img'
@@ -58,7 +70,7 @@ export const IconWrapper: React.FC<IconWrapperProps> = ({
             id={id}
             onClick={onClick}
         >
-            {icon}
+            {sizedIcon}
         </span>
     )
 }
