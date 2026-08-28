@@ -7468,7 +7468,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/adapter-knex@npm:^14.0.40, @open-keystone/adapter-knex@npm:^14.0.41":
+"@open-keystone/adapter-knex@npm:^14.0.41":
   version: 14.0.41
   resolution: "@open-keystone/adapter-knex@npm:14.0.41"
   dependencies:
@@ -7479,6 +7479,20 @@ __metadata:
     p-settle: "npm:^4.1.1"
     pg: "npm:^8.6.0"
   checksum: 10/7d7fbf6f46160f5505b3f45571d8e669cd6da44df68f78f1c6fee8efb53280d8c7ee8a32dae6faf12dfd457ec290e1b98db86cf060e880137c8761e740fee525
+  languageName: node
+  linkType: hard
+
+"@open-keystone/adapter-knex@npm:^14.0.42":
+  version: 14.0.42
+  resolution: "@open-keystone/adapter-knex@npm:14.0.42"
+  dependencies:
+    "@open-keystone/fields-auto-increment": "npm:^9.0.39"
+    "@open-keystone/keystone": "npm:^19.4.42"
+    "@open-keystone/utils": "npm:^6.1.7"
+    knex: "npm:^3.1.0"
+    p-settle: "npm:^4.1.1"
+    pg: "npm:^8.6.0"
+  checksum: 10/97019863a608a7a7fd8a44a1aa66e44c8765dbc27ea18967954dc125d272dc406da64b937096ea5b6cd77cebb8328fa9d3c7b3d0d0bcc73e9c8741c499af9121
   languageName: node
   linkType: hard
 
@@ -7496,7 +7510,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/adapter-prisma@npm:^4.0.40, @open-keystone/adapter-prisma@npm:^4.0.41":
+"@open-keystone/adapter-mongoose@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@open-keystone/adapter-mongoose@npm:14.0.0"
+  dependencies:
+    "@open-keystone/fields-mongoid": "npm:^12.0.28"
+    "@open-keystone/keystone": "npm:^19.4.42"
+    "@open-keystone/utils": "npm:^6.1.7"
+    cuid: "npm:^2.1.8"
+    mongoose: "npm:^8.16.0"
+    p-settle: "npm:^4.1.1"
+  checksum: 10/afb07a16522f0c7693adf9454e1baaa893da514f7fdcc20698b48c16ac70a48524805d99fd70ac04c33c78b23d30671e1d4d255f508ea49546890e526f8fbb51
+  languageName: node
+  linkType: hard
+
+"@open-keystone/adapter-prisma@npm:^4.0.41":
   version: 4.0.41
   resolution: "@open-keystone/adapter-prisma@npm:4.0.41"
   dependencies:
@@ -7508,6 +7536,21 @@ __metadata:
     cuid: "npm:^2.1.8"
     prisma: "npm:6.19.0"
   checksum: 10/77894ab8f807299ef3c4fb52a6573e00e852055b297cbb0296de489e86a1c518f3711d9655d514d695cfaf4fa523160e7d7fe360ec59d73ab9728e0575b9b6dd
+  languageName: node
+  linkType: hard
+
+"@open-keystone/adapter-prisma@npm:^4.0.42":
+  version: 4.0.42
+  resolution: "@open-keystone/adapter-prisma@npm:4.0.42"
+  dependencies:
+    "@open-keystone/fields-auto-increment": "npm:^9.0.39"
+    "@open-keystone/keystone": "npm:^19.4.42"
+    "@open-keystone/utils": "npm:^6.1.7"
+    "@prisma/client": "npm:6.19.0"
+    "@prisma/internals": "npm:6.19.0"
+    cuid: "npm:^2.1.8"
+    prisma: "npm:6.19.0"
+  checksum: 10/98224cfe2ee1530455054e2e2b306c761f33b817e7d366ff82154e86ccb9b02d129c317c43e2337da63a415cd3c317fde4a10731aec1ded89b88efb9b072ee0e
   languageName: node
   linkType: hard
 
@@ -7644,13 +7687,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/auth-password@npm:^7.0.38":
-  version: 7.0.39
-  resolution: "@open-keystone/auth-password@npm:7.0.39"
+"@open-keystone/auth-password@npm:^7.0.40":
+  version: 7.0.40
+  resolution: "@open-keystone/auth-password@npm:7.0.40"
   dependencies:
-    "@open-keystone/fields": "npm:^25.1.8"
+    "@open-keystone/fields": "npm:^25.1.9"
     "@open-keystone/session": "npm:^8.5.0"
-  checksum: 10/f71ff6b00e660e6d283a5106ee6befc2d4310494501167290272d21e7ee6b93c9acf23d8b4e6fb4d0acc88f18c5d7539b3547a54d9cd2a8b3304d6193c325af1
+  checksum: 10/e656f4a9f92990800dea114930c9fab0584195fcac1d06cf4f73867b1e51da511458f2c86c505839aae012f683b39c2382cd0e2167627e1b41c9db562bdeb5e3
   languageName: node
   linkType: hard
 
@@ -7663,13 +7706,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/fields-authed-relationship@npm:^2.0.36":
-  version: 2.0.37
-  resolution: "@open-keystone/fields-authed-relationship@npm:2.0.37"
+"@open-keystone/fields-authed-relationship@npm:^2.0.38":
+  version: 2.0.38
+  resolution: "@open-keystone/fields-authed-relationship@npm:2.0.38"
   dependencies:
     "@babel/runtime": "npm:^7.14.6"
-    "@open-keystone/fields": "npm:^25.1.8"
-  checksum: 10/f40a87307320968f642cc65d6d6843f72db4e0a2ca646027b913df60140eb981c414dabe032a51a45ea0bbd8a9d30870df7fe440b6c260bd738148515df1e51a
+    "@open-keystone/fields": "npm:^25.1.9"
+  checksum: 10/88d9d14df92023520c5d9af9e9316e0cba9c3d76036aeed795a10ea32b08f23e060b96959eca391b7e01e615eea34d686376459d2717d5ccd96961b3060053f6
   languageName: node
   linkType: hard
 
@@ -7685,9 +7728,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/fields-markdown@npm:^7.0.26":
-  version: 7.0.27
-  resolution: "@open-keystone/fields-markdown@npm:7.0.27"
+"@open-keystone/fields-auto-increment@npm:^9.0.39":
+  version: 9.0.39
+  resolution: "@open-keystone/fields-auto-increment@npm:9.0.39"
+  dependencies:
+    "@babel/runtime": "npm:^7.14.6"
+    "@open-keystone/adapter-knex": "npm:^14.0.42"
+    "@open-keystone/adapter-prisma": "npm:^4.0.42"
+    "@open-keystone/fields": "npm:^25.1.9"
+  checksum: 10/d4abd509b5113180bf8a23699cf3527cd75cbf7f42d1ccbf4b01c5de9aa0f0e319906ffdc41f421e9201f57810cf90c259f8b26d25b28c2c32fcc2d67b96f736
+  languageName: node
+  linkType: hard
+
+"@open-keystone/fields-markdown@npm:^7.0.28":
+  version: 7.0.28
+  resolution: "@open-keystone/fields-markdown@npm:7.0.28"
   dependencies:
     "@babel/runtime": "npm:^7.14.6"
     "@emotion/core": "npm:^10.1.1"
@@ -7696,13 +7751,13 @@ __metadata:
     "@open-arch-ui/theme": "npm:^1.0.1"
     "@open-arch-ui/tooltip": "npm:^1.0.1"
     "@open-arch-ui/typography": "npm:^1.0.1"
-    "@open-keystone/fields": "npm:^25.1.8"
+    "@open-keystone/fields": "npm:^25.1.9"
     "@primer/octicons-react": "npm:^11.3.0"
     codemirror: "npm:^5.62.0"
     prop-types: "npm:^15.7.2"
     react: "npm:^18.3.1"
     react-codemirror2: "npm:^7.2.1"
-  checksum: 10/7d879ceef26fa7cffa8bff79e71b070e3057d49ae02f13ca78fbb9195ff31baf28b88f4c45b6055ff37b3d28bfb224ec4379eb7ab9d86a60a4d9648c21c9e91a
+  checksum: 10/9799269a6080d1b46f3133842b54c648458ff8d8600dad6ec08a56132e4ebb04e61467b0cce64f62121cc039bc3302398fb078e5625c7ed84e516e0998654bee
   languageName: node
   linkType: hard
 
@@ -7721,7 +7776,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/fields@npm:^25.1.7, @open-keystone/fields@npm:^25.1.8":
+"@open-keystone/fields-mongoid@npm:^12.0.28":
+  version: 12.0.28
+  resolution: "@open-keystone/fields-mongoid@npm:12.0.28"
+  dependencies:
+    "@babel/runtime": "npm:^7.14.6"
+    "@open-arch-ui/input": "npm:^1.0.1"
+    "@open-keystone/adapter-knex": "npm:^14.0.42"
+    "@open-keystone/adapter-mongoose": "npm:^14.0.0"
+    "@open-keystone/adapter-prisma": "npm:^4.0.42"
+    "@open-keystone/fields": "npm:^25.1.9"
+    react: "npm:^18.3.1"
+  checksum: 10/3aefed74fefd41dd9a0a41ab01f737e5a06b91434494677e666ec5fe9d4fdb4cd7ba69bfae9acae4fd7e2a4e8ed265ca2519fd5a2d3f438d54c6777c860c07b7
+  languageName: node
+  linkType: hard
+
+"@open-keystone/fields@npm:^25.1.8":
   version: 25.1.8
   resolution: "@open-keystone/fields@npm:25.1.8"
   dependencies:
@@ -7784,6 +7854,69 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@open-keystone/fields@npm:^25.1.9":
+  version: 25.1.9
+  resolution: "@open-keystone/fields@npm:25.1.9"
+  dependencies:
+    "@apollo/client": "npm:^3.11.8"
+    "@babel/runtime": "npm:^7.14.6"
+    "@emotion/core": "npm:^10.1.1"
+    "@open-arch-ui/alert": "npm:^1.0.2"
+    "@open-arch-ui/button": "npm:^1.0.1"
+    "@open-arch-ui/controls": "npm:^1.0.1"
+    "@open-arch-ui/day-picker": "npm:^2.0.2"
+    "@open-arch-ui/drawer": "npm:^1.0.1"
+    "@open-arch-ui/fields": "npm:^4.0.1"
+    "@open-arch-ui/filters": "npm:^1.0.1"
+    "@open-arch-ui/input": "npm:^1.0.1"
+    "@open-arch-ui/layout": "npm:^1.0.1"
+    "@open-arch-ui/loading": "npm:^1.0.1"
+    "@open-arch-ui/lozenge": "npm:^1.0.1"
+    "@open-arch-ui/options": "npm:^1.0.1"
+    "@open-arch-ui/popout": "npm:^1.0.1"
+    "@open-arch-ui/select": "npm:^1.0.1"
+    "@open-arch-ui/theme": "npm:^1.0.1"
+    "@open-arch-ui/tooltip": "npm:^1.0.1"
+    "@open-arch-ui/typography": "npm:^1.0.1"
+    "@open-keystone/access-control": "npm:^8.0.4"
+    "@open-keystone/adapter-knex": "npm:^14.0.42"
+    "@open-keystone/adapter-mongoose": "npm:^14.0.0"
+    "@open-keystone/adapter-prisma": "npm:^4.0.42"
+    "@open-keystone/app-admin-ui": "npm:^9.0.9"
+    "@open-keystone/server-side-graphql-client": "npm:^2.1.5"
+    "@open-keystone/utils": "npm:^6.1.7"
+    "@primer/octicons-react": "npm:^11.3.0"
+    "@sindresorhus/slugify": "npm:^1.1.2"
+    apollo-errors: "npm:^1.9.0"
+    bcryptjs: "npm:^2.4.3"
+    cuid: "npm:^2.1.8"
+    date-fns: "npm:^2.22.1"
+    decimal.js: "npm:^10.2.1"
+    dumb-passwords: "npm:^0.2.1"
+    graphql: "npm:^16.10.0"
+    image-extensions: "npm:^1.1.0"
+    inflection: "npm:^1.13.1"
+    intersection-observer: "npm:0.12.2"
+    lodash.groupby: "npm:^4.6.0"
+    lodash.isarray: "npm:^4.0.0"
+    lodash.isequal: "npm:^4.5.0"
+    lodash.isfunction: "npm:^3.0.9"
+    lodash.isobject: "npm:^3.0.2"
+    lodash.omit: "npm:^4.18.0"
+    luxon: "npm:^1.27.0"
+    mongoose: "npm:^8.16.0"
+    p-settle: "npm:^4.1.1"
+    prop-types: "npm:^15.7.2"
+    react: "npm:^18.3.1"
+    react-day-picker: "npm:8.0.0-beta.3"
+    react-dom: "npm:^18.3.1"
+    react-image: "npm:^4.0.3"
+    react-select: "npm:^3.2.0"
+    react-toast-notifications: "npm:^2.4.4"
+  checksum: 10/1b9cfa3301cff69b709b6eeeafeeff2ec1e92eeb4b530cc3f35b4c5c0dd522d5145db2c634434827da17842de6dd075b642b2a2f0405f219f086309ef5e5817f
+  languageName: node
+  linkType: hard
+
 "@open-keystone/file-adapters@npm:^7.1.7":
   version: 7.1.7
   resolution: "@open-keystone/file-adapters@npm:7.1.7"
@@ -7796,7 +7929,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@open-keystone/keystone@npm:^19.4.40, @open-keystone/keystone@npm:^19.4.41":
+"@open-keystone/keystone@npm:^19.4.41":
   version: 19.4.41
   resolution: "@open-keystone/keystone@npm:19.4.41"
   dependencies:
@@ -7834,6 +7967,47 @@ __metadata:
   bin:
     keystone: bin/cli.js
   checksum: 10/257998508f980820c3691f0f7b1923c4f048ef8b61e43b252a78c156fd77c48c61e0161d71df437f711df4eb7a0ee52d485bedc9d7b60d5f09ba69ab18700376
+  languageName: node
+  linkType: hard
+
+"@open-keystone/keystone@npm:^19.4.42":
+  version: 19.4.42
+  resolution: "@open-keystone/keystone@npm:19.4.42"
+  dependencies:
+    "@graphql-tools/schema": "npm:^8.0.0"
+    "@open-keystone/access-control": "npm:^8.0.4"
+    "@open-keystone/app-version": "npm:^3.0.4"
+    "@open-keystone/session": "npm:^8.5.0"
+    "@open-keystone/utils": "npm:^6.1.7"
+    apollo-errors: "npm:^1.9.0"
+    apollo-server-core: "npm:3.13.0"
+    apollo-server-express: "npm:3.13.0"
+    arg: "npm:^5.0.0"
+    chalk: "npm:^4.1.1"
+    ci-info: "npm:^3.2.0"
+    cors: "npm:^2.8.5"
+    cuid: "npm:^2.1.8"
+    endent: "npm:^2.1.0"
+    ensure-error: "npm:^3.0.1"
+    express: "npm:^4.17.1"
+    express-pino-logger: "npm:^6.0.0"
+    fs-extra: "npm:^9.1.0"
+    globby: "npm:^11.0.3"
+    graphql: "npm:^16.10.0"
+    graphql-type-json: "npm:^0.3.2"
+    graphql-upload: "npm:^15.0.2"
+    lodash.flattendeep: "npm:^4.4.0"
+    micro-memoize: "npm:^4.0.9"
+    ora: "npm:^5.4.1"
+    p-waterfall: "npm:^2.1.1"
+    pino: "npm:^6.13.3"
+    pluralize: "npm:^8.0.0"
+    serialize-error: "npm:^8.1.0"
+    stack-utils: "npm:^2.0.3"
+    terminal-link: "npm:^2.1.1"
+  bin:
+    keystone: bin/cli.js
+  checksum: 10/c07441038279828d262d8fbc149658ad15613bb1a500f24dd9ea68ee514c4a75695e8fb532b7ac129a8db8933394bb321eb670e66fac5895b95a97d74741984a
   languageName: node
   linkType: hard
 
@@ -8510,7 +8684,7 @@ __metadata:
     react: "npm:^16.13.1"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^5.8.3"
-    webpack: "npm:^5.99.9"
+    webpack: "npm:^5.109.2"
     webpack-cli: "npm:^5.0.1"
   peerDependencies:
     react: ">=16"
@@ -8537,17 +8711,17 @@ __metadata:
     "@open-arch-ui/lozenge": "npm:^1.0.1"
     "@open-arch-ui/select": "npm:^1.0.1"
     "@open-arch-ui/theme": "npm:^1.0.1"
-    "@open-keystone/adapter-knex": "catalog:"
+    "@open-keystone/adapter-knex": "npm:^14.0.42"
     "@open-keystone/adapter-mongoose": "catalog:"
-    "@open-keystone/adapter-prisma": "catalog:"
+    "@open-keystone/adapter-prisma": "npm:^4.0.42"
     "@open-keystone/app-admin-ui": "catalog:"
     "@open-keystone/app-graphql": "catalog:"
-    "@open-keystone/auth-password": "catalog:"
-    "@open-keystone/fields": "catalog:"
-    "@open-keystone/fields-authed-relationship": "catalog:"
-    "@open-keystone/fields-markdown": "catalog:"
+    "@open-keystone/auth-password": "npm:^7.0.40"
+    "@open-keystone/fields": "npm:^25.1.9"
+    "@open-keystone/fields-authed-relationship": "npm:^2.0.38"
+    "@open-keystone/fields-markdown": "npm:^7.0.28"
     "@open-keystone/file-adapters": "catalog:"
-    "@open-keystone/keystone": "catalog:"
+    "@open-keystone/keystone": "npm:^19.4.42"
     "@open-keystone/server-side-graphql-client": "catalog:"
     "@open-keystone/utils": "catalog:"
     "@opentelemetry/api": "npm:^1.4.1"
@@ -8707,7 +8881,7 @@ __metadata:
     ts-jest: "npm:^29.4.0"
     tsup: "npm:^8.4.0"
     typescript: "npm:^5.8.3"
-    webpack: "npm:^5.99.9"
+    webpack: "npm:^5.109.2"
     zod: "npm:^4.4.3"
   peerDependencies:
     "@apollo/client": ">=3.0.0"
@@ -8830,7 +9004,7 @@ __metadata:
     token-transformer: "npm:^0.0.27"
     ts-loader: "npm:^9.4.1"
     typescript: "npm:^5.8.3"
-    webpack: "npm:^5.99.9"
+    webpack: "npm:^5.109.2"
     webpack-cli: "npm:^4.10.0"
     webpack-merge: "npm:^5.8.0"
     zod: "npm:^4.4.3"
@@ -10845,6 +11019,48 @@ __metadata:
   version: 1.0.4
   resolution: "@tsconfig/node16@npm:1.0.4"
   checksum: 10/202319785901f942a6e1e476b872d421baec20cf09f4b266a1854060efbf78cde16a4d256e8bc949d31e6cd9a90f1e8ef8fb06af96a65e98338a2b6b0de0a0ff
+  languageName: node
+  linkType: hard
+
+"@turbo/darwin-64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/darwin-64@npm:2.10.11"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/darwin-arm64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/darwin-arm64@npm:2.10.11"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@turbo/linux-64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/linux-64@npm:2.10.11"
+  conditions: (os=android | os=linux) & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/linux-arm64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/linux-arm64@npm:2.10.11"
+  conditions: (os=android | os=linux) & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@turbo/windows-64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/windows-64@npm:2.10.11"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/windows-arm64@npm:2.10.11":
+  version: 2.10.11
+  resolution: "@turbo/windows-arm64@npm:2.10.11"
+  conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
@@ -17948,6 +18164,16 @@ __metadata:
     graceful-fs: "npm:^4.2.4"
     tapable: "npm:^2.3.3"
   checksum: 10/92c801d0f6b635cd5e91762497de1b499082112129870a8672f04f44eb955fbafe69eb27281a788297e33ecae28b4c6151bf74a6ac1a2b5828f85c18d127a340
+  languageName: node
+  linkType: hard
+
+"enhanced-resolve@npm:^5.24.4":
+  version: 5.24.5
+  resolution: "enhanced-resolve@npm:5.24.5"
+  dependencies:
+    graceful-fs: "npm:^4.2.4"
+    tapable: "npm:^2.3.3"
+  checksum: 10/cf3f6f62bd52c1d564d7967e474892d5b43690aedaf7a4e87c831fa6b4b065617baf08eb940907968c711965cbc6ccd773bcc67b8d87a71523c0512372be2a06
   languageName: node
   linkType: hard
 
@@ -33818,7 +34044,7 @@ __metadata:
     stylelint: "npm:^14.11.0"
     stylelint-config-rational-order: "npm:^0.1.2"
     stylelint-config-standard: "npm:^28.0.0"
-    turbo: "npm:2.4.4"
+    turbo: "npm:2.10.11"
     typescript: "catalog:"
   languageName: unknown
   linkType: soft
@@ -36921,74 +37147,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"turbo-darwin-64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-darwin-64@npm:2.4.4"
-  conditions: os=darwin & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-darwin-arm64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-darwin-arm64@npm:2.4.4"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo-linux-64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-linux-64@npm:2.4.4"
-  conditions: os=linux & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-linux-arm64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-linux-arm64@npm:2.4.4"
-  conditions: os=linux & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo-windows-64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-windows-64@npm:2.4.4"
-  conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-windows-arm64@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo-windows-arm64@npm:2.4.4"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo@npm:2.4.4":
-  version: 2.4.4
-  resolution: "turbo@npm:2.4.4"
+"turbo@npm:2.10.11":
+  version: 2.10.11
+  resolution: "turbo@npm:2.10.11"
   dependencies:
-    turbo-darwin-64: "npm:2.4.4"
-    turbo-darwin-arm64: "npm:2.4.4"
-    turbo-linux-64: "npm:2.4.4"
-    turbo-linux-arm64: "npm:2.4.4"
-    turbo-windows-64: "npm:2.4.4"
-    turbo-windows-arm64: "npm:2.4.4"
+    "@turbo/darwin-64": "npm:2.10.11"
+    "@turbo/darwin-arm64": "npm:2.10.11"
+    "@turbo/linux-64": "npm:2.10.11"
+    "@turbo/linux-arm64": "npm:2.10.11"
+    "@turbo/windows-64": "npm:2.10.11"
+    "@turbo/windows-arm64": "npm:2.10.11"
   dependenciesMeta:
-    turbo-darwin-64:
+    "@turbo/darwin-64":
       optional: true
-    turbo-darwin-arm64:
+    "@turbo/darwin-arm64":
       optional: true
-    turbo-linux-64:
+    "@turbo/linux-64":
       optional: true
-    turbo-linux-arm64:
+    "@turbo/linux-arm64":
       optional: true
-    turbo-windows-64:
+    "@turbo/windows-64":
       optional: true
-    turbo-windows-arm64:
+    "@turbo/windows-arm64":
       optional: true
   bin:
     turbo: bin/turbo
-  checksum: 10/ea60911d280e85068ec31c58cf079e5eb423db9dfa3fc1f1fdb5456debb0c6395ef20040384b4d6400e22cfbc1590381a61c4be1bdc7a06bbdf6b9b92573c42a
+  checksum: 10/f367be9b4accf4030e0e5550bc29ae5fb54a92af65f7911a6d05e77f99ad10294b3d67ac3619fcb17fadd5a842c473414a360c4eaf2afc83840d68ab8d340a53
   languageName: node
   linkType: hard
 
@@ -38479,7 +38663,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack-sources@npm:^3.5.0":
+"webpack-sources@npm:^3.5.0, webpack-sources@npm:^3.5.1":
   version: 3.5.1
   resolution: "webpack-sources@npm:3.5.1"
   checksum: 10/50b9699a3ab9a698e117d8a6b816235576f17e60aeca0a44269041773f960c3beb2ad10d07bc5f2ef8eebde3db5275c6a23566dad475db8f840a34a7bfabd2c3
@@ -38525,6 +38709,39 @@ __metadata:
   bin:
     webpack: bin/webpack.js
   checksum: 10/f93cbd33e76a0ba8b708600ca0be66f172dda8f3eff5d201e4a1021af38a5c5d6b57a5d7eaf9a525fbd383907a05d92c2a04b21839e509a03bcbd61f13fa6093
+  languageName: node
+  linkType: hard
+
+"webpack@npm:^5.109.2":
+  version: 5.109.2
+  resolution: "webpack@npm:5.109.2"
+  dependencies:
+    "@types/estree": "npm:^1.0.8"
+    "@types/json-schema": "npm:^7.0.15"
+    "@webassemblyjs/ast": "npm:^1.14.1"
+    "@webassemblyjs/wasm-edit": "npm:^1.14.1"
+    "@webassemblyjs/wasm-parser": "npm:^1.14.1"
+    acorn: "npm:^8.16.0"
+    browserslist: "npm:^4.28.1"
+    chrome-trace-event: "npm:^1.0.2"
+    enhanced-resolve: "npm:^5.24.4"
+    es-module-lexer: "npm:^2.1.0"
+    eslint-scope: "npm:5.1.1"
+    events: "npm:^3.2.0"
+    graceful-fs: "npm:^4.2.11"
+    mime-db: "npm:^1.54.0"
+    minimizer-webpack-plugin: "npm:^5.6.1"
+    neo-async: "npm:^2.6.2"
+    schema-utils: "npm:^4.3.3"
+    tapable: "npm:^2.3.0"
+    watchpack: "npm:^2.5.2"
+    webpack-sources: "npm:^3.5.1"
+  peerDependenciesMeta:
+    webpack-cli:
+      optional: true
+  bin:
+    webpack: bin/webpack.js
+  checksum: 10/cb72358e4385719921085dbc9b937a6fef07ee690c6791c52c98b526d50a52e6c6aa73a70ba4d0588fab18739703028f2be02abdc0229dbf2008bd29dd477f93
   languageName: node
   linkType: hard
 
