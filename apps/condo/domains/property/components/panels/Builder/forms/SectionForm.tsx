@@ -3,9 +3,9 @@ import { Col, InputNumber, Row } from 'antd'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { ChevronDown, ChevronUp, QuestionCircle, Trash } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Checkbox, Select, Space, Tooltip, Typography } from '@open-condo/ui'
+import { ChevronDown, ChevronUp, QuestionCircle, Trash } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Checkbox, Select, Space, Tooltip, Typography } from '@parapet/ui'
 
 import {
     MAX_PROPERTY_FLOORS_COUNT,

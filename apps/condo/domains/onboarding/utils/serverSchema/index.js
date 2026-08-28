@@ -1,4 +1,4 @@
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
 
 const { STEP_TYPES, INITIAL_ENABLED_STEPS, TODO_STEP_STATUS, DISABLED_STEP_STATUS, STEP_ORDER } = require('@condo/domains/onboarding/constants/steps')
 const { SYNC_TOUR_STEPS_MUTATION } = require('@condo/domains/onboarding/gql')

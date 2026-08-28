@@ -9,7 +9,7 @@ const {
     expectToThrowGQLError,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     User, createTestUser, updateTestUser,

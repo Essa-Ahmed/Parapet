@@ -1,12 +1,12 @@
 const dayjs = require('dayjs')
 const { get, isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
+const { i18n } = require('@parapet/locales/loader')
 
 const {
     BANK_INTEGRATION_IDS,

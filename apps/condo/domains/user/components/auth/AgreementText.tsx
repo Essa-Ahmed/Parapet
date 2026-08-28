@@ -2,8 +2,8 @@ import { Col } from 'antd'
 import getConfig from 'next/config'
 import React from 'react'
 
-import { FormattedMessage, useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { FormattedMessage, useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { SecondaryLink } from './SecondaryLink'
 

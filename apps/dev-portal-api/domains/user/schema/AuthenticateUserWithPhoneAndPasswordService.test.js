@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeClient, expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+const { makeClient, expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 
 const { AUTH_WITH_PHONE_DAILY_LIMIT_BY_IP } = require('@dev-portal-api/domains/user/constants')
 const { ERRORS } = require('@dev-portal-api/domains/user/schema/AuthenticateUserWithPhoneAndPasswordService')

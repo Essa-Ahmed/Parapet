@@ -4,8 +4,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { expectToThrowAuthenticationErrorToResult, expectToThrowGraphQLRequestError, expectToThrowAccessDeniedErrorToResult } = require('@open-condo/keystone/test.utils')
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToResult, expectToThrowGraphQLRequestError, expectToThrowAccessDeniedErrorToResult } = require('@parapet/keystone/test.utils')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { getTicketAnalyticsReport, getTicketAnalyticsExport  } = require('@condo/domains/analytics/utils/testSchema')
 const isObsConfigured = require('@condo/domains/common/utils/testSchema/isObsConfigured')

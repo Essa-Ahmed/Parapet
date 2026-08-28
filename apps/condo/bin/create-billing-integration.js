@@ -1,6 +1,6 @@
 const path = require('path')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { BillingIntegration, BillingIntegrationAccessRight } = require('@condo/domains/billing/utils/serverSchema')
 const { SERVICE } = require('@condo/domains/user/constants/common')

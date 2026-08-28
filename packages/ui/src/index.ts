@@ -1,4 +1,4 @@
-import '@open-condo/ui/src/components/style/core/global.less'
+import '@parapet/ui/src/components/style/core/global.less'
 
 export type { ActionBarProps } from './components/ActionBar'
 export { ActionBar } from './components/ActionBar'

@@ -1,8 +1,8 @@
 const { get, set, pick } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { find } = require('@parapet/keystone/schema')
 
 const _redisClient = getKVClient('default', 'cache')
 const DEFAULT_CACHE_TTL_IN_MS = 60 * 60 * 1000 // 1 hour

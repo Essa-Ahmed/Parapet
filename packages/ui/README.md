@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/ui?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/ui
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/ui?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/ui
 
-# `@open-condo/ui` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/ui` [![NPM][npm-badge-link]][npm-pkg-link]
 > A set of React UI components for developing applications inside the Parapet ecosystem
 
 ## Table of contents
@@ -15,53 +15,53 @@
 ## Installation
 To install package simply run the following command if you're using npm as your package manager:
 ```bash
-npm i @open-condo/ui
+npm i @parapet/ui
 ```
 or it's yarn alternative
 ```bash
-yarn add @open-condo/ui
+yarn add @parapet/ui
 ```
 
 ## Usage
 You can import needed component with its props directly from package entry point like this:
 ```typescript
-import { Button } from '@open-condo/ui'
-import type { ButtonProps } from '@open-condo/ui'
+import { Button } from '@parapet/ui'
+import type { ButtonProps } from '@parapet/ui'
 ```
 
 ## Including styles
 To apply the styles, import the css file from library `dist` into your project root component:
 ```typescript jsx
-import '@open-condo/ui/dist/styles.min.css'
+import '@parapet/ui/dist/styles.min.css'
 ```
 
 ## Access theme colors
 You can also directly access to all our theme colors
 by specifying import sub path like this:
 ```typescript
-import { colors } from '@open-condo/ui/colors'
-import type { ColorPalette } from '@open-condo/ui/colors'
+import { colors } from '@parapet/ui/colors'
+import type { ColorPalette } from '@parapet/ui/colors'
 ```
 
 ## Style variables
 Style tokens are available for import as well:
 - CSS Variables:
 ```typescript
-import '@open-condo/ui/style-vars/css'
+import '@parapet/ui/style-vars/css'
 ```
 - Less Variables
 ```less
-@import (reference) "@open-condo/ui/style-vars/less";
+@import (reference) "@parapet/ui/style-vars/less";
 ```
 
 ```less
-@import (reference) "@open-condo/ui/dist/style-vars/variables.less";
+@import (reference) "@parapet/ui/dist/style-vars/variables.less";
 ```
 
 ## Hooks
 Hooks can be imported as follows:
 ```js
-import { useBreakpoints, useContainerSize } from '@open-condo/ui/hooks';
+import { useBreakpoints, useContainerSize } from '@parapet/ui/hooks';
 ```
 - `useBreakpoints` - returns the breakpoint object and its current value. 
 Breakpoint value becomes `true` if the window width is greater than or equal to the corresponding breakpoint.

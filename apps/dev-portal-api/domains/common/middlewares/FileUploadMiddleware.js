@@ -2,8 +2,8 @@ const { Readable } = require('stream')
 
 const express = require('express')
 
-const conf = require('@open-condo/config')
-const { createProxy } = require('@open-condo/miniapp-utils/helpers/proxying')
+const conf = require('@parapet/config')
+const { createProxy } = require('@parapet/miniapp-utils/helpers/proxying')
 
 const { OIDCMiddleware } = require('./OIDCMiddleware')
 

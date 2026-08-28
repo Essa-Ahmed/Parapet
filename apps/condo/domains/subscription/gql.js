@@ -6,7 +6,7 @@
 
 const { gql } = require('graphql-tag')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const SUBSCRIPTION_PLAN_FIELDS = '{ name description organizationType trialDays properties analytics news marketplace support ai enabledB2BApps enabledB2CApps customization isHidden priority canBePromoted id dv sender { dv fingerprint } v }'
 const SubscriptionPlan = generateGqlQueries('SubscriptionPlan', SUBSCRIPTION_PLAN_FIELDS)

@@ -2,7 +2,7 @@ import { useRouter } from 'next/router'
 import React, { ReactElement, useCallback, useMemo, useState } from 'react'
 import { z } from 'zod'
 
-import bridge, { type IncomingEventData } from '@open-condo/bridge'
+import bridge, { type IncomingEventData } from '@parapet/bridge'
 import type {
     CloseApplicationParams,
     CloseApplicationData,
@@ -12,15 +12,15 @@ import type {
     RequestAuthData,
     SetPageActionsParams,
     SetPageActionsData,
-} from '@open-condo/bridge'
-import { usePostMessageContext, zodSchemaToValidator } from '@open-condo/miniapp-utils/helpers/messaging'
-import { getClientSideFingerprint } from '@open-condo/miniapp-utils/helpers/sender'
-import { replaceDomain } from '@open-condo/miniapp-utils/helpers/urls'
-import { generateUUIDv4 } from '@open-condo/miniapp-utils/helpers/uuid'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { ActionBar, Button } from '@open-condo/ui'
+} from '@parapet/bridge'
+import { usePostMessageContext, zodSchemaToValidator } from '@parapet/miniapp-utils/helpers/messaging'
+import { getClientSideFingerprint } from '@parapet/miniapp-utils/helpers/sender'
+import { replaceDomain } from '@parapet/miniapp-utils/helpers/urls'
+import { generateUUIDv4 } from '@parapet/miniapp-utils/helpers/uuid'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { ActionBar, Button } from '@parapet/ui'
 
 import { IFrame } from '@condo/domains/common/components/IFrame'
 

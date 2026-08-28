@@ -2,8 +2,8 @@ import { Row, Col, RowProps } from 'antd'
 import Head from 'next/head'
 import { useRouter } from 'next/router'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tour } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Tour } from '@parapet/ui'
 
 import { PageWrapper, PageContent } from '@condo/domains/common/components/containers/BaseLayout'
 import { PageComponentType } from '@condo/domains/common/types'

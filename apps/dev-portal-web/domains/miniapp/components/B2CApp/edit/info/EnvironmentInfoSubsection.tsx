@@ -3,9 +3,9 @@ import getConfig from 'next/config'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import type { SelectProps } from '@open-condo/ui'
-import { Input, Select } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import type { SelectProps } from '@parapet/ui'
+import { Input, Select } from '@parapet/ui'
 
 import { CopyableInput } from '@/domains/common/components/CopyableInput'
 import { DEV_ENVIRONMENT, PROD_ENVIRONMENT } from '@dev-portal-api/domains/miniapp/constants/publishing'

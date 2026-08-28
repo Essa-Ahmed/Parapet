@@ -1,4 +1,4 @@
 #!/usr/bin/env node
 
-const { createapp } = require('@open-condo/codegen')
+const { createapp } = require('@parapet/codegen')
 createapp(process.argv)

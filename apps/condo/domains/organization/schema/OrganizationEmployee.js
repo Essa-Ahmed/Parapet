@@ -4,12 +4,12 @@
 const { faker } = require('@faker-js/faker')
 const get = require('lodash/get')
 
-const { userIsAdmin } = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, tracked, softDeleted, uuided, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getByCondition, find } = require('@open-condo/keystone/schema')
-const { revokeMessagingUser } = require('@open-condo/messaging')
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+const { userIsAdmin } = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, tracked, softDeleted, uuided, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getByCondition, find } = require('@parapet/keystone/schema')
+const { revokeMessagingUser } = require('@parapet/messaging')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')
 const { EMAIL_WRONG_FORMAT_ERROR } = require('@condo/domains/common/constants/errors')

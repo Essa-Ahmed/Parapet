@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { SberIdIdentityIntegration } = require('./SberIdIdentityIntegration')
 

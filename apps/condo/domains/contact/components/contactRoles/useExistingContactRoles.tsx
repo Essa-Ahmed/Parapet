@@ -2,7 +2,7 @@ import get from 'lodash/get'
 import { useEffect, useState } from 'react'
 
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 import { ContactRole } from '@condo/domains/contact/utils/clientSchema'
 

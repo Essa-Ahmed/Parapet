@@ -4,10 +4,10 @@
 
 const { get } = require('lodash')
 
-const { GQLError,  GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const { getById, find } = require('@open-condo/keystone/schema')
+const { GQLError,  GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const { getById, find } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/banking/access/BankAccount')
 const { CLASSIFICATION_CODE_IS_INVALID,

@@ -3,7 +3,7 @@ import { FilterValue } from 'antd/es/table/interface'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { getFilterIcon } from '@condo/domains/common/components/Table/Filters'
 import { getAddressRender, getDateRender } from '@condo/domains/common/components/Table/Renders'

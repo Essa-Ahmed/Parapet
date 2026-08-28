@@ -2,7 +2,7 @@ import { Row, Col, Typography } from 'antd'
 import Big from 'big.js'
 import React, { useMemo, CSSProperties } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 
 import { getMoneyRender } from '@condo/domains/common/components/Table/Renders'

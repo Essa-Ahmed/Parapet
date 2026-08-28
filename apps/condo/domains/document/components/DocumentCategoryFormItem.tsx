@@ -2,8 +2,8 @@ import { Form } from 'antd'
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Select } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Select } from '@parapet/ui'
 
 import { DocumentCategory } from '@condo/domains/document/utils/clientSchema'
 

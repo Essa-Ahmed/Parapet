@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { catchErrorFrom } = require('@open-condo/keystone/test.utils')
+const { GQLError } = require('@parapet/keystone/errors')
+const { catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 const { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } = require('@condo/domains/user/constants/common')
 const { GQL_ERRORS } = require('@condo/domains/user/constants/errors')

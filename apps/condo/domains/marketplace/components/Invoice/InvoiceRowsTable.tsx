@@ -4,8 +4,8 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { Table } from '@condo/domains/common/components/Table/Index'
 import { getTableCellRenderer } from '@condo/domains/common/components/Table/Renders'

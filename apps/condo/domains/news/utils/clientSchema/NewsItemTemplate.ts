@@ -9,7 +9,7 @@ import {
     QueryAllNewsItemTemplatesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { NewsItemTemplate as NewsItemTemplateGQL } from '@condo/domains/news/gql'
 

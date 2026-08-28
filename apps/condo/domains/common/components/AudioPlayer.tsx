@@ -2,10 +2,10 @@ import { css } from '@emotion/react'
 import { Select } from 'antd'
 import React, { CSSProperties, useCallback, useEffect, useRef, useState } from 'react'
 
-import { PauseFilled, PlayFilled } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { PauseFilled, PlayFilled } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { getRedirectUrl } from '@condo/domains/common/hooks/useDownloadFileFromServer'
 

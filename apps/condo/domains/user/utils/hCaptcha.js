@@ -1,9 +1,9 @@
 const { isEmpty, get, isObject } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { CAPTCHA_CHECK_ENABLED } = require('@app/condo/domains/common/constants/featureflags')
 const { REQUEST_SOURCES, getRequestSource } = require('@condo/domains/common/utils/request')

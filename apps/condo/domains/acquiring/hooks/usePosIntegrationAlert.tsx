@@ -1,7 +1,7 @@
 import { useGetB2BAppContextWithPosIntegrationConfigQuery } from '@app/condo/gql'
 import { useCallback, useMemo, useState } from 'react'
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 import { B2BAppFrame } from '@condo/domains/miniapp/components/B2BAppFrame'
 

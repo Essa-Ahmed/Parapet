@@ -7,9 +7,9 @@ import uniq from 'lodash/uniq'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button } from '@parapet/ui'
 
 import LoadingOrErrorPage from '@condo/domains/common/components/containers/LoadingOrErrorPage'
 import { B2BAppContext } from '@condo/domains/miniapp/utils/clientSchema'

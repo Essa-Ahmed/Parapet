@@ -1,4 +1,4 @@
-const { createTask } = require('@open-condo/keystone/tasks')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { closeCompletedTicketsCron: closeCompletedTickets } = require('./closeCompletedTickets')
 const { exportIncidents } = require('./exportIncidents')

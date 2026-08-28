@@ -1,9 +1,9 @@
 import { useGetB2BAppsWithMessageSettingsQuery, useGetEmployeeB2BAppRolesForSpecificAppsQuery } from '@app/condo/gql'
 import { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import {
     B2B_APP_MESSAGE_TYPES,

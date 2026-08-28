@@ -5,13 +5,13 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 
 const { DocumentCategory: DocumentCategoryGQL } = require('@condo/domains/document/gql')
 const { Document: DocumentGQL } = require('@condo/domains/document/gql')
-const { getUploadingFile } = require('@open-condo/keystone/test.utils')
+const { getUploadingFile } = require('@parapet/keystone/test.utils')
 const path = require('path')
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 /* AUTOGENERATE MARKER <IMPORT> */
 
 

@@ -4,8 +4,8 @@ const { Readable } = require('stream')
 
 const carbone = require('carbone')
 
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 const { EXCEL, DOCX } = require('@condo/domains/common/constants/export')
 

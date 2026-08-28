@@ -2,8 +2,8 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Menu, Close } from '@open-condo/icons'
-import { Button, Space, Typography } from '@open-condo/ui'
+import { Menu, Close } from '@parapet/icons'
+import { Button, Space, Typography } from '@parapet/ui'
 
 import { useCreateAppContext } from '@/domains/common/components/CreateAppContext'
 import { useAuth } from '@/domains/user/utils/auth'

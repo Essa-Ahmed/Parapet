@@ -10,7 +10,7 @@ const {
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestPhone,

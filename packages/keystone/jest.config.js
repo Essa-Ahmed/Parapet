@@ -5,7 +5,7 @@ module.exports = {
     projects: [
         {
             testRunner: 'jasmine2',
-            displayName: '@open-condo/keystone',
+            displayName: '@parapet/keystone',
             testEnvironment: 'node',
             testMatch: ['<rootDir>/**/*.spec.js'],
             transform: {

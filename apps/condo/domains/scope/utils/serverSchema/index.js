@@ -3,8 +3,8 @@
  * In most cases you should not change it by hands
  * Please, don't remove `AUTOGENERATE MARKER`s
  */
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const { find } = require('@open-condo/keystone/schema')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const { find } = require('@parapet/keystone/schema')
 
 const { GqlWithKnexLoadList } = require('@condo/domains/common/utils/serverSchema')
 const { EXPORT_PROPERTY_SCOPE_MUTATION } = require('@condo/domains/scope/gql')

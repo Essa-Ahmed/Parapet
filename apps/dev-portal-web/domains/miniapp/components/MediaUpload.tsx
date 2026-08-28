@@ -2,9 +2,9 @@ import { notification, Form, Upload } from 'antd'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Download } from '@open-condo/icons'
-import { Typography, Button, Space } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Download } from '@parapet/icons'
+import { Typography, Button, Space } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { useFileValidator } from '@/domains/miniapp/hooks/useFileValidator'
 

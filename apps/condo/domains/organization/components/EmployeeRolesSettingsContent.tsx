@@ -28,11 +28,11 @@ import React, {
 import {
     IUseCreateActionType,
     IUseSoftDeleteActionType, IUseUpdateActionType,
-} from '@open-condo/codegen/generate.hooks'
-import { Close } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { ActionBar, ActionBarProps, Button, Checkbox, Tooltip } from '@open-condo/ui'
+} from '@parapet/codegen/generate.hooks'
+import { Close } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { ActionBar, ActionBarProps, Button, Checkbox, Tooltip } from '@parapet/ui'
 
 import {
     EXPANDABLE_COLUMN_STUB,

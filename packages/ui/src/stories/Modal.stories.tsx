@@ -6,7 +6,7 @@ import {
     Modal as Component,
     Typography,
     Tabs,
-} from '@open-condo/ui/src'
+} from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

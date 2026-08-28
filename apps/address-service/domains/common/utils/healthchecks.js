@@ -1,6 +1,6 @@
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { DADATA_PROVIDER } = require('@address-service/domains/common/constants/providers')
 const { DadataHealthChecker } = require('@address-service/domains/common/utils/services/DadataHealthChecker')

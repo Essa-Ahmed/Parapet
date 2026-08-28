@@ -1,10 +1,10 @@
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
+const { i18n } = require('@parapet/locales/loader')
 
 const { setLocaleForKeystoneContext } = require('@condo/domains/common/utils/serverSchema/setLocaleForKeystoneContext')
 const { TICKET_CREATED_TYPE } = require('@condo/domains/notification/constants/constants')

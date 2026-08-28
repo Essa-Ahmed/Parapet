@@ -7,7 +7,7 @@ import { UserTypeType } from '@app/condo/schema'
 import dayjs, { ConfigType, Dayjs } from 'dayjs'
 import { useCallback, useMemo } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { SUPERVISED_TICKET_SOURCE } from '@condo/domains/common/constants/featureflags'
 

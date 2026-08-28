@@ -2,8 +2,8 @@ import { FormInstance } from 'antd'
 import dayjs, { Dayjs } from 'dayjs'
 import { FC, CSSProperties, useCallback, useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useIntl } from '@open-condo/next/intl'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useIntl } from '@parapet/next/intl'
 
 import DateRangePicker from '@condo/domains/common/components/Pickers/DateRangePicker'
 import { useDateRangeSearch } from '@condo/domains/common/hooks/useDateRangeSearch'

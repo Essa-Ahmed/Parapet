@@ -6,9 +6,9 @@
 
 const Big = require('big.js')
 
-const { generateServerUtils } = require('@open-condo/codegen/generate.server.utils')
-const { execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const { find, getById } = require('@open-condo/keystone/schema')
+const { generateServerUtils } = require('@parapet/codegen/generate.server.utils')
+const { execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const { find, getById } = require('@parapet/keystone/schema')
 
 const { PAYMENT_DONE_STATUS, PAYMENT_WITHDRAWN_STATUS } = require('@condo/domains/acquiring/constants/payment')
 const { REGISTER_BILLING_RECEIPTS_MUTATION } = require('@condo/domains/billing/gql')

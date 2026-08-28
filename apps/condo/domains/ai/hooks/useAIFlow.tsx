@@ -6,11 +6,11 @@ import { ExecutionAiFlowTask } from '@app/condo/schema'
 import getConfig from 'next/config'
 import { useState, useMemo, useCallback, useEffect, useRef } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useMessagingConnection, useMessagingChannels, useMessagingSubscription } from '@open-condo/messaging/hooks'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useMessagingConnection, useMessagingChannels, useMessagingSubscription } from '@parapet/messaging/hooks'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import {
     FLOW_TYPES_LIST,

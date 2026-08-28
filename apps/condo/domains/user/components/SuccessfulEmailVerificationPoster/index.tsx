@@ -1,8 +1,8 @@
 import { Row, Col } from 'antd'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Typography } from '@parapet/ui'
 
 import styles from './styles.module.css'
 

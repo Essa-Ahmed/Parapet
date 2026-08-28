@@ -1,8 +1,8 @@
 import React, { ComponentProps } from 'react'
 
-import { PlusCircle } from '@open-condo/icons'
-import { Card as Component, CardButtonProps } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+import { PlusCircle } from '@parapet/icons'
+import { Card as Component, CardButtonProps } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { Meta, StoryFn, StoryObj } from '@storybook/react-webpack5'
 

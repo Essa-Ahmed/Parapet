@@ -1,10 +1,10 @@
 import React, { useMemo } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Space, Typography } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Space, Typography } from '@parapet/ui'
 
 import { useAIContext } from '@condo/domains/ai/components/AIContext'
 import { AIFlowButton } from '@condo/domains/ai/components/AIFlowButton'

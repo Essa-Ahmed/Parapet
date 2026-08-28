@@ -3,7 +3,7 @@ import { Gutter } from 'antd/lib/grid/row'
 import dayjs from 'dayjs'
 import React, { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 import DatePicker from '@condo/domains/common/components/Pickers/DatePicker'

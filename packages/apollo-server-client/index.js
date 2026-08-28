@@ -7,7 +7,7 @@ const FormData = require('form-data')
 const { chunk: splitArray, isFunction } = require('lodash')
 const fetch = require('node-fetch')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { MAX_REQUESTS_IN_BATCH, MAX_MODIFY_OPERATIONS_IN_REQUEST, MAX_RETRIES_ON_NETWORK_ERROR, LOAD_CHUNK_SIZE } = require('./constants')
 const { SIGNIN_BY_EMAIL_MUTATION, SIGNIN_BY_PHONE_AND_PASSWORD_MUTATION } = require('./lib/gql')

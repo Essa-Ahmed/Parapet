@@ -3,7 +3,7 @@ const crypto = require('crypto')
 const dayjs = require('dayjs')
 const { map } = require('lodash')
 
-const { allItemsQueryByChunks, itemsQuery } = require('@open-condo/keystone/schema')
+const { allItemsQueryByChunks, itemsQuery } = require('@parapet/keystone/schema')
 
 const { md5 } = require('@condo/domains/common/utils/crypto')
 

@@ -1,7 +1,7 @@
 import { CachePersistor, LocalStorageWrapper } from 'apollo3-cache-persist'
 import { createContext, useContext } from 'react'
 
-import { isDebug } from '@open-condo/miniapp-utils/helpers/environment'
+import { isDebug } from '@parapet/miniapp-utils/helpers/environment'
 
 import { APOLLO_PERSISTED_CACHE_KEY } from '../constants'
 

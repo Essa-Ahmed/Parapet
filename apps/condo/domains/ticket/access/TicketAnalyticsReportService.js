@@ -3,7 +3,7 @@
  */
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 const { checkUserEmploymentInOrganizations } = require('@condo/domains/organization/utils/accessSchema')
 

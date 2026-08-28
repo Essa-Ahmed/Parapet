@@ -6,7 +6,7 @@ const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     PUBLISH_REQUEST_APPROVED_STATUS,

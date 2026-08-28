@@ -5,8 +5,8 @@ const { capitalize, isNil } = require('lodash')
 const { customAlphabet } = require('nanoid')
 
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { normalizePhone } = require('@condo/domains/common/utils/phone')

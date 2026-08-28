@@ -1,4 +1,4 @@
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils/helpers/uuid')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils/helpers/uuid')
 
 const { getKVClient } = require('./kv')
 

@@ -4,9 +4,9 @@ import { Gutter } from 'antd/lib/grid/row'
 import get from 'lodash/get'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
-import { Button, Input, Modal } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
+import { Button, Input, Modal } from '@parapet/ui'
 
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

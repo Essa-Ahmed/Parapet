@@ -4,8 +4,8 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import React from 'react'
 
-import { useEffectOnce } from '@open-condo/miniapp-utils'
-import { useIntl } from '@open-condo/next/intl'
+import { useEffectOnce } from '@parapet/miniapp-utils'
+import { useIntl } from '@parapet/next/intl'
 
 import { COOKIE_MAX_AGE_IN_SEC } from '@condo/domains/common/constants/cookies'
 import { PageComponentType } from '@condo/domains/common/types'

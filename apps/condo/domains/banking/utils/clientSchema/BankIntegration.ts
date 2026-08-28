@@ -9,7 +9,7 @@ import {
     QueryAllBankIntegrationsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { BankIntegration as BankIntegrationGQL } from '@condo/domains/banking/gql'
 

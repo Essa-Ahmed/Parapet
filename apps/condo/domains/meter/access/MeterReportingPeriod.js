@@ -7,8 +7,8 @@ const isEmpty = require('lodash/isEmpty')
 const isNull = require('lodash/isNil')
 const uniq = require('lodash/uniq')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getByCondition, find } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getByCondition, find } = require('@parapet/keystone/schema')
 
 const { getAvailableResidentMeterReportCondition } = require('@condo/domains/meter/utils/serverSchema')
 const {

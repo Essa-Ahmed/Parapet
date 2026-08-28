@@ -3,7 +3,7 @@ import isEmpty from 'lodash/isEmpty'
 import isFunction from 'lodash/isFunction'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { StatusSelect } from '@condo/domains/common/components/StatusSelect'
 import { INVOICE_STATUS_CANCELED, INVOICE_STATUS_COLORS, INVOICE_STATUS_TRANSITIONS, INVOICE_PAYMENT_TYPE_ONLINE, INVOICE_STATUS_PAID } from '@condo/domains/marketplace/constants'

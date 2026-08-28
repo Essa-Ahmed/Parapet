@@ -6,17 +6,17 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import React, { useCallback, useState } from 'react'
 
-import { Search } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { Search } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 import {
     ActionBar,
     Button,
     Dropdown,
     DropdownProps,
     Typography,
-} from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+} from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { PageHeader, PageWrapper, useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'

@@ -1,7 +1,7 @@
 import classNames from 'classnames'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { Carousel, CarouselRef } from '@open-condo/ui/src'
+import { Carousel, CarouselRef } from '@parapet/ui/src'
 
 import { Step } from './step'
 

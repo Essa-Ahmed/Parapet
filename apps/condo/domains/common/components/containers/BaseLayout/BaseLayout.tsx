@@ -4,7 +4,7 @@ import classnames from 'classnames'
 import Router from 'next/router'
 import React, { CSSProperties, FunctionComponent, ElementType } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { useAIContext } from '@condo/domains/ai/components/AIContext'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

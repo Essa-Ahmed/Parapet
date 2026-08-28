@@ -2,8 +2,8 @@ const dayjs = require('dayjs')
 const { get, isEmpty } = require('lodash')
 const { validate: uuidValidate } = require('uuid')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { BANK_INTEGRATION_IDS, BANK_SYNC_TASK_STATUS } = require('@condo/domains/banking/constants')
 const { BankAccount, BankTransaction, BankContractorAccount, predictTransactionClassification, BankSyncTask, BankIntegrationAccountContext } = require('@condo/domains/banking/utils/serverSchema')

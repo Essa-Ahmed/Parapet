@@ -12,8 +12,8 @@ const path = require('path')
 
 const { faker } = require('@faker-js/faker')
 
-const { updateAppEnvFile } = require('@open-condo/cli')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { updateAppEnvFile } = require('@parapet/cli')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { B2BApp, B2BAppAccessRightSet, B2BAppAccessRight } = require('@condo/domains/miniapp/utils/serverSchema')
 const { SERVICE } = require('@condo/domains/user/constants/common')

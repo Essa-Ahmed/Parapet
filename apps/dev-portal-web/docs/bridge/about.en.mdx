@@ -5,13 +5,13 @@ Condo Bridge is a JS library that allows the frontend of your mini-application t
 To install the library, just run the following command according to your package manager:
 <Tabs labels={['npm', 'yarn', 'pnpm']}>
     ```bash
-    npm i @open-condo/bridge
+    npm i @parapet/bridge
     ```
     ```bash
-    yarn add @open-condo/bridge
+    yarn add @parapet/bridge
     ```
     ```bash
-    pnpm i @open-condo/bridge
+    pnpm i @parapet/bridge
     ```
 </Tabs>
 
@@ -21,7 +21,7 @@ You can use bridge either within your frontend framework or directly in the brow
 
 <Tabs labels={['JS', '<script/>']}>
     ```typescript
-    import bridge from '@open-condo/bridge'
+    import bridge from '@parapet/bridge'
 
     // Send event
     bridge.send('<event-name>')
@@ -38,7 +38,7 @@ You can use bridge either within your frontend framework or directly in the brow
         })
     ```
     ```html
-    <script src="https://unpkg.com/@open-condo/bridge/dist/browser.min.js"></script>
+    <script src="https://unpkg.com/@parapet/bridge/dist/browser.min.js"></script>
     <script>
         condoBridge.send('<event-name>')
     </script>
@@ -125,7 +125,7 @@ Unsubscribes a function from event listening
 **Example**
 
 ```typescript
-import bridge, { type CondoBridgeSubscriptionListener } from '@open-condo/bridge'
+import bridge, { type CondoBridgeSubscriptionListener } from '@parapet/bridge'
 
 
 const myListener: CondoBridgeSubscriptionListener = (event) => {

@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { ArrowLeft } from '@open-condo/icons'
-import { Space, Typography } from '@open-condo/ui/src'
+import { ArrowLeft } from '@parapet/icons'
+import { Space, Typography } from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

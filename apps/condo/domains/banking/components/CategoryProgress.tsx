@@ -2,9 +2,9 @@ import { Row, Col, Progress } from 'antd'
 import isNull from 'lodash/isNull'
 import React from 'react'
 
-import { AlertCircle } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Space } from '@open-condo/ui'
+import { AlertCircle } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Space } from '@parapet/ui'
 
 import { Tooltip } from '@condo/domains/common/components/Tooltip'
 import { colors } from '@condo/domains/common/constants/style'

@@ -4,20 +4,20 @@ const dayjs = require('dayjs')
 const express = require('express')
 const nock = require('nock')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { initTestExpressApp, getTestExpressApp } = require('@open-condo/keystone/test.utils')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { initTestExpressApp, getTestExpressApp } = require('@parapet/keystone/test.utils')
 const {
     WEBHOOK_PAYLOAD_STATUS_PENDING,
     WEBHOOK_PAYLOAD_STATUS_SENT,
     WEBHOOK_PAYLOAD_STATUS_ERROR,
     WEBHOOK_PAYLOAD_TIMEOUT_IN_MS,
-} = require('@open-condo/webhooks/constants')
+} = require('@parapet/webhooks/constants')
 const {
     WebhookPayload,
     createTestWebhookPayload,
     softDeleteTestWebhookPayload,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
-const { getWebhookRegularTasks } = require('@open-condo/webhooks/tasks/regularTasks')
+} = require('@parapet/webhooks/schema/utils/testSchema')
+const { getWebhookRegularTasks } = require('@parapet/webhooks/tasks/regularTasks')
 
 const BASE_URL = 'http://test-webhook-server.local'
 const SUCCESS_PATH = '/success'

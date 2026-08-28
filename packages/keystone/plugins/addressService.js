@@ -2,11 +2,11 @@ const get = require('lodash/get')
 
 const {
     createInstance: createAddressServiceClientInstance,
-} = require('@open-condo/clients/address-service-client')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { composeResolveInputHook } = require('@open-condo/keystone/plugins/utils')
-const { ADDRESS_META_FIELD } = require('@open-condo/keystone/plugins/utils/addressMetaDefinition')
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
+} = require('@parapet/clients/address-service-client')
+const { getLogger } = require('@parapet/keystone/logging')
+const { composeResolveInputHook } = require('@parapet/keystone/plugins/utils')
+const { ADDRESS_META_FIELD } = require('@parapet/keystone/plugins/utils/addressMetaDefinition')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
 
 const logger = getLogger('address-service-plugin')
 

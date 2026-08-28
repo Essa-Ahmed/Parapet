@@ -4,8 +4,8 @@ import get from 'lodash/get'
 import uniqBy from 'lodash/uniqBy'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { Loader } from '@condo/domains/common/components/Loader'
 import { B2BAppContext, B2BAppPermission, B2BAppRole } from '@condo/domains/miniapp/utils/clientSchema'

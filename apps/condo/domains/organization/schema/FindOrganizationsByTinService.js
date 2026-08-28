@@ -4,12 +4,12 @@
 
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { GQLCustomSchema, find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { GQLCustomSchema, find } = require('@parapet/keystone/schema')
 
 const { COMMON_ERRORS } = require('@condo/domains/common/constants/errors')
 const { USER_WHITE_LIST_FOR_FIND_ORGANIZATIONS_BY_TIN } = require('@condo/domains/common/constants/featureflags')

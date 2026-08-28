@@ -1,7 +1,7 @@
 import { Empty } from 'antd'
 import React from 'react'
 
-import { Typography, Space, Button } from '@open-condo/ui'
+import { Typography, Space, Button } from '@parapet/ui'
 
 import styles from './EmptyView.module.css'
 

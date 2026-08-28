@@ -1,9 +1,9 @@
 import { PaymentStatusType } from '@app/condo/schema'
 import get from 'lodash/get'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Typography } from '@parapet/ui'
 
 import PaymentsTable from '@condo/domains/acquiring/components/payments/PaymentsTable'
 import { Payment } from '@condo/domains/acquiring/utils/clientSchema'

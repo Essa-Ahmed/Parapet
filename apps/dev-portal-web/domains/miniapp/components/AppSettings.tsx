@@ -1,7 +1,7 @@
 import { Row, Col, Divider } from 'antd'
 import React from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import type { RowProps } from 'antd'
 

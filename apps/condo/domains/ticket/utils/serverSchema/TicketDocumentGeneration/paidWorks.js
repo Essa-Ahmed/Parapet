@@ -6,9 +6,9 @@ const { get } = require('lodash')
 const n2words = require('n2words')
 dayjs.extend(localizedFormat)
 
-const { FinanceInfoClient } = require('@open-condo/clients/finance-info-client/FinanceInfoClient')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { FinanceInfoClient } = require('@parapet/clients/finance-info-client/FinanceInfoClient')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { RU_LOCALE } = require('@condo/domains/common/constants/locale')
 const { buildExportFile, DOCX_FILE_META } = require('@condo/domains/common/utils/createExportFile')

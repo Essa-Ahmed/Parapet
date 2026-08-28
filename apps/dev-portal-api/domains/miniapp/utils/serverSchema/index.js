@@ -4,8 +4,8 @@
  * Please, don't remove `AUTOGENERATE MARKER`s
  */
 
-const { generateServerUtils } = require('@open-condo/codegen/generate.server.utils')
-const { execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
+const { generateServerUtils } = require('@parapet/codegen/generate.server.utils')
+const { execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
 
 const {
     PUBLISH_B2B_APP_MUTATION,

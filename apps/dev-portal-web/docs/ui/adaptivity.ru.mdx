@@ -11,7 +11,7 @@
 
 Получить данные значения для динамической обработки можно следующим образом:
 ```typescript
-import { BREAKPOINTS } from '@open-condo/ui/hooks'
+import { BREAKPOINTS } from '@parapet/ui/hooks'
 
 console.log(BREAKPOINTS.TABLET_LARGE) // 768
 ```
@@ -25,7 +25,7 @@ console.log(BREAKPOINTS.TABLET_LARGE) // 768
 
 ```typescript jsx
 import React from 'react'
-import { useContainerSize } from '@open-condo/ui/hooks'
+import { useContainerSize } from '@parapet/ui/hooks'
 const MIN_COL_WIDTH = 250
 
 const CardGrid: React.FC = () => {
@@ -48,7 +48,7 @@ const CardGrid: React.FC = () => {
 
 Хук `useBreakpoints` возвращает объект со всеми активными брейкпоинтами. Так например выглядит данные при ширине окна в `900px`:
 ```typescript
-import { useBreakpoints } from '@open-condo/ui/hooks'
+import { useBreakpoints } from '@parapet/ui/hooks'
 
 const breakpoints = useBreakpoints()
 
@@ -58,7 +58,7 @@ console.log(breakpoints.DESKTOP_SMALL) // false, 900px < 992px
 ```
 Таким образом, чтобы поменять расположение на всех планшетах, нужно сделать следующее условие:
 ```typescript
-import { useBreakpoints } from '@open-condo/ui/hooks'
+import { useBreakpoints } from '@parapet/ui/hooks'
 
 const breakpoints = useBreakpoints()
 

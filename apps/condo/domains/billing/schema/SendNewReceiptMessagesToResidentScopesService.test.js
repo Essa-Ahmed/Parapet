@@ -5,13 +5,13 @@ const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 const { isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient, makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError, waitFor, catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestBillingIntegration,

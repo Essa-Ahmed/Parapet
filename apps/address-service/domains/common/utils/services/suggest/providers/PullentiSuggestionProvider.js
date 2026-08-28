@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 const uniqBy = require('lodash/uniqBy')
 
-const { createInstance } = require('@open-condo/clients/pullenti-client')
+const { createInstance } = require('@parapet/clients/pullenti-client')
 
 const { HEURISTIC_TYPE_FIAS_ID, HEURISTIC_TYPE_FALLBACK } = require('@address-service/domains/common/constants/heuristicTypes')
 const { PULLENTI_PROVIDER } = require('@address-service/domains/common/constants/providers')

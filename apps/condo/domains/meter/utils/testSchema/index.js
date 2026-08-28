@@ -8,7 +8,7 @@ const dayjs = require('dayjs')
 const { faker } = require('@faker-js/faker')
 const { get } = require('lodash')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { MeterResource: MeterResourceGQL } = require('@condo/domains/meter/gql')
 const { MeterReadingSource: MeterReadingSourceGQL } = require('@condo/domains/meter/gql')
@@ -47,7 +47,7 @@ const MeterUserSetting = generateGQLTestUtils(MeterUserSettingGQL)
 
 const { COLD_WATER_METER_RESOURCE_ID } = require('@condo/domains/meter/constants/constants')
 const { makeClientWithServiceConsumer } = require('@condo/domains/resident/utils/testSchema')
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 const { EXCEL } = require('@condo/domains/common/constants/export')
 const {
     makeContextWithOrganizationAndIntegrationAsAdmin,

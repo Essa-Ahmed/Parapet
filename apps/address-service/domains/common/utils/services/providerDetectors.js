@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { DADATA_PROVIDER, GOOGLE_PROVIDER, PULLENTI_PROVIDER } = require('@address-service/domains/common/constants/providers')
 const {

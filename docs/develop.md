@@ -106,7 +106,7 @@ We use Jest as our primarily test runner. To launch tests in `apps/condo` - use 
 
 ### TESTS_FAKE_CLIENT_MODE
 
-`@open-condo/keystone/test.utils` can work in two modes:
+`@parapet/keystone/test.utils` can work in two modes:
  1. Real client mode. Allow sending HTTP/1.1 requests to a remote server
  2. Fake client mode. Allow using fake express requests by `supertest` lib 
 

@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/migrator?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/migrator
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/migrator?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/migrator
 
-# `@open-condo/migrator` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/migrator` [![NPM][npm-badge-link]][npm-pkg-link]
 > CLI util to run code and infrastructure migrations for Parapet-based applications.
 > 
 > **NOTE**: The documentation below describes how to use these package, 
@@ -26,11 +26,11 @@
 You can use package in your [condo](https://github.com/open-condo-software/condo) monorepo fork 
 by running the following command to build package:
 ```bash
-yarn workspace @open-condo/migrator build
+yarn workspace @parapet/migrator build
 ```
 And then the one to run it:
 ```bash
-npx @open-condo/migrator --help
+npx @parapet/migrator --help
 ```
 
 ## Remote usage
@@ -39,19 +39,19 @@ npx @open-condo/migrator --help
 
 You can use migrator on remote instances without installing additional packages by running:
 ```bash
-npx @open-condo/migrator@latest --help
+npx @parapet/migrator@latest --help
 ```
 
 ### With installation
 
 Or alternatively you can install it with:
 ```bash
-yarn add -D @open-condo/migrator
+yarn add -D @parapet/migrator
 ```
 
 And then run with:
 ```bash
-npx @open-condo/migrator --help
+npx @parapet/migrator --help
 ```
 
 ## How to run migration commands
@@ -60,12 +60,12 @@ npx @open-condo/migrator --help
 
 You can use the following command to explore list of all available commands:
 ```bash
-npx @open-condo/migrator --help
+npx @parapet/migrator --help
 ```
 
 Then you can explore command arguments / description by running the following:
 ```bash
-npx @open-condo/migrator <command> --help
+npx @parapet/migrator <command> --help
 ```
 
 ### Running command locally
@@ -73,13 +73,13 @@ npx @open-condo/migrator <command> --help
 You can migrate whole monorepo by running command from monorepo root. For example:
 
 ```bash
-npx @open-condo/migrator add-apps-kv-prefixes
+npx @parapet/migrator add-apps-kv-prefixes
 ```
 
 Or you can more precisely run it for single / multiple apps:
 
 ```bash
-npx @open-condo/migrator add-apps-kv-prefixes -f condo address-service
+npx @parapet/migrator add-apps-kv-prefixes -f condo address-service
 ```
 
 ### Running command on remote environments
@@ -90,7 +90,7 @@ since environment variables are passed from external tools and apps are deployed
 For this scenarios you can migrate single app at a time by running commands like this:
 
 ```bash
-REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @open-condo/migrator add-apps-kv-prefixes -f condo
+REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add-apps-kv-prefixes -f condo
 ```
 
 > NOTE: You can remove REDIS_URL=** part if environment variables are already set (from `export` or other external tool)
@@ -99,7 +99,7 @@ You can also run migrator from specific app folder instead of using `--filter` a
 
 ```bash
 cd apps/condo
-npx @open-condo/migrator add-apps-kv-prefixes
+npx @parapet/migrator add-apps-kv-prefixes
 ```
 
 

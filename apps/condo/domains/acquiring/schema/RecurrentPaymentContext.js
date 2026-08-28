@@ -6,9 +6,9 @@ const dayjs = require('dayjs')
 const get = require('lodash/get')
 const isNil = require('lodash/isNil')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/RecurrentPaymentContext')
 const {

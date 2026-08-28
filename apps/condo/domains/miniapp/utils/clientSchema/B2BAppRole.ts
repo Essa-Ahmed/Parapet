@@ -9,7 +9,7 @@ import {
     QueryAllB2BAppRolesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { B2BAppRole as B2BAppRoleGQL } from '@condo/domains/miniapp/gql'
 

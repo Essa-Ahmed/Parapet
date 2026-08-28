@@ -8,13 +8,13 @@ const map = require('lodash/map')
 const set = require('lodash/set')
 const zip = require('lodash/zip')
 
-const { expectToThrowForeignKeyConstraintViolationError } = require('@open-condo/keystone/test.utils')
+const { expectToThrowForeignKeyConstraintViolationError } = require('@parapet/keystone/test.utils')
 const {
     makeLoggedInAdminClient,
     makeClient,
     expectToThrowAuthenticationError,
     expectToThrowAccessDeniedErrorToResult, expectToThrowGQLError, catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { UUID_REGEXP } = require('@condo/domains/common/constants/regexps')
 const {

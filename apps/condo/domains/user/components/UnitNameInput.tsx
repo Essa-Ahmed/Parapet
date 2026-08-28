@@ -6,8 +6,8 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography } from '@parapet/ui'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import Select, { CustomSelectProps } from '@condo/domains/common/components/antd/Select'

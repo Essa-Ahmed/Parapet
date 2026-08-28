@@ -6,7 +6,7 @@
 
 const { gql } = require('graphql-tag')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { INVOICE_FIELDS } = require('@condo/domains/marketplace/gql')
 const { METER_READING_MAX_VALUES_COUNT } = require('@condo/domains/meter/constants/constants')

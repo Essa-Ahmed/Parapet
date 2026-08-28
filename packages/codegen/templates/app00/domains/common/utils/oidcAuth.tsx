@@ -4,8 +4,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useCallback, useContext, useEffect, useMemo, useState } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
 
 import { useLaunchParams } from '@{{name}}/domains/common/hooks/useLaunchParams'
 import { LoadingOrError } from '@{{name}}/domains/common/components/containers/LoadingOrError'

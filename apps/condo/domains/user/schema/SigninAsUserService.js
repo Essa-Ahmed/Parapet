@@ -4,9 +4,9 @@
 
 const { getItem } = require('@open-keystone/server-side-graphql-client')
 
-const { GQLError, GQLErrorCode: { FORBIDDEN, BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { FORBIDDEN, BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/user/access/SigninAsUserService')
 

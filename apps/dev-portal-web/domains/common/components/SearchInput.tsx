@@ -1,7 +1,7 @@
 import React, { useCallback } from 'react'
 
-import { Search } from '@open-condo/icons'
-import { Input } from '@open-condo/ui'
+import { Search } from '@parapet/icons'
+import { Input } from '@parapet/ui'
 
 import { useSearch } from '@/domains/common/hooks/useSearch'
 

@@ -7,9 +7,9 @@ import get from 'lodash/get'
 import Head from 'next/head'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Typography } from '@parapet/ui'
 
 import {
     PageHeader,

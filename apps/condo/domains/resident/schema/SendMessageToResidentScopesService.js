@@ -4,8 +4,8 @@
 
 const { isEmpty } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { SUCCESS_STATUS } = require('@condo/domains/common/constants')
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')

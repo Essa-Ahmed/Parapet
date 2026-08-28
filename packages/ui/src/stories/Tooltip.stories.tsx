@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Tooltip as Component, Typography } from '@open-condo/ui/src'
+import { Tooltip as Component, Typography } from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

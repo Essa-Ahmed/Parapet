@@ -3,7 +3,7 @@
  */
 const index = require('@app/condo/index')
 
-const { setFakeClientMode, setFeatureFlag } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, setFeatureFlag } = require('@parapet/keystone/test.utils')
 
 const { RETENTION_LOOPS_ENABLED } = require('@condo/domains/common/constants/featureflags')
 

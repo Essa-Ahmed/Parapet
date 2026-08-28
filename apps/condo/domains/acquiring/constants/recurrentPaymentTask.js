@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const recurrentPaymentConf = conf.RECURRENT_PAYMENT_CONFIG ? JSON.parse(conf.RECURRENT_PAYMENT_CONFIG) : {
     pageSize: 10,

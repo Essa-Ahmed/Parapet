@@ -5,13 +5,13 @@ Condo Bridge – это JS-библиотека, позволяющая инте
 Чтобы установить библиотеку, просто выполните следующую команду в соответствии с вашим пакетным менеджером:
 <Tabs labels={['npm', 'yarn', 'pnpm']}>
     ```bash
-    npm i @open-condo/bridge
+    npm i @parapet/bridge
     ```
     ```bash
-    yarn add @open-condo/bridge
+    yarn add @parapet/bridge
     ```
     ```bash
-    pnpm i @open-condo/bridge
+    pnpm i @parapet/bridge
     ```
 </Tabs>
 
@@ -21,7 +21,7 @@ Condo Bridge – это JS-библиотека, позволяющая инте
 
 <Tabs labels={['JS', '<script/>']}>
     ```typescript
-    import bridge from '@open-condo/bridge'
+    import bridge from '@parapet/bridge'
 
     // Send event
     bridge.send('<event-name>')
@@ -38,7 +38,7 @@ Condo Bridge – это JS-библиотека, позволяющая инте
         })
     ```
     ```html
-        <script src="https://unpkg.com/@open-condo/bridge/dist/browser.min.js"></script>
+        <script src="https://unpkg.com/@parapet/bridge/dist/browser.min.js"></script>
         <script>
             condoBridge.send('<event-name>')
         </script>
@@ -121,7 +121,7 @@ if (type === 'CondoWebAppResizeWindowResult') {
 **Пример использования:**
 
 ```typescript
-import bridge, { type CondoBridgeSubscriptionListener } from '@open-condo/bridge'
+import bridge, { type CondoBridgeSubscriptionListener } from '@parapet/bridge'
 
 
 const myListener: CondoBridgeSubscriptionListener = (event) => {

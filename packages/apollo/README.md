@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/apollo?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/apollo
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/apollo?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/apollo
 
-# `@open-condo/apollo` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/apollo` [![NPM][npm-badge-link]][npm-pkg-link]
 > A wrapper over `@apollo/client` that allows you to use persistent cache from local storage,
 > configure TTL, invalidate cache, and use a single configuration for getServerSideProps, SSR, and CSR.
 
@@ -38,12 +38,12 @@
 
 #### Install all (NPM)
 ```bash
-npm i @open-condo/apollo react react-dom @apollo/client
+npm i @parapet/apollo react react-dom @apollo/client
 ```
 
 #### Install all (Yarn)
 ```bash
-yarn add @open-condo/apollo react react-dom  @apollo/client
+yarn add @parapet/apollo react react-dom  @apollo/client
 ```
 
 ## Usage
@@ -52,14 +52,14 @@ yarn add @open-condo/apollo react react-dom  @apollo/client
 
 #### Init utils
 
-To start using `@open-condo/apollo` in your application, you must first configure `ApolloHelper`
+To start using `@parapet/apollo` in your application, you must first configure `ApolloHelper`
 and generate the necessary utilities. To do this, paste the following code somewhere in your application:
 
 ```typescript
 // ./lib/apollo.ts
 
-import { ApolloHelper } from '@open-condo/apollo'
-import type { InitCacheConfig, InitializeApollo, UseApollo } from '@open-condo/apollo'
+import { ApolloHelper } from '@parapet/apollo'
+import type { InitCacheConfig, InitializeApollo, UseApollo } from '@parapet/apollo'
 import type { NormalizedCacheObject, ApolloClient } from '@apollo/client'
 
 const serverUrl = process.env.SERVER_URL || 'http://localhost:3000'
@@ -89,7 +89,7 @@ which you can pass to your apps child components via standard `ApolloProvider`:
 ```typescript jsx
 import { ApolloProvider } from '@apollo/client'
 
-import { CachePersistorContext } from '@open-condo/apollo'
+import { CachePersistorContext } from '@parapet/apollo'
 
 import type { AppProps } from 'next/app'
 import type { ReactNode } from 'react'
@@ -121,7 +121,7 @@ to avoid requests while the cache is being loaded.
 import React from 'react'
 
 import { useQuery } from '@apollo/client'
-import { useCachePersistor } from '@open-condo/apollo'
+import { useCachePersistor } from '@parapet/apollo'
 
 const MyComponent: React.FC = () => {
     const { persistor } = useCachePersistor()
@@ -141,8 +141,8 @@ and `extractApolloState` to pass prefetched data to the client:
 
 ```typescript
 import React from 'react'
-import { extractApolloState } from '@open-condo/apollo'
-import { prepareSSRContext } from '@open-condo/miniapp-utils/helpers/apollo'
+import { extractApolloState } from '@parapet/apollo'
+import { prepareSSRContext } from '@parapet/miniapp-utils/helpers/apollo'
 
 import { initializeApollo } from '@/lib/apollo'
 
@@ -173,14 +173,14 @@ export const getServerSideProps: GetServerSideProps = async ({ req, res }) => {
 
 ### List pagination helpers
 
-`@open-condo/apollo` also provides a set of utilities to make it easier for you to work with list pagination.
+`@parapet/apollo` also provides a set of utilities to make it easier for you to work with list pagination.
 To use them, initialise the `ListHelper` class in your `cacheConfig` like so:
 
 ```typescript
 // ./lib/apollo.ts
 
-import { ApolloHelper } from '@open-condo/apollo'
-import type { InitCacheConfig, InitializeApollo, UseApollo } from '@open-condo/apollo'
+import { ApolloHelper } from '@parapet/apollo'
+import type { InitCacheConfig, InitializeApollo, UseApollo } from '@parapet/apollo'
 import type { NormalizedCacheObject, ApolloClient } from '@apollo/client'
 
 const serverUrl = process.env.SERVER_URL || 'http://localhost:3000'
@@ -239,8 +239,8 @@ export const useApollo: UseApollo<ApolloClient<NormalizedCacheObject>> = apolloH
 
 import getConfig from 'next/config'
 
-import { ApolloHelper } from '@open-condo/apollo'
-import type { InitializeApollo, UseApollo } from '@open-condo/apollo'
+import { ApolloHelper } from '@parapet/apollo'
+import type { InitializeApollo, UseApollo } from '@parapet/apollo'
 import type { NormalizedCacheObject, ApolloClient } from '@apollo/client'
 
 const { publicRuntimeConfig: { serviceUrl } } = getConfig()
@@ -280,8 +280,8 @@ You can see more details [here](https://www.apollographql.com/docs/react/network
 
 import getConfig from 'next/config'
 
-import { ApolloHelper } from '@open-condo/apollo'
-import type { InitializeApollo, UseApollo } from '@open-condo/apollo'
+import { ApolloHelper } from '@parapet/apollo'
+import type { InitializeApollo, UseApollo } from '@parapet/apollo'
 import type { NormalizedCacheObject, ApolloClient } from '@apollo/client'
 
 const { publicRuntimeConfig: { serviceUrl, revision } } = getConfig()
@@ -302,7 +302,7 @@ export const useApollo: UseApollo<ApolloClient<NormalizedCacheObject>> = apolloH
 
 ### Cache invalidation
 
-Cache from `@open-condo/apollo` are extended from
+Cache from `@parapet/apollo` are extended from
 [@nerdwallet/apollo-cache-policies](https://github.com/NerdWalletOSS/apollo-cache-policies),
 so you can freely explore and use their TTL mechanism.
 
@@ -346,7 +346,7 @@ const cacheConfig: InitCacheConfig = (cacheOptions) => {
 
 ### Cache identity
 
-`@open-condo/apollo` also provides a cache identification mechanism.
+`@parapet/apollo` also provides a cache identification mechanism.
 It allows not loading cache from `localStorage` if its identity does not match the current clients cache
 (obtained from SSR / CSR). By default, all caches are compared at the following path:
 ```typescript

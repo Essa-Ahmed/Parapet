@@ -1,9 +1,9 @@
 import { TextAreaRef } from 'antd/lib/input/TextArea'
 import { FC, useEffect, useState } from 'react'
 
-import { CheckCircle, Close, RefreshCw, XCircle } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography, Button } from '@open-condo/ui'
+import { CheckCircle, Close, RefreshCw, XCircle } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography, Button } from '@parapet/ui'
 
 import { ProgressLoader } from '@condo/domains/common/components/ProgressLoader'
 

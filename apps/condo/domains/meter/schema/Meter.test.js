@@ -5,7 +5,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeClient, UUID_RE, makeLoggedInAdminClient, waitFor, getRandomString, expectToThrowAccessDeniedErrorToObjects } = require('@open-condo/keystone/test.utils')
+const { makeClient, UUID_RE, makeLoggedInAdminClient, waitFor, getRandomString, expectToThrowAccessDeniedErrorToObjects } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowValidationFailureError,
     expectToThrowAccessDeniedErrorToObj,
@@ -13,7 +13,7 @@ const {
     expectToThrowAuthenticationErrorToObjects,
     catchErrorFrom,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestBillingAccount,

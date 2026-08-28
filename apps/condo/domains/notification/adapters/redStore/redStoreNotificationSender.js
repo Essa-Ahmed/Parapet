@@ -1,7 +1,7 @@
 const { get } = require('lodash')
 
 
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const { APS_RESPONSE_STATUS_SUCCESS } = require('@condo/domains/notification/adapters/apple/constants')
 

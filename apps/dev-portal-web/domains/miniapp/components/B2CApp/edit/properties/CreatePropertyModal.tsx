@@ -5,9 +5,9 @@ import getConfig from 'next/config'
 import React, { useCallback, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Modal, Select, Button, Alert } from '@open-condo/ui'
-import type { SelectProps } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Modal, Select, Button, Alert } from '@parapet/ui'
+import type { SelectProps } from '@parapet/ui'
 
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { useValidations } from '@/domains/common/hooks/useValidations'

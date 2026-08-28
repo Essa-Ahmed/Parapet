@@ -1,8 +1,8 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { BUILDING_ADDRESS_TYPE } = require('@address-service/domains/common/constants/addressTypes')
 const { VALID_DADATA_BUILDING_TYPES } = require('@address-service/domains/common/constants/common')

@@ -1,7 +1,7 @@
 import { useCheckPaymentsFilesExistenceQuery } from '@app/condo/gql'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import PaymentFilesTable from '@condo/domains/acquiring/components/payments/PaymentFilesTable'
 import { useBillingAndAcquiringContexts } from '@condo/domains/billing/components/BillingPageContent/ContextProvider'

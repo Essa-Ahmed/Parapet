@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { useAudio } from '@condo/domains/common/hooks/useAudio'
 import { useBroadcastChannel } from '@condo/domains/common/hooks/useBroadcastChannel'

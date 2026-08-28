@@ -1,4 +1,4 @@
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { CHANNEL_USER, CHANNEL_ORGANIZATION, APP_PREFIX } = require('./topic')
 

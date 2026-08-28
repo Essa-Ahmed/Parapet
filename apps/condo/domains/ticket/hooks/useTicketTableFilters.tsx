@@ -6,14 +6,14 @@ import {
 } from '@app/condo/schema'
 import { useMemo, useState, useEffect } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { QuestionCircle } from '@open-condo/icons'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Typography, Tooltip } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useCachePersistor } from '@parapet/apollo'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { QuestionCircle } from '@parapet/icons'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Typography, Tooltip } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 
 import { getSelectFilterDropdown } from '@condo/domains/common/components/Table/Filters'

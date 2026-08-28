@@ -3,9 +3,9 @@ import isUndefined from 'lodash/isUndefined'
 import { createContext, useContext, useEffect, useState } from 'react'
 import { z } from 'zod'
 
-import { usePostMessageContext, zodSchemaToValidator } from '@open-condo/miniapp-utils/helpers/messaging'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { usePostMessageContext, zodSchemaToValidator } from '@parapet/miniapp-utils/helpers/messaging'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 
 import type { FC, PropsWithChildren } from 'react'

@@ -2,7 +2,7 @@ import { TicketOrganizationSetting, TicketClassifier } from '@app/condo/schema'
 import React, { useEffect, useState } from 'react'
 
 
-import { useCachePersistor } from '@open-condo/apollo'
+import { useCachePersistor } from '@parapet/apollo'
 
 import { TicketOrganizationSetting as TicketSetting } from '@condo/domains/ticket/utils/clientSchema'
 

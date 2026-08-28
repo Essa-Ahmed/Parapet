@@ -2,11 +2,11 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { Close } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert, Button } from '@open-condo/ui'
-import { useBreakpoints } from '@open-condo/ui/hooks'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { Close } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Alert, Button } from '@parapet/ui'
+import { useBreakpoints } from '@parapet/ui/hooks'
 
 import { SERVICE_PROBLEMS_ALERT } from '@condo/domains/common/constants/featureflags'
 

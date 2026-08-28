@@ -5,7 +5,7 @@
 const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { loadListByChunks } = require('@condo/domains/common/utils/serverSchema')
 const access = require('@condo/domains/notification/access/_internalSendNotificationNewMobileAppVersionService')

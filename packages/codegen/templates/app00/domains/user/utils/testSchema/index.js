@@ -5,10 +5,10 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 
 const { User: UserGQL } = require('@{{name}}/domains/user/gql')
-const { makeLoggedInAdminClient, makeLoggedInClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeLoggedInClient } = require('@parapet/keystone/test.utils')
 const { STAFF_USER_TYPE, RESIDENT_USER_TYPE } = require('@{{name}}/domains/user/constants')
 /* AUTOGENERATE MARKER <IMPORT> */
 

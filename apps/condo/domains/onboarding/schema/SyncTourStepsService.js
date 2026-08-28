@@ -4,8 +4,8 @@
 
 const isEmpty = require('lodash/isEmpty')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, find, itemsQuery } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, find, itemsQuery } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/onboarding/access/SyncTourStepsService')
 const { SYNC_TOUR_STEPS_ERRORS } = require('@condo/domains/onboarding/constants/errors')

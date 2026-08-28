@@ -2,9 +2,9 @@ import { useGetTicketCallRecordsFragmentsQuery } from '@app/condo/gql'
 import { Col, Row, RowProps } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { CallRecordCard } from '@condo/domains/ticket/components/CallRecordCard'
 import { useActiveCall } from '@condo/domains/ticket/contexts/ActiveCallContext'

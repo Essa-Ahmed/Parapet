@@ -3,7 +3,7 @@ const { getHeapStatistics } = require('node:v8')
 const Queue = require('bull')
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { _internalGetExecutionContextAsyncLocalStorage } = require('./executionContext')
 const { getKVClient, getKVPrefix, checkMinimalKVDataVersion } = require('./kv')

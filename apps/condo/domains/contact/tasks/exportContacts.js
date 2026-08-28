@@ -1,10 +1,10 @@
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
-const { i18n } = require('@open-condo/locales/loader')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
+const { i18n } = require('@parapet/locales/loader')
 
 const { EXCEL, ERROR } = require('@condo/domains/common/constants/export')
 const { TASK_WORKER_FINGERPRINT } = require('@condo/domains/common/constants/tasks')

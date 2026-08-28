@@ -12,7 +12,7 @@ territoryCode = ОКТМО,
 psrn = ОГРН
 
 ```js
-const { getOrganizationInfo } = require('@open-condo/clients/finance-info-client')
+const { getOrganizationInfo } = require('@parapet/clients/finance-info-client')
 
 getOrganizationInfo('2721112498').then(console.log)
 ```
@@ -35,7 +35,7 @@ getOrganizationInfo('2721112498').then(console.log)
 ```
 offsettingAccount = кор/с, routingNumber = БИК,
 ```js
-const { getBankInfo } = require('@open-condo/clients/finance-info-client')
+const { getBankInfo } = require('@parapet/clients/finance-info-client')
 
 getBankInfo('040813608').then(console.log)
 ```

@@ -17,7 +17,7 @@
 
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { searchContexts } = require('@address-service/domains/common/constants/contexts')
 const { HEURISTIC_TYPE_FALLBACK } = require('@address-service/domains/common/constants/heuristicTypes')

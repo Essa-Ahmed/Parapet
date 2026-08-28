@@ -5,8 +5,8 @@
 const Big = require('big.js')
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/SumPaymentsService')
 const { WRONG_VALUE } = require('@condo/domains/common/constants/errors')

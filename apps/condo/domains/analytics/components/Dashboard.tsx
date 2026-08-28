@@ -7,11 +7,11 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useEffect, useMemo, useState, useCallback, useRef } from 'react'
 
-import { Wallet, LayoutList, Smile, Frown } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useLazyQuery } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Typography, Space, Modal } from '@open-condo/ui'
+import { Wallet, LayoutList, Smile, Frown } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useLazyQuery } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Typography, Space, Modal } from '@parapet/ui'
 
 import {
     TicketByPropertyChart,

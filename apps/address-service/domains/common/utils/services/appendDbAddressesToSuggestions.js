@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { AddressSource } = require('@address-service/domains/address/utils/serverSchema')
 const { BUILDING_ADDRESS_TYPE } = require('@address-service/domains/common/constants/addressTypes')

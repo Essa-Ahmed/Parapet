@@ -4,9 +4,9 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Input } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Input } from '@parapet/ui'
 
 import { FormItem } from '@condo/domains/common/components/Form/FormItem'
 import { useHCaptcha } from '@condo/domains/common/components/HCaptcha'

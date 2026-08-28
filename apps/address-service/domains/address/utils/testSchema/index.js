@@ -3,13 +3,13 @@
  * In most cases you should not change it by hands
  * Please, don't remove `AUTOGENERATE MARKER`s
  */
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const { faker } = require('@faker-js/faker')
 const get = require('lodash/get')
 
 const {
     generateGQLTestUtils, throwIfError,
-} = require('@open-condo/codegen/generate.test.utils')
+} = require('@parapet/codegen/generate.test.utils')
 
 const {
     Address: AddressGQL,

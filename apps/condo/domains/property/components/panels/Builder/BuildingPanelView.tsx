@@ -14,8 +14,8 @@ import { useRouter } from 'next/router'
 import React, { Dispatch, SetStateAction, useCallback, useMemo, useState } from 'react'
 import ScrollContainer from 'react-indiana-drag-scroll'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, List, Modal, Space, Tooltip, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, List, Modal, Space, Tooltip, Typography } from '@parapet/ui'
 
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'
 import { IPropertyMapFormProps } from '@condo/domains/property/components/BasePropertyMapForm'

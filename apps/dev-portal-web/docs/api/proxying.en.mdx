@@ -76,12 +76,12 @@ Suppose you have been issued `x-proxy-id: my-proxy-123`, and a user with IP `1.2
 2.  **Sign the `payload`** with your secret key using the **HS256** algorithm to get the JWT token (this will be the value of `x-proxy-signature`).
 3.  **Send the request** to the Condo API with all the necessary headers added.
 
-## Using @open-condo/miniapp-utils to Generate Headers
+## Using @parapet/miniapp-utils to Generate Headers
 
 If your proxy is written in Javascript, you can use our ready-made NPM package
-[@open-condo/miniapp-utils](https://www.npmjs.com/package/@open-condo/miniapp-utils),
+[@parapet/miniapp-utils](https://www.npmjs.com/package/@parapet/miniapp-utils),
 which has a ready-made implementation of the algorithm described above:
 ```typescript
-import { getProxyHeadersForIp } from '@open-condo/miniapp-utils/helpers/proxying'
+import { getProxyHeadersForIp } from '@parapet/miniapp-utils/helpers/proxying'
 
 const headers = getProxyHeadersForIp('POST', '/admin/api', '1.2.3.4', 'jwt-secret')

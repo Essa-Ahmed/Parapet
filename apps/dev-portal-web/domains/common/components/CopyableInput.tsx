@@ -1,7 +1,7 @@
 import React, { useCallback, useState, useMemo } from 'react'
 
-import { Copy, Check } from '@open-condo/icons'
-import { Input } from '@open-condo/ui'
+import { Copy, Check } from '@parapet/icons'
+import { Input } from '@parapet/ui'
 
 import styles from './CopyableInput.module.css'
 

@@ -2,10 +2,10 @@ import { Col } from 'antd'
 import get from 'lodash/get'
 import { useMemo, useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert } from '@open-condo/ui'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { Alert } from '@parapet/ui'
 
 import { FadeCol } from '@condo/domains/common/components/FadeCol/FadeCol'
 import {

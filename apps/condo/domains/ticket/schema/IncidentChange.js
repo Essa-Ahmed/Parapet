@@ -3,11 +3,11 @@
  */
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { versioned, uuided, tracked, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getById, find } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
-const { getTranslations } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { versioned, uuided, tracked, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getById, find } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
+const { getTranslations } = require('@parapet/locales/loader')
 
 const {
     generateChangeTrackableFieldsFrom,

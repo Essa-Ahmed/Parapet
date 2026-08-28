@@ -1,8 +1,8 @@
 import { Col, Row, Typography } from 'antd'
 import React, { Dispatch, SetStateAction, useCallback, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Modal, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Modal, Button } from '@parapet/ui'
 
 import { MAX_FILTERED_ELEMENTS } from '@condo/domains/ticket/constants/restrictions'
 

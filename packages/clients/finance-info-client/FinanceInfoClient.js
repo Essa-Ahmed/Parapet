@@ -1,8 +1,8 @@
 const { get } = require('lodash')
 const fetch = require('node-fetch')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { apiToken: API_KEY } = conf['ADDRESS_SUGGESTIONS_CONFIG'] ? JSON.parse(conf['ADDRESS_SUGGESTIONS_CONFIG']) : {}
 

@@ -2,8 +2,8 @@ import { InvoiceWhereInput } from '@app/condo/schema'
 import get from 'lodash/get'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import {
     ComponentType,

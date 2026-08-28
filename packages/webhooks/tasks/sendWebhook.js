@@ -1,13 +1,13 @@
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { execGqlAsUser } = require('@open-condo/codegen/generate.server.utils')
-const { KVLocker } = require('@open-condo/keystone/locks')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { DEFAULT_MAX_PACK_SIZE } = require('@open-condo/webhooks/constants')
-const { WebhookSubscription } = require('@open-condo/webhooks/schema/utils/serverSchema')
-const { trySendData, buildQuery } = require('@open-condo/webhooks/tasks/tasks.utils')
+const { execGqlAsUser } = require('@parapet/codegen/generate.server.utils')
+const { KVLocker } = require('@parapet/keystone/locks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { DEFAULT_MAX_PACK_SIZE } = require('@parapet/webhooks/constants')
+const { WebhookSubscription } = require('@parapet/webhooks/schema/utils/serverSchema')
+const { trySendData, buildQuery } = require('@parapet/webhooks/tasks/tasks.utils')
 
 const LOCK_DURATION = 30 * 1000 // 30 sec
 const OK_STATUS = 'OK'

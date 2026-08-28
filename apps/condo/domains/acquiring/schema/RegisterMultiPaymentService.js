@@ -3,9 +3,9 @@
  */
 const Big = require('big.js')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/RegisterMultiPaymentService')
 const { DEFAULT_MULTIPAYMENT_SERVICE_CATEGORY } = require('@condo/domains/acquiring/constants/payment')

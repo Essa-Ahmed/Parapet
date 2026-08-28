@@ -9,7 +9,7 @@ const {
     expectToThrowGraphQLRequestError,
     makeLoggedInAdminClient,
     makeClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { maskNormalizedEmail } = require('@condo/domains/common/utils/mail')
 const { maskNormalizedPhone } = require('@condo/domains/common/utils/phone')

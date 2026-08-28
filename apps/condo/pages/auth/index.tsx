@@ -5,8 +5,8 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { COOKIE_MAX_AGE_IN_SEC } from '@condo/domains/common/constants/cookies'
 import { PageComponentType } from '@condo/domains/common/types'

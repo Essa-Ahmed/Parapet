@@ -12,8 +12,8 @@ import { NextRouter } from 'next/router'
 import qs from 'qs'
 import { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { SelectProps, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { SelectProps, Typography } from '@parapet/ui'
 
 import Select from '@condo/domains/common/components/antd/Select'
 import { useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'

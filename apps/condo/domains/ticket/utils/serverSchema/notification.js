@@ -1,10 +1,10 @@
 const { get } = require('lodash')
 const uniq = require('lodash/uniq')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find } = require('@open-condo/keystone/schema')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find } = require('@parapet/keystone/schema')
 
 const { TICKET_NOTIFICATIONS_USER_CACHE, TICKET_NOTIFICATIONS_EXCLUDED_ORGANIZATIONS } = require('@condo/domains/common/constants/featureflags')
 const { ORGANIZATION_TICKET_VISIBILITY, PROPERTY_TICKET_VISIBILITY, PROPERTY_AND_SPECIALIZATION_VISIBILITY } = require('@condo/domains/organization/constants/common')

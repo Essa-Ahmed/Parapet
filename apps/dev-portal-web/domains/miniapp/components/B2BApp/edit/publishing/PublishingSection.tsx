@@ -3,8 +3,8 @@ import get from 'lodash/get'
 import React, { useCallback, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Select, type SelectProps } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Select, type SelectProps } from '@parapet/ui'
 
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { Section, SubSection } from '@/domains/miniapp/components/AppSettings'

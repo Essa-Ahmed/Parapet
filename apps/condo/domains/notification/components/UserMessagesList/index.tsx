@@ -1,8 +1,8 @@
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { Settings } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Dropdown, Typography } from '@open-condo/ui'
+import { Settings } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Dropdown, Typography } from '@parapet/ui'
 
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

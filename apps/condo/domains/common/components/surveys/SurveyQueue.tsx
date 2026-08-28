@@ -1,7 +1,7 @@
 import posthog, { type Survey } from 'posthog-js'
 import React, { useCallback, useEffect, useRef, useState } from 'react'
 
-import { useSurveys } from '@open-condo/surveys'
+import { useSurveys } from '@parapet/surveys'
 
 import { SurveyModal } from './SurveyModal'
 

@@ -4,9 +4,9 @@
 
 const { get } = require('lodash')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find, GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find, GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/RegisterBillingReceiptsService')
 const {

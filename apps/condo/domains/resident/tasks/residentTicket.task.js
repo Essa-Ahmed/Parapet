@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { getSchemaCtx, getById, find } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getSchemaCtx, getById, find } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { MANAGING_COMPANY_TYPE } = require('@condo/domains/organization/constants/common')
 const { Property: PropertyAPI } = require('@condo/domains/property/utils/serverSchema')

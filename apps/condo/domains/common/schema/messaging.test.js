@@ -1,11 +1,11 @@
 const jwt = require('jsonwebtoken')
 const { connect, JSONCodec, createInbox } = require('nats')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { find } = require('@open-condo/keystone/schema')
-const { makeLoggedInAdminClient, makeClient, waitFor } = require('@open-condo/keystone/test.utils')
-const { configure, buildOrganizationTopic, buildUserTopic } = require('@open-condo/messaging')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { find } = require('@parapet/keystone/schema')
+const { makeLoggedInAdminClient, makeClient, waitFor } = require('@parapet/keystone/test.utils')
+const { configure, buildOrganizationTopic, buildUserTopic } = require('@parapet/messaging')
 
 const { OrganizationEmployee, updateTestOrganizationEmployee } = require('@condo/domains/organization/utils/testSchema')
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')

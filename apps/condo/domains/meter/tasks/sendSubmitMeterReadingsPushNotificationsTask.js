@@ -1,6 +1,6 @@
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const { SEND_SUBMIT_METER_READINGS_PUSH_NOTIFICATIONS_TASK } = require('@condo/domains/common/constants/featureflags')
 

@@ -3,8 +3,8 @@
  */
 const Ajv = require('ajv')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/BillingCategory')
 const { getValidator } = require('@condo/domains/common/schema/json.utils')

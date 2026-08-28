@@ -5,7 +5,7 @@ const {
         FORBIDDEN,
         TOO_MANY_REQUESTS,
     },
-} = require('@open-condo/keystone/errors')
+} = require('@parapet/keystone/errors')
 
 const AUTHORIZATION_REQUIRED = 'AUTHORIZATION_REQUIRED'
 const NO_ORGANIZATION_SELECTED = 'NO_ORGANIZATION_SELECTED'

@@ -1,7 +1,7 @@
 const { get, uniq, isArray, isEmpty } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById, find } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById, find } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/billing/constants/constants')
 const { canReadObjectsAsB2BAppServiceUser } = require('@condo/domains/miniapp/utils/b2bAppServiceUserAccess')

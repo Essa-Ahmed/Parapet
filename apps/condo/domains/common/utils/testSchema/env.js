@@ -1,6 +1,6 @@
 function mockEnv (envMock) {
-    jest.mock('@open-condo/config', () => {
-        const actual = jest.requireActual('@open-condo/config')
+    jest.mock('@parapet/config', () => {
+        const actual = jest.requireActual('@parapet/config')
         return new Proxy(actual, {
             set: () => {},
             get: (target, p) => {

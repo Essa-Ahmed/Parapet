@@ -1,6 +1,6 @@
-const { Webhook } = require('@open-condo/webhooks/schema/models/Webhook')
-const { getWebhookPayloadModel } = require('@open-condo/webhooks/schema/models/WebhookPayload')
-const { getWebhookSubscriptionModel } = require('@open-condo/webhooks/schema/models/WebhookSubscription')
+const { Webhook } = require('@parapet/webhooks/schema/models/Webhook')
+const { getWebhookPayloadModel } = require('@parapet/webhooks/schema/models/WebhookPayload')
+const { getWebhookSubscriptionModel } = require('@parapet/webhooks/schema/models/WebhookSubscription')
 
 /**
  * Returns all webhook models (Webhook, WebhookSubscription, WebhookPayload)

@@ -2,10 +2,10 @@ const path = require('path')
 
 const index = require('@app/condo/index')
 
-const conf = require('@open-condo/config')
-const { FileMiddlewareTests } = require('@open-condo/files/fileMiddleware.test')
-const { FileMiddlewareUtilsTests } = require('@open-condo/files/utils.test')
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { FileMiddlewareTests } = require('@parapet/files/fileMiddleware.test')
+const { FileMiddlewareUtilsTests } = require('@parapet/files/utils.test')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { createTestOrganization } = require('@condo/domains/organization/utils/testSchema')
 const { makeClientWithNewRegisteredAndLoggedInUser, User } = require('@condo/domains/user/utils/testSchema')

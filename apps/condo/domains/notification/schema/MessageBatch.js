@@ -4,9 +4,9 @@
 const isArray = require('lodash/isArray')
 const isEmpty = require('lodash/isEmpty')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { JSON_EXPECT_ARRAY_ERROR, OPERATION_FORBIDDEN } = require('@condo/domains/common/constants/errors')
 const { hasValidJsonStructure } = require('@condo/domains/common/utils/validation.utils')

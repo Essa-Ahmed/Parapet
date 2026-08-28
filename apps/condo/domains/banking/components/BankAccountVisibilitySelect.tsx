@@ -6,8 +6,8 @@ import isNull from 'lodash/isNull'
 import { useRouter } from 'next/router'
 import React, { useCallback, useState, useEffect } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Select, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Select, Typography } from '@parapet/ui'
 
 import { BankAccountReport } from '@condo/domains/banking/utils/clientSchema'
 import { runMutation } from '@condo/domains/common/utils/mutations.utils'

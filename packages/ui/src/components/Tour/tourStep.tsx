@@ -1,7 +1,7 @@
 import { Popover as DefaultPopover } from 'antd'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { Close } from '@open-condo/icons'
+import { Close } from '@parapet/icons'
 
 
 import { useTourContext } from './tourContext'

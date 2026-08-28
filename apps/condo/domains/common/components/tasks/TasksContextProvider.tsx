@@ -6,7 +6,7 @@ import uniqBy from 'lodash/uniqBy'
 import React, { useEffect, useState, useReducer, useRef, useContext, ReactElement } from 'react'
 
 
-import { useAuth } from '@open-condo/next/auth'
+import { useAuth } from '@parapet/next/auth'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 

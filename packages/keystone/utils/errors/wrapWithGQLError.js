@@ -1,4 +1,4 @@
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 function wrapWithGQLError (err, context, gqlErrorFields) {
     if (err instanceof GQLError) {

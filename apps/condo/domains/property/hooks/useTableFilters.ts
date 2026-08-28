@@ -1,6 +1,6 @@
 import { PropertyWhereInput } from '@app/condo/schema'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { ComponentType, FiltersMeta } from '@condo/domains/common/utils/filters.utils'
 import { getDayRangeFilter, getFilter } from '@condo/domains/common/utils/tables.utils'

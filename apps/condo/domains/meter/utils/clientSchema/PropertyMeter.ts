@@ -9,7 +9,7 @@ import {
     QueryAllPropertyMetersArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { PropertyMeter as PropertyMeterGQL } from '@condo/domains/meter/gql'
 

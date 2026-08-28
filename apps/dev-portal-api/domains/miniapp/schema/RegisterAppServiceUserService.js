@@ -5,9 +5,9 @@
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { safeFormatError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getByCondition } = require('@open-condo/keystone/schema')
+const { safeFormatError } = require('@parapet/keystone/apolloErrorFormatter')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getByCondition } = require('@parapet/keystone/schema')
 
 const { EMAIL_ALREADY_REGISTERED_ERROR } = require('@app/condo/domains/user/constants/errors')
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')

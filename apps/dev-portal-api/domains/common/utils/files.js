@@ -1,8 +1,8 @@
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getFileMetaAfterChange, makeFileAdapterMiddleware } = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getFileMetaAfterChange, makeFileAdapterMiddleware } = require('@parapet/keystone/fileAdapter/fileAdapter')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 
 const { INVALID_MIMETYPE } = require('@dev-portal-api/domains/common/constants/errors')
 

@@ -21,9 +21,9 @@
  * Enable with: WORKER_STATS_ENABLE=true
  */
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const metrics = require('@open-condo/keystone/metrics')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const metrics = require('@parapet/keystone/metrics')
 
 const SEND_METRICS_INTERVAL_IN_MS = 1000
 const MAX_LAST_TASKS_HISTORY = 50

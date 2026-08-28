@@ -6,9 +6,9 @@ const isEmpty = require('lodash/isEmpty')
 const isNull = require('lodash/isNull')
 const isUndefined = require('lodash/isUndefined')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { normalizePhone } = require('@condo/domains/common/utils/phone')

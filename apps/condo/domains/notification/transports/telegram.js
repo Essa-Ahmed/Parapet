@@ -1,8 +1,8 @@
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getByCondition } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { TELEGRAM_TRANSPORT } = require('@condo/domains/notification/constants/constants')
 const { NO_TELEGRAM_CHAT_FOR_USER, NO_USER_ID_TO_SEND_TELEGRAM_NOTIFICATION } = require('@condo/domains/notification/constants/errors')

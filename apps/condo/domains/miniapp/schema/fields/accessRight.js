@@ -1,4 +1,4 @@
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { NON_SERVICE_USER_ERROR } = require('@condo/domains/miniapp/constants')
 const { SERVICE } = require('@condo/domains/user/constants/common')

@@ -3,7 +3,7 @@ import { Typography } from 'antd'
 import dayjs from 'dayjs'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import {
     getDeadlineType,

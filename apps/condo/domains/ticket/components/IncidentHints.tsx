@@ -18,10 +18,10 @@ import dayjs from 'dayjs'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { IntlShape } from 'react-intl/src/types'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useIntl } from '@parapet/next/intl'
+import { Alert, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 
 const INCIDENTS_GUTTER: RowProps['gutter'] = [0, 24]

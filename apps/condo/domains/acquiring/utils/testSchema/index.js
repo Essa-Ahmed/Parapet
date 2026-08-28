@@ -11,15 +11,15 @@ const dayjs = require('dayjs')
 const get = require('lodash/get')
 
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, getUploadingFile } = require('@open-condo/keystone/test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, getUploadingFile } = require('@parapet/keystone/test.utils')
 const {
     WebhookPayload,
     createTestWebhookPayload,
     updateTestWebhookPayload,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
+} = require('@parapet/webhooks/schema/utils/testSchema')
 
 const { PAYMENTS_FILE_NEW_STATUS } = require('@condo/domains/acquiring/constants/constants')
 const { CONTEXT_FINISHED_STATUS: ACQUIRING_CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')

@@ -5,7 +5,7 @@ const index = require('@app/address-service/index')
 const { faker } = require('@faker-js/faker')
 const { isEqual } = require('lodash')
 
-const { catchErrorFrom, setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { catchErrorFrom, setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { Address, AddressSource } = require('@address-service/domains/address/utils/testSchema')
 const { SearchBySource } = require('@address-service/domains/common/utils/services/search/plugins')

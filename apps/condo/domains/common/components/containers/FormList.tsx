@@ -23,9 +23,9 @@ import throttle from 'lodash/throttle'
 import React, { useCallback, useState, useRef, CSSProperties, ComponentProps } from 'react'
 import { Options } from 'scroll-into-view-if-needed'
 
-import { useMutation } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Modal, Button } from '@open-condo/ui'
+import { useMutation } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Modal, Button } from '@parapet/ui'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { Button as CommonButton } from '@condo/domains/common/components/Button'

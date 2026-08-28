@@ -1,7 +1,7 @@
 import crypto from 'crypto'
 
-import conf from '@open-condo/config'
-import { nextCamelCaseCSSModulesTransform } from '@open-condo/miniapp-utils/helpers/webpack'
+import conf from '@parapet/config'
+import { nextCamelCaseCSSModulesTransform } from '@parapet/miniapp-utils/helpers/webpack'
 
 import { LOCALES, DEFAULT_LOCALE } from '@/domains/common/constants/locales'
 

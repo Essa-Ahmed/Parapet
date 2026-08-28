@@ -1,9 +1,9 @@
 import get from 'lodash/get'
 import React, { useEffect, useMemo } from 'react'
 
-import bridge from '@open-condo/bridge'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Tooltip } from '@open-condo/ui'
+import bridge from '@parapet/bridge'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Tooltip } from '@parapet/ui'
 
 import { useBillingAndAcquiringContexts } from './ContextProvider'
 

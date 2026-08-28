@@ -4,8 +4,8 @@
 const get = require('lodash/get')
 const isNil = require('lodash/isNil')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/BillingRecipient')
 const { INTEGRATION_CONTEXT_FIELD } = require('@condo/domains/billing/schema/fields/relations')

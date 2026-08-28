@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { userIsAdmin, isSpecificQuery, isFilteringBy } = require('@open-condo/keystone/access')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { userIsAdmin, isSpecificQuery, isFilteringBy } = require('@parapet/keystone/access')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 const { canReadObjectsAsB2BAppServiceUser, canManageObjectsAsB2BAppServiceUser } = require('@condo/domains/miniapp/utils/b2bAppServiceUserAccess')
 const { SERVICE } = require('@condo/domains/user/constants/common')

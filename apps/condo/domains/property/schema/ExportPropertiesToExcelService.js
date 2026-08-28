@@ -4,11 +4,11 @@
 
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
+const { i18n } = require('@parapet/locales/loader')
 
 const { NOTHING_TO_EXPORT } = require('@condo/domains/common/constants/errors')
 const { createExportFile } = require('@condo/domains/common/utils/createExportFile')

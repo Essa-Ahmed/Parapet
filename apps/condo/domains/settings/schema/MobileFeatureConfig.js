@@ -4,9 +4,9 @@
 
 const { z } = require('zod')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { PHONE_FIELD } = require('@condo/domains/common/schema/fields')
 const { getGQLErrorValidator } = require('@condo/domains/common/schema/json.utils')

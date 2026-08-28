@@ -1,11 +1,11 @@
 const express = require('express')
 
-const conf = require('@open-condo/config')
-const { GQLErrorCode: { INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { getSchemaCtx, getByCondition } = require('@open-condo/keystone/schema')
-const { getExpressErrorHandler } = require('@open-condo/keystone/utils/errors/expressErrorHandler')
-const { nonNull } = require('@open-condo/miniapp-utils/helpers/collections')
-const { OIDCMiddleware } = require('@open-condo/miniapp-utils/helpers/oidc')
+const conf = require('@parapet/config')
+const { GQLErrorCode: { INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { getSchemaCtx, getByCondition } = require('@parapet/keystone/schema')
+const { getExpressErrorHandler } = require('@parapet/keystone/utils/errors/expressErrorHandler')
+const { nonNull } = require('@parapet/miniapp-utils/helpers/collections')
+const { OIDCMiddleware } = require('@parapet/miniapp-utils/helpers/oidc')
 
 const { OIDC_AUTH_ERROR } = require('@dev-portal-api/domains/user/constants/errors')
 const { User } = require('@dev-portal-api/domains/user/utils/serverSchema')

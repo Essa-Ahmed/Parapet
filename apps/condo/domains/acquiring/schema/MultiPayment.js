@@ -7,10 +7,10 @@ const compact = require('lodash/compact')
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { getById, find, getByCondition } = require('@open-condo/keystone/schema')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { getById, find, getByCondition } = require('@parapet/keystone/schema')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/MultiPayment')
 const {

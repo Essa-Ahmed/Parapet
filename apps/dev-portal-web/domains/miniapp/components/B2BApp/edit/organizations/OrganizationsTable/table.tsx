@@ -3,7 +3,7 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { nonNull } from '@open-condo/miniapp-utils/helpers/collections'
+import { nonNull } from '@parapet/miniapp-utils/helpers/collections'
 
 import { EmptyTableFiller } from '@/domains/common/components/EmptyTableFiller'
 import { SearchInput } from '@/domains/common/components/SearchInput'

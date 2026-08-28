@@ -2,7 +2,7 @@ const Ajv = require('ajv')
 const addFormats = require('ajv-formats')
 const { padStart } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const ajv = new Ajv()
 addFormats(ajv)

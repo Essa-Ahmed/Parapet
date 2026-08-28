@@ -9,8 +9,8 @@ const {
     makeLoggedInAdminClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationError } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationError } = require('@parapet/keystone/test.utils')
 
 const { makePayer, createTestPayment, sumPaymentsByTestClient, createPaymentsAndGetSum } = require('@condo/domains/acquiring/utils/testSchema')
 const { createTestPaymentsFile, createPaymentsFilesAndGetSum,

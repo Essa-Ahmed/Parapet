@@ -1,7 +1,7 @@
 const { get, isEmpty, isArray } = require('lodash')
 const { errors: { CustomOIDCProviderError  } } = require('oidc-provider')
 
-const { getById, getByCondition } = require('@open-condo/keystone/schema')
+const { getById, getByCondition } = require('@parapet/keystone/schema')
 
 const { CONDO_SUPPORTED_RESPONSE_TYPES } = require('@condo/domains/user/constants/oidc')
 

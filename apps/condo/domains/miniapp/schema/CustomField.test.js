@@ -8,7 +8,7 @@ const { makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields,
     expectToThrowGraphQLRequestError, expectToThrowValidationFailureError,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CustomField, createTestCustomField, updateTestCustomField } = require('@condo/domains/miniapp/utils/testSchema')
 const {

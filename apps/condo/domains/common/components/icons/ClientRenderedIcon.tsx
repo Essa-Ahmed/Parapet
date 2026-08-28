@@ -1,6 +1,6 @@
 import React from 'react'
 
-import type { IconProps } from '@open-condo/icons'
+import type { IconProps } from '@parapet/icons'
 
 interface IClientRenderedIconProps {
     icon: React.ElementType

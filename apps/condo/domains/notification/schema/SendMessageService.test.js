@@ -1,8 +1,8 @@
 const { faker } = require('@faker-js/faker')
 const get = require('lodash/get')
 
-const { makeLoggedInAdminClient, UUID_RE, DATETIME_RE, waitFor } = require('@open-condo/keystone/test.utils')
-const { catchErrorFrom } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, UUID_RE, DATETIME_RE, waitFor } = require('@parapet/keystone/test.utils')
+const { catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 const {
     MESSAGE_SENDING_STATUS,

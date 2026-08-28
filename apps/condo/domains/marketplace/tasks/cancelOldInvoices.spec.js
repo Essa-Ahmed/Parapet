@@ -5,7 +5,7 @@
 const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 
-const { makeLoggedInAdminClient, setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { createTestAcquiringIntegration, createTestAcquiringIntegrationContext } = require('@condo/domains/acquiring/utils/testSchema')

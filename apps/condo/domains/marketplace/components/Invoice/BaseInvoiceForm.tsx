@@ -10,10 +10,10 @@ import isEmpty from 'lodash/isEmpty'
 import isEqual from 'lodash/isEqual'
 import React, { ComponentProps, useCallback, useEffect, useMemo, useState } from 'react'
 
-import { Trash, PlusCircle } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert, Card, Button, Modal, Radio, RadioGroup, Space, Tooltip, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Trash, PlusCircle } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Alert, Card, Button, Modal, Radio, RadioGroup, Space, Tooltip, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import {
     BaseModalForm,

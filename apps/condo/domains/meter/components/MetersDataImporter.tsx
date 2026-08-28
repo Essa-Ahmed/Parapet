@@ -3,7 +3,7 @@ import { message, Upload } from 'antd'
 import { UploadRequestOption } from 'rc-upload/lib/interface'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { TABLE_UPLOAD_ACCEPT_FILES } from '@condo/domains/common/constants/fileExtensions'
 

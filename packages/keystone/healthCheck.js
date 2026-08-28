@@ -89,10 +89,10 @@ const express = require('express')
 const get = require('lodash/get')
 const LRUCache = require('lru-cache')
 
-const { ApolloServerClient } = require('@open-condo/apollo-server-client')
-const { ERROR_TYPE: RATE_LIMIT_EXCEEDED } = require('@open-condo/keystone/apolloServerPlugins/rateLimiting/constants')
-const { getDatabaseAdapter } = require('@open-condo/keystone/databaseAdapters/utils')
-const { fetch } = require('@open-condo/keystone/fetch')
+const { ApolloServerClient } = require('@parapet/apollo-server-client')
+const { ERROR_TYPE: RATE_LIMIT_EXCEEDED } = require('@parapet/keystone/apolloServerPlugins/rateLimiting/constants')
+const { getDatabaseAdapter } = require('@parapet/keystone/databaseAdapters/utils')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const { getKVClient } = require('./kv')
 

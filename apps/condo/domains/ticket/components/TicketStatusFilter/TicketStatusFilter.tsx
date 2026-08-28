@@ -3,9 +3,9 @@ import styled from '@emotion/styled'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { Close } from '@open-condo/icons'
-import { Tag } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Close } from '@parapet/icons'
+import { Tag } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { transitions } from '@condo/domains/common/constants/style'
 import { analytics } from '@condo/domains/common/utils/analytics'

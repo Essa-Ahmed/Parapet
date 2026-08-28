@@ -1,4 +1,4 @@
-const { GQLError, GQLErrorCode: { PAYLOAD_TOO_LARGE } } = require('@open-condo/keystone/errors')
+const { GQLError, GQLErrorCode: { PAYLOAD_TOO_LARGE } } = require('@parapet/keystone/errors')
 
 const { validatePluginOptions } = require('./config.utils')
 const {

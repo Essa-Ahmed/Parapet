@@ -2,9 +2,9 @@ import styled from '@emotion/styled'
 import { Row, Col, Divider } from 'antd'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Card, Space, RadioGroup, Radio, Markdown } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Card, Space, RadioGroup, Radio, Markdown } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { DEFAULT_BORDER_RADIUS } from '@condo/domains/common/constants/style'
 import { stripMarkdown } from '@condo/domains/common/utils/stripMarkdown'

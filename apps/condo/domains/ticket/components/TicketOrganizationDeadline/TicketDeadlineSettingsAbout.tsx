@@ -3,7 +3,7 @@ import { Gutter } from 'antd/es/grid/row'
 import Link from 'next/link'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { colors } from '@condo/domains/common/constants/style'
 import { TicketDeadlinePreview } from '@condo/domains/ticket/components/TicketOrganizationDeadline/TicketDeadlinePreview'

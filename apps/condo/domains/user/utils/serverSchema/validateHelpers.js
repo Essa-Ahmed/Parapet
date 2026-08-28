@@ -1,7 +1,7 @@
 const { isString, isEmpty } = require('lodash')
 const isArray = require('lodash/isArray')
 
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const {
     MIN_COUNT_OF_DIFFERENT_CHARACTERS_IN_PASSWORD,

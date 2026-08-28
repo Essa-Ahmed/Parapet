@@ -1,8 +1,8 @@
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const TOKEN_CONFIG = 'DADATA_SUGGESTIONS'
 const API_CONFIG_KEY = 'DADATA_API'

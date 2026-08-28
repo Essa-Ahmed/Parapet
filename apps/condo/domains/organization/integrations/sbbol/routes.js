@@ -1,9 +1,9 @@
 const { isObject, get } = require('lodash')
 const { generators } = require('openid-client') // certified openid client will all checks
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { isSafeUrl } = require('@condo/domains/common/utils/url.utils')
 

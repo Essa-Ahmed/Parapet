@@ -5,7 +5,7 @@
 const { faker } = require('@faker-js/faker')
 const fill = require('lodash/fill')
 
-jest.mock('@open-condo/files/server', () => ({
+jest.mock('@parapet/files/server', () => ({
     uploadFilesFromServer: jest.fn(async () => ([{ signature: 'test-signature' }])),
 }))
 

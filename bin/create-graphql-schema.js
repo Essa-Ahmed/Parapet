@@ -7,8 +7,8 @@ const chalk = require('chalk')
 const { program } = require('commander')
 const { printSchema } = require('graphql')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
-const { taskQueues } = require('@open-condo/keystone/tasks')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
+const { taskQueues } = require('@parapet/keystone/tasks')
 
 const writeFile = promisify(fs.writeFile)
 

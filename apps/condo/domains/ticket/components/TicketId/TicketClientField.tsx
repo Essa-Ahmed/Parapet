@@ -3,7 +3,7 @@ import { Typography } from 'antd'
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 

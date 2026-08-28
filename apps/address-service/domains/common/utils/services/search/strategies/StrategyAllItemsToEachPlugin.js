@@ -1,6 +1,6 @@
 const { chunk, get } = require('lodash')
 
-const { AddressFromStringParser } = require('@open-condo/clients/address-service-client/utils')
+const { AddressFromStringParser } = require('@parapet/clients/address-service-client/utils')
 
 const { AbstractBulkSearchStrategy } = require('./AbstractBulkSearchStrategy')
 const { BULK_SEARCH_CHUNK_SIZE, SEARCH_ERROR_NOT_FOUND, SEARCH_ERROR_COMMON } = require('./constants')

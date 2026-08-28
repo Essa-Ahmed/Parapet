@@ -3,8 +3,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { useTourContext } from '@condo/domains/onboarding/contexts/TourContext'
 import { GUIDE_LINK } from '@condo/domains/onboarding/utils/clientSchema/constants'

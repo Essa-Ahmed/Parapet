@@ -1,6 +1,6 @@
 const os = require('os')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const HOSTNAME = os.hostname() || 'nohost'
 const NAMESPACE = conf.NAMESPACE || 'nospace'

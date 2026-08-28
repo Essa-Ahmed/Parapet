@@ -1,8 +1,8 @@
 const index = require('@app/address-service/index')
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const {
     createTestAddress,

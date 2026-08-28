@@ -1,8 +1,8 @@
 import { Row, Col } from 'antd'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { CHART_CONTAINER_HEIGHT } from '@condo/domains/analytics/components/CustomChartView'
 import TicketChartView from '@condo/domains/analytics/components/TicketChartView'

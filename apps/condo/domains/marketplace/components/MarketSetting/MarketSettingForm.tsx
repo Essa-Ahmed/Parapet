@@ -8,8 +8,8 @@ import uniq from 'lodash/uniq'
 import { useRouter } from 'next/router'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button, Checkbox } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button, Checkbox } from '@parapet/ui'
 
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'
 import { useNotificationMessages } from '@condo/domains/common/hooks/useNotificationMessages'

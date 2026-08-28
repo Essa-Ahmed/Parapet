@@ -7,8 +7,8 @@ const isEmpty = require('lodash/isEmpty')
 const omit = require('lodash/omit')
 const uniq = require('lodash/uniq')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById, find } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById, find } = require('@parapet/keystone/schema')
 
 const { canReadObjectsAsB2BAppServiceUser, canManageObjectsAsB2BAppServiceUser } = require('@condo/domains/miniapp/utils/b2bAppServiceUserAccess')
 const {

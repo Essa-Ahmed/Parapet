@@ -8,8 +8,8 @@ const otelSdk = require('@opentelemetry/sdk-node')
 const express = require('express')
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getListAdapters } = require('@open-condo/keystone/databaseAdapters/utils')
+const conf = require('@parapet/config')
+const { getListAdapters } = require('@parapet/keystone/databaseAdapters/utils')
 
 const { getExecutionContext } = require('./executionContext')
 
@@ -101,7 +101,7 @@ function _addExecutionContextAttributes (span) {
  */
 class KeystoneTracingApp {
 
-    tracer = _getTracer('@open-condo/tracing/keystone-tracing-app')
+    tracer = _getTracer('@parapet/tracing/keystone-tracing-app')
 
     _getTracedAdapterFunction (tracer, config, ctx, f) {
         const { name, listKey } = config

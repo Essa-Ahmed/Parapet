@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const pickBy = require('lodash/pickBy')
 
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 const { RUSSIA_COUNTRY } = require('@condo/domains/common/constants/countries.js')
 const { SBBOL_IMPORT_NAME } = require('@condo/domains/organization/integrations/sbbol/constants')

@@ -2,8 +2,8 @@ const dayjs = require('dayjs')
 const { Store, Cookie } = require('express-session')
 const { has } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getCookieOptions } = require('@open-condo/keystone/setup.utils')
+const conf = require('@parapet/config')
+const { getCookieOptions } = require('@parapet/keystone/setup.utils')
 
 const defaultCookieOptions = getCookieOptions(conf)
 

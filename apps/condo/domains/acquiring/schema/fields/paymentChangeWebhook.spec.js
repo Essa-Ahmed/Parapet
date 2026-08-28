@@ -9,7 +9,7 @@ const { faker } = require('@faker-js/faker')
 const {
     setFakeClientMode,
     makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestPaymentStatusChangeWebhookUrl,

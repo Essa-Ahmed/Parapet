@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Button, Tooltip } from '@open-condo/ui'
+import { Button, Tooltip } from '@parapet/ui'
 
 import styles from './AIChatSuggestions.module.css'
 

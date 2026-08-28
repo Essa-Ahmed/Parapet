@@ -1,8 +1,8 @@
 import { Col, Row } from 'antd'
 import React, { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Banner, Markdown, Space, Typography, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Banner, Markdown, Space, Typography, Button } from '@parapet/ui'
 
 import { INTEGRATION_TYPE_B2B_APP, INTEGRATION_TYPE_BILLING } from '@condo/domains/billing/constants/constants'
 import { useIntegrationContext } from '@condo/domains/billing/hooks/useIntegrationContext'

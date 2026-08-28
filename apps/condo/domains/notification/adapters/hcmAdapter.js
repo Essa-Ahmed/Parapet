@@ -5,10 +5,10 @@ const isNull = require('lodash/isNull')
 const isObject = require('lodash/isObject')
 const z = require('zod')
 
-const conf = require('@open-condo/config')
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { safeFormatError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { safeFormatError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getLogger } = require('@parapet/keystone/logging')
 
 
 const { HUAWEI_SILENT_DATA_PUSH_ENABLED } = require('@condo/domains/common/constants/featureflags')

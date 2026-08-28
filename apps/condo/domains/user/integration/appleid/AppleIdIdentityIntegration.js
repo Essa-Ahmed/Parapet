@@ -1,5 +1,5 @@
 // eslint-disable-next-line import/order
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 // eslint-disable-next-line import/order
 const dayjs = require('dayjs')
@@ -7,7 +7,7 @@ const jose = require('jose')
 const jwtDecode = require('jwt-decode')
 const { isNil } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 

@@ -2,7 +2,7 @@ import dayjs, { Dayjs } from 'dayjs'
 import get from 'lodash/get'
 import React, { useState, useMemo, useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { MAX_TAG_TEXT_LENGTH } from '@condo/domains/analytics/utils/helpers'
 import { GraphQlSearchInput } from '@condo/domains/common/components/GraphQlSearchInput'

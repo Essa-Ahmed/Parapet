@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { Play } from '@open-condo/icons'
-import { Dropdown, Space, Typography } from '@open-condo/ui/src'
+import { Play } from '@parapet/icons'
+import { Dropdown, Space, Typography } from '@parapet/ui/src'
 
 import type { Meta, StoryObj, StoryFn } from '@storybook/react-webpack5'
 

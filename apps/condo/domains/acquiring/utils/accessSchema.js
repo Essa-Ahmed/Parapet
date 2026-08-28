@@ -1,7 +1,7 @@
 const isArray = require('lodash/isArray')
 const isEmpty = require('lodash/isEmpty')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 async function checkAcquiringIntegrationAccessRights (userId, integrationIds) {
     if (!userId) return false

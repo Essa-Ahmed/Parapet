@@ -1,4 +1,4 @@
-import { Input } from '@open-condo/ui/src'
+import { Input } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

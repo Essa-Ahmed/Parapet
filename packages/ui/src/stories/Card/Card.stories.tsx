@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Card as Component, Typography } from '@open-condo/ui/src'
+import { Card as Component, Typography } from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

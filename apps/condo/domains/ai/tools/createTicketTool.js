@@ -1,6 +1,6 @@
 const { betaTool } = require('@anthropic-ai/sdk/helpers/beta/json-schema')
 
-const { execGqlAsUser } = require('@open-condo/codegen/generate.server.utils')
+const { execGqlAsUser } = require('@parapet/codegen/generate.server.utils')
 
 const { Property } = require('@condo/domains/property/gql')
 const { STATUS_IDS } = require('@condo/domains/ticket/constants/statusTransitions')

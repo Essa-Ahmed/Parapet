@@ -7,9 +7,9 @@ const { faker } = require('@faker-js/faker')
 const get = require('lodash/get')
 const capitalize = require('lodash/capitalize')
 const path = require('path')
-const conf = require('@open-condo/config')
-const { getUploadingFile } = require('@open-condo/keystone/test.utils')
-const { throwIfError, generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const conf = require('@parapet/config')
+const { getUploadingFile } = require('@parapet/keystone/test.utils')
+const { throwIfError, generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 const { PROMO_BLOCK_TEXT_VARIANTS_TO_PROPS } = require('@condo/domains/miniapp/constants')
 const { buildFakeAddressAndMeta } = require('@condo/domains/property/utils/testSchema/factories')
 const {
@@ -59,7 +59,7 @@ const { createTestResident } = require('@condo/domains/resident/utils/testSchema
 const { Message } = require('@condo/domains/notification/utils/testSchema') 
 
 const { createTestPhone, makeClientWithResidentUser } = require('@condo/domains/user/utils/testSchema')
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { FLAT_UNIT_TYPE } = require('@condo/domains/property/constants/common')
 

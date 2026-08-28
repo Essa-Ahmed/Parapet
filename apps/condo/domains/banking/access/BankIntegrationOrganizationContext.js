@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { BANK_INTEGRATION_IDS } = require('@condo/domains/banking/constants')
 const { checkBankIntegrationsAccessRights } = require('@condo/domains/banking/utils/accessSchema')

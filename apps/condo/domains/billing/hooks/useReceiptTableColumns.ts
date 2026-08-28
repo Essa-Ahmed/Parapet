@@ -2,8 +2,8 @@ import { BillingReceipt, BillingReceiptWhereInput, BuildingUnitSubType } from '@
 import get from 'lodash/get'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { TableColumn } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { TableColumn } from '@parapet/ui'
 
 import { getMoneyRender, getTableCellRenderer } from '@condo/domains/common/components/Table/Renders'
 import { getFilterComponentByKey, TableFiltersMeta } from '@condo/domains/common/utils/filters.utils'

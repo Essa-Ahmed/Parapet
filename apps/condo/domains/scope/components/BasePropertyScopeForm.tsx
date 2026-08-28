@@ -10,8 +10,8 @@ import isEmpty from 'lodash/isEmpty'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useIntl } from '@open-condo/next/intl'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useIntl } from '@parapet/next/intl'
 
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'
 import { GraphQlSearchInputWithCheckAll } from '@condo/domains/common/components/GraphQlSearchInputWithCheckAll'

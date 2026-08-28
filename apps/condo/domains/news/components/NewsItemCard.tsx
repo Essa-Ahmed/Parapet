@@ -4,8 +4,8 @@ import { Col, Row } from 'antd'
 import dayjs, { Dayjs } from 'dayjs'
 import React, { useState, useMemo, JSX } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Modal, Typography, Markdown } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Modal, Typography, Markdown } from '@parapet/ui'
 
 import styles from './NewsItemCard.module.css'
 import { MemoizedRecipientCounter, MemoizedNewsSharingRecipientCounter, Counter } from './RecipientCounter'

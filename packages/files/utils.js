@@ -10,13 +10,13 @@ const {
     FILE_RECORD_PUBLIC_META_FIELDS,
     FILE_RECORD_ATTACHMENTS,
     FILE_RECORD_USER_META,
-} = require('@open-condo/files/schema/models')
-const { FileRecord } = require('@open-condo/files/schema/utils/serverSchema')
-const { GQLError } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+} = require('@parapet/files/schema/models')
+const { FileRecord } = require('@parapet/files/schema/utils/serverSchema')
+const { GQLError } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 const { detectMimeTypeFromFile } = require('./detectMimeType')
 const { ERRORS } = require('./errors')

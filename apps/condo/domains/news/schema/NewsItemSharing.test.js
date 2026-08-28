@@ -7,11 +7,11 @@ const { makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields, catchEr
     waitFor,
     initTestExpressApp,
     getTestExpressApp, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 
 const { _internalScheduleTaskByNameByTestClient } = require('@condo/domains/common/utils/testSchema')

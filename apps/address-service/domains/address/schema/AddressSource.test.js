@@ -11,13 +11,13 @@ const {
     DATETIME_RE,
     expectToThrowGQLError,
     catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     AddressSource,

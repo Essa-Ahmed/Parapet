@@ -9,7 +9,7 @@ import {
     QueryAllCallRecordsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { CallRecord as CallRecordGQL } from '@condo/domains/ticket/gql'
 

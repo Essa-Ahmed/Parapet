@@ -1,4 +1,4 @@
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 /**
  * @typedef {Object} PullentiClientOptions

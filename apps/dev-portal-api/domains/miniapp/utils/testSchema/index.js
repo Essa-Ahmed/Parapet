@@ -4,9 +4,9 @@
  * Please, don't remove `AUTOGENERATE MARKER`s
  */
 const { faker } = require('@faker-js/faker')
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const path = require('path')
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 const { buildFakeAddressAndMeta } = require('@app/condo/domains/property/utils/testSchema/factories')
 const { registerNewServiceUserByTestClient } = require('@app/condo/domains/user/utils/testSchema')
 
@@ -36,9 +36,9 @@ const {
     UPDATE_OIDC_CLIENT_URL_MUTATION,
     REGISTER_APP_USER_SERVICE_MUTATION,
 } = require('@dev-portal-api/domains/miniapp/gql')
-const { getUploadingFile } = require('@open-condo/keystone/test.utils')
+const { getUploadingFile } = require('@parapet/keystone/test.utils')
 const { DEV_ENVIRONMENT } = require('@dev-portal-api/domains/miniapp/constants/publishing')
-const { generateGqlQueries } = require("@open-condo/codegen/generate.gql")
+const { generateGqlQueries } = require("@parapet/codegen/generate.gql")
 const { DEFAULT_COLOR_SCHEMA } = require("@dev-portal-api/domains/miniapp/constants/b2c")
 const { B2BAppPublishRequest: B2BAppPublishRequestGQL } = require('@dev-portal-api/domains/miniapp/gql')
 const { CONNECT_ACTION } = require('@dev-portal-api/domains/miniapp/constants/b2bAppContext')

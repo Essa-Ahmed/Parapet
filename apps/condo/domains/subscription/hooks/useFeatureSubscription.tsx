@@ -2,8 +2,8 @@ import { useGetAvailableFeatureSubscriptionPlansQuery, useGetAvailableServiceSub
 import getConfig from 'next/config'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { CURRENCY_SYMBOLS } from '@condo/domains/common/constants/currencies'
 import { analytics } from '@condo/domains/common/utils/analytics'

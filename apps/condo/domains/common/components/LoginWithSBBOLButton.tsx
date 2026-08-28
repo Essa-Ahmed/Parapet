@@ -1,10 +1,10 @@
 import { useRouter } from 'next/router'
 import React from 'react'
 
-import { Sber } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Sber } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { useCheckTLSClientCert } from '@condo/domains/common/hooks/useCheckTLSClientCert'
 

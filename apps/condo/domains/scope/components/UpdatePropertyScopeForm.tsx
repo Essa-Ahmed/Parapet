@@ -1,8 +1,8 @@
 import get from 'lodash/get'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button } from '@parapet/ui'
 
 import {
     PropertyScope,

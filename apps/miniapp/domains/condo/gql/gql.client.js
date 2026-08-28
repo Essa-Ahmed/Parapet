@@ -1,4 +1,4 @@
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 
 const CONDO_PREFIX = 'condo'

@@ -5,8 +5,8 @@ import {
 } from '@app/condo/gql'
 import { createContext, useContext, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useAuth } from '@open-condo/next/auth'
+import { useCachePersistor } from '@parapet/apollo'
+import { useAuth } from '@parapet/next/auth'
 
 
 interface IFavoriteTicketsContext {

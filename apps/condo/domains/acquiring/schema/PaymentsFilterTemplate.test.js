@@ -4,13 +4,13 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient, UUID_RE } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, UUID_RE } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
-const { expectToThrowGraphQLRequestError } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { expectToThrowGraphQLRequestError } = require('@parapet/keystone/test.utils')
 
 const { PaymentsFilterTemplate, createTestPaymentsFilterTemplate, updateTestPaymentsFilterTemplate } = require('@condo/domains/acquiring/utils/testSchema')
 const { createTestOrganization, createTestOrganizationEmployee } = require('@condo/domains/organization/utils/testSchema')

@@ -6,9 +6,9 @@ const express = require('express')
 const jwt = require('jsonwebtoken')
 const { get, isEmpty, isString, isNil } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { SERVER_URL, AWS_CONFIG } = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { SERVER_URL, AWS_CONFIG } = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { UUID_REGEXP } = require('./constants')
 const { getFileServicePublicOrigin } = require('./origins')

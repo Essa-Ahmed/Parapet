@@ -1,7 +1,7 @@
 const express = require('express')
 const { isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 function buildIpDictionary (ips) {
     const root = {}

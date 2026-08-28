@@ -3,8 +3,8 @@
  */
 const crypto = require('crypto')
 
-const conf = require('@open-condo/config')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { SERVICE_USER_CREATED_MESSAGE_TYPE } = require('@condo/domains/notification/constants/constants')
 const { sendMessage } = require('@condo/domains/notification/utils/serverSchema')

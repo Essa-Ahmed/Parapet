@@ -8,7 +8,7 @@ import {
     MeterResourceUpdateInput,
     QueryAllMeterResourcesArgs } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MeterResource as MeterResourceGQL } from '@condo/domains/meter/gql'
 

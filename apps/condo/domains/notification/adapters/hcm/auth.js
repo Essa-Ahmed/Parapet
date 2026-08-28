@@ -1,7 +1,7 @@
 const { isEmpty, get } = require('lodash')
 
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { getCurrTimeStamp } = require('@condo/domains/common/utils/date')
 

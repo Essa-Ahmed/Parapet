@@ -2,7 +2,7 @@ import { Empty } from 'antd'
 import Image from 'next/image'
 import React, { CSSProperties } from 'react'
 
-import { Space, Typography } from '@open-condo/ui'
+import { Space, Typography } from '@parapet/ui'
 
 import styles from './EmptySubSectionView.module.css'
 

@@ -9,11 +9,11 @@ const { faker } = require('@faker-js/faker')
 const { get } = require('lodash')
 const XLSX = require('xlsx')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     setFakeClientMode, makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const {
     CSV,

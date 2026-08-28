@@ -1,6 +1,6 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
-const { queueWebhookPayload } = require('@open-condo/webhooks/utils/queueWebhookPayload')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
+const { queueWebhookPayload } = require('@parapet/webhooks/utils/queueWebhookPayload')
 
 const {
     getWebhookConfig,

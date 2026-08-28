@@ -4,11 +4,11 @@
 
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getFileMetaAfterChange } = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, importable, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getById, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getFileMetaAfterChange } = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, importable, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getById, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/miniapp/access/B2CAppBuild')
 const { NON_ZIP_FILE_ERROR } = require('@condo/domains/miniapp/constants')

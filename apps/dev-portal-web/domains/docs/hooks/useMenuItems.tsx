@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useMemo } from 'react'
 
-import type { TypographyTitleProps } from '@open-condo/ui'
-import { Typography } from '@open-condo/ui'
+import type { TypographyTitleProps } from '@parapet/ui'
+import { Typography } from '@parapet/ui'
 
 import type { NavItem } from '@/domains/docs/utils/routing'
 

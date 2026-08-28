@@ -1,8 +1,8 @@
 import React, { useCallback, useMemo } from 'react'
 
-import { Car, Doors, Flat, Floor, Parking, FloorParking } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Dropdown } from '@open-condo/ui'
+import { Car, Doors, Flat, Floor, Parking, FloorParking } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Dropdown } from '@parapet/ui'
 
 import { MapEdit, MapEditMode, MapViewMode } from './MapConstructor'
 

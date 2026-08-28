@@ -1,8 +1,8 @@
 import getConfig from 'next/config'
 import { useMemo, useCallback } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
 
 import { LocalStorageManager } from '@condo/domains/common/utils/localStorageManager'
 import { UserMessageType, EMAIL_CONFIRMATION_CUSTOM_CLIENT_MESSAGE_TYPE } from '@condo/domains/notification/utils/client/constants'

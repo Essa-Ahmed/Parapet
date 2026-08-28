@@ -4,8 +4,8 @@ import { useRouter } from 'next/router'
 import React, { CSSProperties, useCallback, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { Button, Typography } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { Button, Typography } from '@parapet/ui'
 
 import { useCreateAppContext } from '@/domains/common/components/CreateAppContext'
 import { B2C_LOGO_SIZE } from '@/domains/miniapp/constants/common'

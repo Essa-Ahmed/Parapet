@@ -3,8 +3,8 @@ import { Gutter } from 'antd/lib/grid/row'
 import dayjs from 'dayjs'
 import { CSSProperties } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal, Typography } from '@parapet/ui'
 
 import DatePicker from '@condo/domains/common/components/Pickers/DatePicker'
 

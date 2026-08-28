@@ -9,13 +9,13 @@ const dayjs = require('dayjs')
 const {
     makeClient,
     makeLoggedInAdminClient, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationError,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLErrorToResult,
     catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { GQL_ERRORS: { PAYMENT_AMOUNT_LESS_THAN_MINIMUM, PAYMENT_AMOUNT_GREATER_THAN_MAXIMUM } } = require('@condo/domains/acquiring/constants/errors')
 const { ACQUIRING_INTEGRATION_EXTERNAL_IMPORT_TYPE } = require('@condo/domains/acquiring/constants/integration')

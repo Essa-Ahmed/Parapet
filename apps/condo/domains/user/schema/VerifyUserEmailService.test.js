@@ -10,7 +10,7 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     verifyUserEmailByTestClient,

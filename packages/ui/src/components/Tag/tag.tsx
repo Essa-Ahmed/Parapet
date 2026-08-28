@@ -3,7 +3,7 @@ import {
 } from 'antd'
 import React, { CSSProperties } from 'react'
 
-import { colors } from '@open-condo/ui/src/colors'
+import { colors } from '@parapet/ui/src/colors'
 
 const TAG_CLASS_PREFIX = 'condo-tag'
 

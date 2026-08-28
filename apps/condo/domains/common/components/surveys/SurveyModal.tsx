@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 
-import  { type SurveyResponse, useSurveys } from '@open-condo/surveys'
+import  { type SurveyResponse, useSurveys } from '@parapet/surveys'
 
 import { DefaultSurveyModal } from './DefaultSurveyModal'
 import { SurveyFullscreenModal } from './SurveyFullscreenModal'

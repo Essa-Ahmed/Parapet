@@ -12,10 +12,10 @@ const {
     DATETIME_RE,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     RECURRENT_PAYMENT_INIT_STATUS,

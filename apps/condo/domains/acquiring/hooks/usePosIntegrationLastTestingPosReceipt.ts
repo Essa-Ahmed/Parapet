@@ -1,8 +1,8 @@
 import { useGetB2BAppContextWithPosIntegrationConfigQuery } from '@app/condo/gql'
 import { useCallback, useEffect, useState } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 export interface LastTestingPosReceiptData {

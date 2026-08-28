@@ -2,7 +2,7 @@ import { useRouter } from 'next/router'
 import { useMemo } from 'react'
 import { FormattedMessage } from 'react-intl'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import type { MenuProps } from 'antd'
 

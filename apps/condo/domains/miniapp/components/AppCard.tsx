@@ -2,8 +2,8 @@ import styled from '@emotion/styled'
 import { Space, Image } from 'antd'
 import React, { CSSProperties } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Typography, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Typography, Button } from '@parapet/ui'
 
 import { AppLabelTag } from './AppLabelTag'
 

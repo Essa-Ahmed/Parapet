@@ -2,7 +2,7 @@ const dayjs = require('dayjs')
 const isoWeek = require('dayjs/plugin/isoWeek')
 const quarterOfYear = require('dayjs/plugin/quarterOfYear')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/ticket/access/TicketReportService')
 const { TICKET_STATUS_TYPES: ticketStatusTypes } = require('@condo/domains/ticket/constants')

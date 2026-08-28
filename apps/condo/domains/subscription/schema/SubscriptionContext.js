@@ -4,10 +4,10 @@
 
 const dayjs = require('dayjs')
 
-const { userIsAdmin } = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find, getById } = require('@open-condo/keystone/schema')
+const { userIsAdmin } = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find, getById } = require('@parapet/keystone/schema')
 
 const { INVOICE_TYPE_B2B } = require('@condo/domains/marketplace/constants')
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/miniapp/constants')

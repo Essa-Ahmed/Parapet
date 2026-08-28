@@ -25,7 +25,7 @@ module.exports = {
         clean: true,
         library: {
             type: 'umd',
-            name: '@open-condo/ui',
+            name: '@parapet/ui',
         },
         globalObject: 'this',
     },

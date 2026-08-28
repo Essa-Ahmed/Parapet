@@ -4,12 +4,12 @@
 
 const dayjs = require('dayjs')
 
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
-const { DeleteOldWebhookPayloadsTests } = require('@open-condo/webhooks/tasks/deleteOldWebhookPayloads.spec')
-const { RetryFailedWebhookPayloadsTests } = require('@open-condo/webhooks/tasks/retryFailedWebhookPayloads.spec')
-const { SendWebhookTests } = require('@open-condo/webhooks/tasks/sendWebhook.spec')
-const { SendWebhookPayloadTests } = require('@open-condo/webhooks/tasks/sendWebhookPayload.spec')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
+const { DeleteOldWebhookPayloadsTests } = require('@parapet/webhooks/tasks/deleteOldWebhookPayloads.spec')
+const { RetryFailedWebhookPayloadsTests } = require('@parapet/webhooks/tasks/retryFailedWebhookPayloads.spec')
+const { SendWebhookTests } = require('@parapet/webhooks/tasks/sendWebhook.spec')
+const { SendWebhookPayloadTests } = require('@parapet/webhooks/tasks/sendWebhookPayload.spec')
 
 const { makeClientWithNewRegisteredAndLoggedInUser, updateTestUser } = require('@condo/domains/user/utils/testSchema')
 

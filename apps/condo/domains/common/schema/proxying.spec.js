@@ -1,6 +1,6 @@
 jest.resetModules()
-jest.mock('@open-condo/config', () => {
-    const conf = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const conf = jest.requireActual('@parapet/config')
 
     const getter = (_, name) => {
         if (name === 'TRUSTED_PROXIES_CONFIG') {
@@ -24,9 +24,9 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const jwt = require('jsonwebtoken')
 
-const { fetch } = require('@open-condo/keystone/fetch')
-const { setFakeClientMode, makeClient } = require('@open-condo/keystone/test.utils')
-const { getProxyHeadersForIp } = require('@open-condo/miniapp-utils/helpers/proxying')
+const { fetch } = require('@parapet/keystone/fetch')
+const { setFakeClientMode, makeClient } = require('@parapet/keystone/test.utils')
+const { getProxyHeadersForIp } = require('@parapet/miniapp-utils/helpers/proxying')
 
 function _generateCombinations (options) {
     const keys = Object.keys(options)

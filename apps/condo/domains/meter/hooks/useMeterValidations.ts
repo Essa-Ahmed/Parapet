@@ -3,7 +3,7 @@ import { Dayjs } from 'dayjs'
 import isEmpty from 'lodash/isEmpty'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 
 import { Meter, MeterResourceOwner, PropertyMeter } from '@condo/domains/meter/utils/clientSchema'

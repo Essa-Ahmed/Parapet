@@ -9,9 +9,9 @@ import { Col, Form, FormInstance, Row } from 'antd'
 import { Gutter } from 'antd/es/grid/row'
 import React, { useCallback, useMemo, useRef, ComponentProps } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert, Typography } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { Alert, Typography } from '@parapet/ui'
 
 import { GraphQlSearchInput } from '@condo/domains/common/components/GraphQlSearchInput'
 import {

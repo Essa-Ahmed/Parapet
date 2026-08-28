@@ -3,8 +3,8 @@ import pick from 'lodash/pick'
 import React, { useCallback, useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Input, Button, Select } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Input, Button, Select } from '@parapet/ui'
 
 import { MarkdownEditor } from '@/domains/common/components/MarkdownEditor'
 import { useMarkdownLengthValidation } from '@/domains/common/hooks/useMarkdownLengthValidation'

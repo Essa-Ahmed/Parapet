@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Alert, Button, Space } from '@open-condo/ui/src'
+import { Alert, Button, Space } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

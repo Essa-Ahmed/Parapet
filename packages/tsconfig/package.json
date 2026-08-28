@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/tsconfig",
+  "name": "@parapet/tsconfig",
   "description": "A set of frequently used tsconfig.json for various typescript applications",
   "keywords": [
     "condo",

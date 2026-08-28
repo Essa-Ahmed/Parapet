@@ -1,6 +1,6 @@
 import { useMemo, useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { getCountrySpecificValidator } from '@condo/domains/banking/utils/validate/countrySpecificValidators'
 import { RUSSIA_COUNTRY } from '@condo/domains/common/constants/countries'

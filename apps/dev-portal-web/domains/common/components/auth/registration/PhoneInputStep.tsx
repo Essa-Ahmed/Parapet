@@ -3,9 +3,9 @@ import getConfig from 'next/config'
 import React, { useCallback, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Input, Button, Typography } from '@open-condo/ui'
-import type { PhoneInputProps } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Input, Button, Typography } from '@parapet/ui'
+import type { PhoneInputProps } from '@parapet/ui'
 
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { useValidations } from '@/domains/common/hooks/useValidations'

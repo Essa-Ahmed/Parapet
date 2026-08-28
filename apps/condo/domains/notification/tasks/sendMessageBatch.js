@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { MessageBatch } = require('@condo/domains/notification/utils/serverSchema')
 

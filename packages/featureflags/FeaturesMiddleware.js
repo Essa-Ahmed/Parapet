@@ -1,6 +1,6 @@
 const express = require('express')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
 
 class FeaturesMiddleware {
     async prepareMiddleware () {

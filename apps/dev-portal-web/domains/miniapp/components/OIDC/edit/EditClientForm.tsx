@@ -4,9 +4,9 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useEffect, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { RefreshCw } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Button, Input, Space, Typography, Modal, Alert } from '@open-condo/ui'
+import { RefreshCw } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Button, Input, Space, Typography, Modal, Alert } from '@parapet/ui'
 
 import { CopyableInput } from '@/domains/common/components/CopyableInput'
 import { SubDivider } from '@/domains/common/components/SubDivider'

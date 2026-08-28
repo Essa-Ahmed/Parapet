@@ -34,8 +34,8 @@ Below is an example of updating a modal window from the main page of a mini-appl
 // pages/index.tsx
 import React, { useCallback, useState, useEffect } from 'react'
 
-import bridge from '@open-condo/bridge'
-import { Button } from '@open-condo/ui'
+import bridge from '@parapet/bridge'
+import { Button } from '@parapet/ui'
 
 export default function MiniappPage (): React.ReactNode {
     const [openModalId, setOpenModalId] = useState<string | null>(null)
@@ -74,8 +74,8 @@ export default function MiniappPage (): React.ReactNode {
 import React, { useCallback, useState, useEffect } from 'react'
 import { useRouter } from 'next/router'
 
-import bridge from '@open-condo/bridge'
-import { Button } from '@open-condo/ui'
+import bridge from '@parapet/bridge'
+import { Button } from '@parapet/ui'
 
 export default function ModalPage (): React.ReactNode {
     const { query: { modalId }, push } = useRouter()

@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 const utc = require('dayjs/plugin/utc')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 dayjs.extend(utc)
 

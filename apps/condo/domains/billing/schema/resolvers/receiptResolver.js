@@ -1,7 +1,7 @@
 const Big = require('big.js')
 const { isEmpty, pick, get } = require('lodash')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { ERRORS } = require('@condo/domains/billing/constants/registerBillingReceiptService')
 const { Resolver } = require('@condo/domains/billing/schema/resolvers/resolver')

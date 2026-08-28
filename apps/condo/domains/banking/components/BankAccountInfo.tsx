@@ -3,10 +3,10 @@ import { Gutter } from 'antd/es/grid/row'
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tag, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
-import { useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { useIntl } from '@parapet/next/intl'
+import { Tag, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
+import { useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import { PaymentsSumTable as RequisitesContainer } from '@condo/domains/acquiring/components/payments/PaymentsSumTable'
 

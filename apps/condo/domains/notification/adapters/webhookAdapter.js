@@ -3,9 +3,9 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 const { z } = require('zod')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const {
     WEBHOOK_CONFIG_ENV,

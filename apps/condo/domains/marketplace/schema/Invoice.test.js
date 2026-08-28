@@ -9,9 +9,9 @@ const get = require('lodash/get')
 const omit = require('lodash/omit')
 const pick = require('lodash/pick')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const conf = require('@open-condo/config')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
@@ -25,7 +25,7 @@ const {
     expectToThrowAccessDeniedToFieldError,
     expectToThrowAccessDeniedToManageFieldError,
     expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { PAYMENT_DONE_STATUS } = require('@condo/domains/acquiring/constants/payment')

@@ -3,10 +3,10 @@
  */
 const get = require('lodash/get')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getByCondition } = require('@parapet/keystone/schema')
 
 const { WRONG_VALUE } = require('@condo/domains/common/constants/errors')
 const { ADDRESS_META_FIELD } = require('@condo/domains/common/schema/fields')

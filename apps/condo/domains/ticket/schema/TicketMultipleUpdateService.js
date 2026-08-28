@@ -4,7 +4,7 @@
 
 const get = require('lodash/get')
 
-const { GQLCustomSchema, getById } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema, getById } = require('@parapet/keystone/schema')
 
 const { Organization } = require('@condo/domains/organization/utils/serverSchema')
 const access = require('@condo/domains/ticket/access/TicketMultipleUpdateService')

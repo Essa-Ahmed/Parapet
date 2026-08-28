@@ -3,8 +3,8 @@
  */
 const { get } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { checkBillingIntegrationsAccessRights } = require('@condo/domains/billing/utils/accessSchema')
 const { SERVICE } = require('@condo/domains/user/constants/common')

@@ -1,8 +1,8 @@
 import { Row, notification } from 'antd'
 import React, { useState, useMemo, useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Modal } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Modal } from '@parapet/ui'
 
 import type { RowProps } from 'antd'
 

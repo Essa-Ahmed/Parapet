@@ -2,13 +2,13 @@ const crypto = require('node:crypto')
 
 const dayjs = require('dayjs')
 
-const { fetch, TimeoutError } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { fetch, TimeoutError } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
 const {
     WEBHOOK_PAYLOAD_TIMEOUT_IN_MS,
     WEBHOOK_PAYLOAD_MAX_RESPONSE_LENGTH,
     WEBHOOK_PAYLOAD_RETRY_INTERVALS_IN_SEC,
-} = require('@open-condo/webhooks/constants')
+} = require('@parapet/webhooks/constants')
 
 
 const logger = getLogger()

@@ -5,9 +5,9 @@ import get from 'lodash/get'
 import Head from 'next/head'
 import React, { useEffect, useMemo } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { TabItem, Typography } from '@open-condo/ui'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { TabItem, Typography } from '@parapet/ui'
 
 import { AuthRequired } from '@condo/domains/common/components/containers/AuthRequired'
 import { PageContent, PageWrapper } from '@condo/domains/common/components/containers/BaseLayout'

@@ -1,9 +1,9 @@
 const { get, isObject, isArray } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { GQLError } = require('@open-condo/keystone/errors')
-const { makeRemoteExecutor } = require('@open-condo/keystone/stitchSchema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
+const conf = require('@parapet/config')
+const { GQLError } = require('@parapet/keystone/errors')
+const { makeRemoteExecutor } = require('@parapet/keystone/stitchSchema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
 
 const CONDO_API_URL = `${conf.CONDO_DOMAIN}/admin/api`
 const DEFAULT_LOCALE = conf.DEFAULT_LOCALE || 'en'

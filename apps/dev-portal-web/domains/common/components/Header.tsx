@@ -5,8 +5,8 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Space, Typography } from '@open-condo/ui'
-import { useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { Space, Typography } from '@parapet/ui'
+import { useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import { RecentAppsPopover } from '@/domains/miniapp/components/RecentAppsPopover'
 import { useAuth } from '@/domains/user/utils/auth'

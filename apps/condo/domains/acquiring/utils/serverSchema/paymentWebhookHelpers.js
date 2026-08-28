@@ -3,8 +3,8 @@
  * These functions help build webhook payloads for payment status changes
  */
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
-const { getById } = require('@open-condo/keystone/schema')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
+const { getById } = require('@parapet/keystone/schema')
 
 // Encryption manager for decrypting EncryptedText fields when using getById
 const encryptionManager = new EncryptionManager()

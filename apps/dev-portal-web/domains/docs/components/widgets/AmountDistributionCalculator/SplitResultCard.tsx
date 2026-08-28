@@ -2,8 +2,8 @@ import { Col, Row, RowProps } from 'antd'
 import React from 'react'
 import { useIntl } from 'react-intl'
 
-import type { Split } from '@open-condo/billing/utils/paymentSplitter'
-import { Card, List } from '@open-condo/ui'
+import type { Split } from '@parapet/billing/utils/paymentSplitter'
+import { Card, List } from '@parapet/ui'
 
 const CARD_PADDING = 8
 const GUTTER_ROW: RowProps['gutter'] = [16, 16]

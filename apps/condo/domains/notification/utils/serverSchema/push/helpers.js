@@ -1,4 +1,4 @@
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     REMOTE_CLIENT_GROUP_UNGROUPED, PUSH_TRANSPORT_FIREBASE, PUSH_TRANSPORT_APPLE, PUSH_TRANSPORT_REDSTORE,

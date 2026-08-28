@@ -1,8 +1,8 @@
 import { BillingRecipient as BillingRecipientType } from '@app/condo/schema'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ListProps } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ListProps } from '@parapet/ui'
 
 
 export const useRecipientDetails = (recipient: BillingRecipientType): ListProps['dataSource'] => {

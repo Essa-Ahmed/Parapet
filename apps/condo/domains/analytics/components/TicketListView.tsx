@@ -1,7 +1,7 @@
 import { Skeleton, Table, TableColumnsType, TableProps } from 'antd'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { ticketAnalyticsPageFilters } from '@condo/domains/analytics/utils/helpers'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

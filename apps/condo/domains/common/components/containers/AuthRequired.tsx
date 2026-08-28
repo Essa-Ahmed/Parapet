@@ -5,8 +5,8 @@ import Router, { useRouter } from 'next/router'
 import qs from 'qs'
 import React, { useEffect } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
 
 
 import { isFunction } from '../../utils/ecmascript.utils'

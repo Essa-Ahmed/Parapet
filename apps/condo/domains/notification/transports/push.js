@@ -3,9 +3,9 @@ const isEmpty = require('lodash/isEmpty')
 const pick = require('lodash/pick')
 const z = require('zod')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find, getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find, getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { AppleAdapter } = require('@condo/domains/notification/adapters/appleAdapter')
 const { FirebaseAdapter } = require('@condo/domains/notification/adapters/firebaseAdapter')

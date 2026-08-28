@@ -1,7 +1,7 @@
 const crypto = require('node:crypto')
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
-const { find } = require('@open-condo/keystone/schema')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
+const { find } = require('@parapet/keystone/schema')
 
 /**
  * Shared webhook callback fields for Invoice and BillingReceipt schemas.

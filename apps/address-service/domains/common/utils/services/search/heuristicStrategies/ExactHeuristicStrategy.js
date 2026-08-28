@@ -1,4 +1,4 @@
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { AbstractHeuristicStrategy } = require('@address-service/domains/common/utils/services/search/heuristicStrategies/AbstractHeuristicStrategy')
 

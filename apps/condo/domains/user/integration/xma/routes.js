@@ -1,7 +1,7 @@
-const conf = require('@open-condo/config')
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { syncUser } = require('@condo/domains/user/integration/xma/sync/syncUser')
 const {

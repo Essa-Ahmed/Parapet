@@ -7,7 +7,7 @@ database and allows you to store data encrypted with different versions of keys.
 Just add field type and now your data is encrypted. You can handle decryption later
 
 ```js
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 keystone.createList('User', {
   fields: {
@@ -21,8 +21,8 @@ keystone.createList('User', {
 Create EncryptionManager separately, so you can use it elsewhere to decrypt data
 
 ```js
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager');
-const conf = require('@open-condo/config')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager');
+const conf = require('@parapet/config')
 
 const manager = new EncryptionManager()
 
@@ -51,8 +51,8 @@ keystone.createList('User', {
 If you want to configure EncryptionManager yourself
 
 ```js
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager');
-const conf = require('@open-condo/config')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager');
+const conf = require('@parapet/config')
 
 const manager = new EncryptionManager({
        versions: { 

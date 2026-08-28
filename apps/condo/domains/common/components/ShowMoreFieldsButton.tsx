@@ -2,7 +2,7 @@ import styled from '@emotion/styled'
 import { Space, Typography } from 'antd'
 import React, { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { Button } from '@condo/domains/common/components/Button'
 import { ChevronIcon } from '@condo/domains/common/components/icons/ChevronIcon'

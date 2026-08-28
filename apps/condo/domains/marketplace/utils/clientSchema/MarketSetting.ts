@@ -9,7 +9,7 @@ import {
     QueryAllMarketSettingsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MarketSetting as MarketSettingGQL } from '@condo/domains/marketplace/gql'
 

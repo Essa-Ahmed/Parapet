@@ -9,7 +9,7 @@ const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { STAFF, RESIDENT, SERVICE } = require('@condo/domains/user/constants/common')
 const {

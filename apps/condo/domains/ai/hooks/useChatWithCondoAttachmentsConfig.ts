@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { z } from 'zod'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import {
     CHAT_WITH_CONDO_ALLOWED_FILE_EXTENSIONS,

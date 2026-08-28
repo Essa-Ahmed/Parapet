@@ -2,7 +2,7 @@ import { User } from '@app/condo/schema'
 import Link from 'next/link'
 import React, { useMemo } from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import { formatPhone } from '@condo/domains/common/utils/helpers'
 import { UserNameField } from '@condo/domains/user/components/UserNameField'

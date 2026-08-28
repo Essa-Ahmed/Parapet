@@ -1,5 +1,5 @@
-const conf = require('@open-condo/config')
-const { itemsQuery, getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { itemsQuery, getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { normalizeEmail, maskNormalizedEmail } = require('@condo/domains/common/utils/mail')
 const { normalizePhone, maskNormalizedPhone } = require('@condo/domains/common/utils/phone')

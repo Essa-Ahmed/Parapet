@@ -7,7 +7,7 @@ const {
     },
 } = require('@{{name}}/domains/condo/gql')
 
-const { generateCondoServerUtils } = require('@open-condo/codegen/generate.condo.server.utils')
+const { generateCondoServerUtils } = require('@parapet/codegen/generate.condo.server.utils')
 
 
 const B2BAppRole = generateCondoServerUtils(B2BAppRoleGQL)

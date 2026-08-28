@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/billing",
+  "name": "@parapet/billing",
   "description": "A set of billing and acquiring utils that shared between apps",
   "keywords": [
     "condo",
@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "@faker-js/faker": "catalog:",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@types/big.js": "^6.2.2",
     "@types/node": "catalog:",
     "execa": "^5",

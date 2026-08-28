@@ -5,10 +5,10 @@
 const Ajv = require('ajv')
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { GQLCustomSchema, getById, find } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { fetch } = require('@parapet/keystone/fetch')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { GQLCustomSchema, getById, find } = require('@parapet/keystone/schema')
 
 const { WRONG_VALUE, NETWORK_ERROR } = require('@condo/domains/common/constants/errors')
 const { DV_VERSION_MISMATCH, WRONG_FORMAT } = require('@condo/domains/common/constants/errors')

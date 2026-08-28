@@ -99,7 +99,7 @@ if [ -n "$domain_name" ]; then
 
     if [ "$domain_name" = 'others' ]; then
         # TODO: INFRA-155 Remove it completely by rewriting a task tests or migrate to jest.setup or smth
-        REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @open-condo/keystone test
+        REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @parapet/keystone test
         yarn workspace @app/condo lint-schema
     fi
 
@@ -154,6 +154,6 @@ stop_services
 # Run non-domain tests that were previously executed in "others"
 if [ "$shard_index" -eq 1 ]; then
     # TODO: INFRA-155 Remove it completely by rewriting a task tests or migrate to jest.setup or smth
-    REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @open-condo/keystone test
+    REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @parapet/keystone test
     yarn workspace @app/condo lint-schema
 fi

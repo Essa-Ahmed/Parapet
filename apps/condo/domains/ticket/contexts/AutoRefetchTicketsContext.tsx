@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useMemo } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { REFETCH_TICKETS_INTERVAL_IN_SECONDS } from '@condo/domains/common/constants/featureflags'
 

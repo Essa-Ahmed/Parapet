@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { Building } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { Building } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { FormItemTooltipWrapper } from '@condo/domains/common/components/Form/FormItemTooltipWrapper'
 import { LinkWithIcon } from '@condo/domains/common/components/LinkWithIcon'

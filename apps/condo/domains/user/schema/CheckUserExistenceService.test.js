@@ -9,7 +9,7 @@ const {
     makeClient,
     makeLoggedInClient,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { RESIDENT, USER_TYPES } = require('@condo/domains/user/constants/common')
 const {

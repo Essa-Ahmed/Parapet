@@ -1,4 +1,4 @@
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 /**
  * Admin / support can read all webhook payloads.

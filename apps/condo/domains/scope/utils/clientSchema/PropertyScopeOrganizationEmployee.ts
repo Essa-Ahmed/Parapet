@@ -9,7 +9,7 @@ import {
     QueryAllPropertyScopeOrganizationEmployeesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { PropertyScopeOrganizationEmployee as PropertyScopeOrganizationEmployeeGQL } from '@condo/domains/scope/gql'
 

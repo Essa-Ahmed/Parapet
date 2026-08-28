@@ -6,8 +6,8 @@ const Ajv = require('ajv')
 const addFormats = require('ajv-formats')
 const get = require('lodash/get')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/miniapp/access/CustomField')
 const { LOCALES } = require('@condo/domains/user/constants/common')

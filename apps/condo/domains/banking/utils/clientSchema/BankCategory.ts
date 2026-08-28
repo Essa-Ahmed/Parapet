@@ -9,7 +9,7 @@ import {
     QueryAllBankCategoriesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { BankCategory as BankCategoryGQL } from '@condo/domains/banking/gql'
 

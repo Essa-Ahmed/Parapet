@@ -4,7 +4,7 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')
 const { EXPORT_PROPERTY_SCOPE_QUERY } = require('@condo/domains/scope/gql')

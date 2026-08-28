@@ -78,12 +78,12 @@ Condo API — это гибкий инструмент, который подх�
 2.  **Подписываем `payload`** вашим секретным ключом с использованием алгоритма **HS256** и получаем JWT-токен (это и будет значение `x-proxy-signature`).
 3.  **Отправляем запрос** в Condo API с добавлением всех необходимых заголовков.
 
-## Использование @open-condo/miniapp-utils для генерации заголовков
+## Использование @parapet/miniapp-utils для генерации заголовков
 
 Если ваша прокси написана на языке Javascript, то вы можете воспользоваться нашим готовым NPM-пакетом
-[@open-condo/miniapp-utils](https://www.npmjs.com/package/@open-condo/miniapp-utils),
+[@parapet/miniapp-utils](https://www.npmjs.com/package/@parapet/miniapp-utils),
 в котором есть готовая имплементация вышеописанного алгоритма:
 ```typescript
-import { getProxyHeadersForIp } from '@open-condo/miniapp-utils/helpers/proxying'
+import { getProxyHeadersForIp } from '@parapet/miniapp-utils/helpers/proxying'
 
 const headers = getProxyHeadersForIp('POST', '/admin/api', '1.2.3.4', 'jwt-secret')

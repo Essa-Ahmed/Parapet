@@ -7,12 +7,12 @@ const dayjs = require('dayjs')
 const {
     UUID_RE, DATETIME_RE,
     makeLoggedInAdminClient, makeClient, waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedErrorToObjects,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     JSON_EXPECT_ARRAY_ERROR,

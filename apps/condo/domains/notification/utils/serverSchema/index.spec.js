@@ -4,7 +4,7 @@
 
 const index = require('@app/condo/index')
 
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { DEVELOPER_IMPORTANT_NOTE_TYPE } = require('../../constants/constants')
 

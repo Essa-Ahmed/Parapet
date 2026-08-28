@@ -2,7 +2,7 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const { getItems } = require('@open-keystone/server-side-graphql-client')
 
-const { setFakeClientMode, catchErrorFrom, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, catchErrorFrom, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const {
     createTestB2BApp,

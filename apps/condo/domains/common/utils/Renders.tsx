@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 
-import { Typography, TypographyLinkProps } from '@open-condo/ui'
+import { Typography, TypographyLinkProps } from '@parapet/ui'
 
 
 export const renderPhone = (value) => {

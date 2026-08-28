@@ -5,10 +5,10 @@
  */
 const { faker } = require('@faker-js/faker')
 const { countryPhoneData } = require('phone')
-const { makeLoggedInClient, makeClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInClient, makeClient } = require('@parapet/keystone/test.utils')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
-const { getAppEnvValue } = require('@open-condo/cli')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
+const { getAppEnvValue } = require('@parapet/cli')
 const { generateNumericCode } = require('@dev-portal-api/domains/user/utils/password')
 
 const {
@@ -22,7 +22,7 @@ const {
     START_CONFIRM_EMAIL_ACTION_MUTATION,
     COMPLETE_CONFIRM_EMAIL_ACTION_MUTATION,
 } = require('@dev-portal-api/domains/user/gql')
-const conf = require("@open-condo/config");
+const conf = require("@parapet/config");
 const get = require('lodash/get')
 const max = require('lodash/max')
 const repeat = require('lodash/repeat')
@@ -33,7 +33,7 @@ const {
     CONFIRM_EMAIL_ACTION_TTL_IN_SEC,
 } = require("@dev-portal-api/domains/user/constants");
 const dayjs = require("dayjs");
-const { generateGqlQueries } = require("@open-condo/codegen/generate.gql")
+const { generateGqlQueries } = require("@parapet/codegen/generate.gql")
 const { gql } = require('graphql-tag')
 /* AUTOGENERATE MARKER <IMPORT> */
 

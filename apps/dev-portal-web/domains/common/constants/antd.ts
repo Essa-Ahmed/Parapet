@@ -1,4 +1,4 @@
-import { colors } from '@open-condo/ui/colors'
+import { colors } from '@parapet/ui/colors'
 
 import type { ThemeConfig } from 'antd/lib/config-provider'
 

@@ -8,11 +8,11 @@ const {
     expectToThrowGQLError,
     catchErrorFrom,
     expectValuesOfCommonFields,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { BankCostItem, createTestBankCategory, createTestBankCostItem, updateTestBankCostItem } = require('@condo/domains/banking/utils/testSchema')
 const { makeClientWithNewRegisteredAndLoggedInUser } = require('@condo/domains/user/utils/testSchema')

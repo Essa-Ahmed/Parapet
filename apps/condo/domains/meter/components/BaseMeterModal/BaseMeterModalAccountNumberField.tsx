@@ -5,7 +5,7 @@ import isEmpty from 'lodash/isEmpty'
 import uniq from 'lodash/uniq'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import Radio from '@condo/domains/common/components/antd/Radio'

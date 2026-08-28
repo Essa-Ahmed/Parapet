@@ -1,6 +1,6 @@
 const slugify = require('slugify')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const NUMBER_REGEXP = /(\d+)/g
 const SYMBOLS_TO_REPLACE_WITH_SPACE_REGEXP = /[.,/\\#;"'\s|№$)(@]|(N°)/g

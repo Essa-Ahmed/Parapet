@@ -3,12 +3,12 @@ import { notification, Row, Col } from 'antd'
 import getConfig from 'next/config'
 import { useCallback, useMemo, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { Trash } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Modal, Typography, Space, Card, Button } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { Trash } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Modal, Typography, Space, Card, Button } from '@parapet/ui'
 
 import { UI_HIDE_PAID_FEATURES } from '@condo/domains/common/constants/featureflags'
 

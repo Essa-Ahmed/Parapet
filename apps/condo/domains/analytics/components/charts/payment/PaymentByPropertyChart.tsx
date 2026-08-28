@@ -2,10 +2,10 @@ import { Row, Col } from 'antd'
 import get from 'lodash/get'
 import React, { useMemo, useState, useEffect } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useLazyQuery } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useLazyQuery } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import {
     CustomChartView,

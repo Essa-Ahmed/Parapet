@@ -6,7 +6,7 @@ const jwt = require('jsonwebtoken')
 
 // Mock dependencies before imports
 jest.mock('esdk-obs-nodejs')
-jest.mock('@open-condo/config', () => ({
+jest.mock('@parapet/config', () => ({
     SERVER_URL: 'https://example.com',
     SBERCLOUD_OBS_CONFIG: null,
     FILE_SECRET: 'test-secret',
@@ -17,11 +17,11 @@ const mockLogger = {
     error: jest.fn(),
 }
 
-jest.mock('@open-condo/keystone/logging', () => ({
+jest.mock('@parapet/keystone/logging', () => ({
     getLogger: jest.fn(() => mockLogger),
 }))
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { SberCloudFileAdapter } = require('./sberCloudFileAdapter')
 

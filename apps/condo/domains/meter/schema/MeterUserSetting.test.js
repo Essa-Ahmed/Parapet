@@ -4,12 +4,12 @@
 
 const { makeLoggedInAdminClient, makeClient, UUID_RE, expectValuesOfCommonFields,
     expectToThrowUniqueConstraintViolationError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedErrorToObjects,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { COLD_WATER_METER_RESOURCE_ID } = require('@condo/domains/meter/constants/constants')
 const { MeterResource, createTestMeter } = require('@condo/domains/meter/utils/testSchema')

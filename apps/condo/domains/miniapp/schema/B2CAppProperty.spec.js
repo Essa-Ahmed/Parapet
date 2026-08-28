@@ -6,13 +6,13 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const { set } = require('lodash')
 
-const { AddressServiceClient } = require('@open-condo/clients/address-service-client/AddressServiceClient')
-const { FakeAddressServiceClient } = require('@open-condo/clients/address-service-client/FakeAddressServiceClient')
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+const { AddressServiceClient } = require('@parapet/clients/address-service-client/AddressServiceClient')
+const { FakeAddressServiceClient } = require('@parapet/clients/address-service-client/FakeAddressServiceClient')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 const {
     makeLoggedInAdminClient,
     expectToThrowGQLError, setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { WRONG_VALUE } = require('@condo/domains/common/constants/errors')
 const {

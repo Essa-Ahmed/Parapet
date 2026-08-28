@@ -1,6 +1,6 @@
 const { faker } = require('@faker-js/faker')
 
-const { AddressFromStringParser } = require('@open-condo/clients/address-service-client/utils')
+const { AddressFromStringParser } = require('@parapet/clients/address-service-client/utils')
 
 class FakeAddressServiceClient {
     addressKeysToSearchResultsMapping = new Map()

@@ -3,8 +3,8 @@ const { versionGreaterOrEqualTo } = require('@open-keystone/utils')
 const get = require('lodash/get')
 const omit = require('lodash/omit')
 
-const conf = require('@open-condo/config')
-const { graphqlCtx } = require('@open-condo/keystone/KSv5v6/utils/graphqlCtx')
+const conf = require('@parapet/config')
+const { graphqlCtx } = require('@parapet/keystone/KSv5v6/utils/graphqlCtx')
 
 const { KnexPool } = require('./pool')
 const { getNamedDBs, getReplicaPoolsConfig, getQueryRoutingRules, isDefaultRule } = require('./utils/env')

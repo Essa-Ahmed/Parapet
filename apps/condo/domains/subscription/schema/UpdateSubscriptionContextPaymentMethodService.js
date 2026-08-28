@@ -4,9 +4,9 @@
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { GQLCustomSchema, getById, find } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { GQLCustomSchema, getById, find } = require('@parapet/keystone/schema')
 
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')
 const access = require('@condo/domains/subscription/access/UpdateSubscriptionContextPaymentMethodService')

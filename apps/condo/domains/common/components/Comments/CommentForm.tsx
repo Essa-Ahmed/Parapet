@@ -3,9 +3,9 @@ import classNames from 'classnames'
 import cookie from 'js-cookie'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { CheckCircle, Copy, Paperclip, Sparkles } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Input, Button, Tour, Tooltip } from '@open-condo/ui'
+import { CheckCircle, Copy, Paperclip, Sparkles } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Input, Button, Tour, Tooltip } from '@parapet/ui'
 
 import AIInputNotification from '@condo/domains/ai/components/AIInputNotification'
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'

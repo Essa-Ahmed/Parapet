@@ -1,4 +1,4 @@
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { BillingIntegrationProblem as BillingIntegrationProblemGQL } from '@condo/domains/billing/gql'
 

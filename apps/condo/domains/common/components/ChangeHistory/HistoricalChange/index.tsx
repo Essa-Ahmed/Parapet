@@ -2,7 +2,7 @@ import { Col, Row, RowProps } from 'antd'
 import dayjs from 'dayjs'
 import React, { useMemo } from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 

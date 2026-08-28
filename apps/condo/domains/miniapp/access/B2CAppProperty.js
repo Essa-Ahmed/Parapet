@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { canReadObjectsAsB2CAppServiceUser, canManageObjectsAsB2CAppServiceUser } = require('@condo/domains/miniapp/utils/b2cAppServiceUserAccess/server.utils')
 const { RESIDENT, SERVICE } = require('@condo/domains/user/constants/common')

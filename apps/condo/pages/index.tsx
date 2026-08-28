@@ -4,7 +4,7 @@ import pickBy from 'lodash/pickBy'
 import { useRouter } from 'next/router'
 import React, { useEffect, useMemo } from 'react'
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 import { PageComponentType } from '@condo/domains/common/types'
 import { SECOND_LEVEL_STEPS } from '@condo/domains/onboarding/constants/steps'

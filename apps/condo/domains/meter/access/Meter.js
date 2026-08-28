@@ -5,8 +5,8 @@
 const { get } = require('lodash')
 const uniq = require('lodash/uniq')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find } = require('@parapet/keystone/schema')
 
 const { getAvailableResidentMeters } = require('@condo/domains/meter/utils/serverSchema')
 const {

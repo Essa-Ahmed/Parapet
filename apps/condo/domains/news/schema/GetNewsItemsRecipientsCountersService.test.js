@@ -7,7 +7,7 @@ const {
     makeLoggedInAdminClient,
     makeClient,
     expectToThrowAuthenticationError, expectToThrowAccessDeniedErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { getNewsItemsRecipientsCountersByTestClient, propertyMap1x9x4 } = require('@condo/domains/news/utils/testSchema')
 const {

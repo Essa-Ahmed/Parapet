@@ -5,10 +5,10 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { makeClient } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@open-condo/keystone/test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { makeClient } = require('@parapet/keystone/test.utils')
+const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { DEV_ENVIRONMENT } = require('@dev-portal-api/domains/miniapp/constants/publishing')
 const { generatePayload } = require('@dev-portal-api/domains/miniapp/utils/serverSchema/oidcClient')

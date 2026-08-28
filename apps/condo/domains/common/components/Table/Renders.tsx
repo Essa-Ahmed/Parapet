@@ -12,9 +12,9 @@ import getConfig from 'next/config'
 import React from 'react'
 import { IntlShape } from 'react-intl/src/types'
 
-import { AlertCircle, IconProps } from '@open-condo/icons'
-import { Space, Tag, TypographyLinkProps, Tooltip, TooltipProps } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { AlertCircle, IconProps } from '@parapet/icons'
+import { Space, Tag, TypographyLinkProps, Tooltip, TooltipProps } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { PAYMENT_WITHDRAWN_STATUS } from '@condo/domains/acquiring/constants/payment'
 import { EmptyTableCell } from '@condo/domains/common/components/Table/EmptyTableCell'

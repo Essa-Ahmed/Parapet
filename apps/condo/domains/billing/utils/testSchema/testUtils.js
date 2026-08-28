@@ -1,6 +1,6 @@
 const { faker  } = require('@faker-js/faker/locale/ru')
 
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 
 
 const { AcquiringTestMixin } = require('@condo/domains/billing/utils/testSchema/mixins/acquiring')

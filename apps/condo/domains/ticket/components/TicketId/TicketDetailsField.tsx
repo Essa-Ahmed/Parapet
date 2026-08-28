@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Markdown } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Markdown } from '@parapet/ui'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 

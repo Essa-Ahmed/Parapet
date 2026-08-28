@@ -1,8 +1,8 @@
 const index = require('@app/dev-portal-api/index')
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const TESTS_LOG_REQUEST_RESPONSE = conf.TESTS_LOG_REQUEST_RESPONSE === 'true'
 

@@ -1,6 +1,6 @@
 const { isNil } = require('lodash')
 
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const {
     RECURRENT_PAYMENT_INIT_STATUS,

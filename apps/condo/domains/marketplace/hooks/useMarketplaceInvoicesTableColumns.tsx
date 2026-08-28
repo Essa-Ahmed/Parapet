@@ -2,8 +2,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tag } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Tag } from '@parapet/ui'
 
 import { getFilterIcon } from '@condo/domains/common/components/Table/Filters'
 import { getDateRender, getAddressRender, getTableCellRenderer, getUnitNameRender } from '@condo/domains/common/components/Table/Renders'

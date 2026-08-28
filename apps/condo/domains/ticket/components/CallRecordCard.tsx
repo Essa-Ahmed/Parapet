@@ -2,8 +2,8 @@ import { GetTicketCallRecordsFragmentsQueryHookResult } from '@app/condo/gql'
 import { Row, Col, RowProps } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Typography } from '@parapet/ui'
 
 import { AudioPlayer } from '@condo/domains/common/components/AudioPlayer'
 import { getDateRender } from '@condo/domains/common/components/Table/Renders'

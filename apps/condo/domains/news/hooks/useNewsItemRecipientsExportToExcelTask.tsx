@@ -6,9 +6,9 @@ import {
 } from '@app/condo/schema'
 import React, { useCallback } from 'react'
 
-import { Download } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { Button } from '@open-condo/ui'
+import { Download } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { Button } from '@parapet/ui'
 
 import { useTaskLauncher } from '@condo/domains/common/components/tasks/TaskLauncher'
 

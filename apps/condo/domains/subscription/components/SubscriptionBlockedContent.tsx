@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import React from 'react'
 
-import { Space, Typography } from '@open-condo/ui'
+import { Space, Typography } from '@parapet/ui'
 
 import styles from './SubscriptionBlockedContent.module.css'
 

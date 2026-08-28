@@ -9,7 +9,7 @@ const {
     expectToThrowGQLError,
     expectToThrowAuthenticationErrorToResult,
     makeClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     CONFIRM_EMAIL_ACTION_CODE_LENGTH,

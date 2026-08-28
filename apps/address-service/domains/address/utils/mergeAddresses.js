@@ -1,5 +1,5 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find, getById } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find, getById } = require('@parapet/keystone/schema')
 
 const { ensureCoordinateHeuristic } = require('@address-service/domains/address/utils/ensureCoordinateHeuristic')
 const { Address, AddressHeuristic, AddressSource } = require('@address-service/domains/address/utils/serverSchema')

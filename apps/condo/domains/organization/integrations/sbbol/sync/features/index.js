@@ -2,7 +2,7 @@ const concat = require('lodash/concat')
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { SERVICE_PROVIDER_PROFILE_FEATURE, ACTIVE_BANKING_FEATURE, ALL_FEATURES } = require('@condo/domains/organization/constants/features')
 const { dvSenderFields } = require('@condo/domains/organization/integrations/sbbol/constants')

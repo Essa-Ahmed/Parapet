@@ -1,9 +1,9 @@
 import FieldController from '@open-keystone/fields/Controller'
 
-const { DEFAULT_PROCESSORS } = require('@open-condo/keystone/fieldsUtils/ExternalContent/defaultProcessors')
+const { DEFAULT_PROCESSORS } = require('@parapet/keystone/fieldsUtils/ExternalContent/defaultProcessors')
 
 /**
- * @typedef {import('@open-condo/keystone/fieldsUtils/ExternalContent/createExternalDataField').ExternalContentFieldConfig} ExternalContentFieldConfig
+ * @typedef {import('@parapet/keystone/fieldsUtils/ExternalContent/createExternalDataField').ExternalContentFieldConfig} ExternalContentFieldConfig
  */
 
 class ExternalContentController extends FieldController {

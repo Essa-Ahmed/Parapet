@@ -1,9 +1,9 @@
 import { Menu, Collapse } from 'antd'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { ChevronUp, ChevronDown } from '@open-condo/icons'
-import { Typography } from '@open-condo/ui'
-import { useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { ChevronUp, ChevronDown } from '@parapet/icons'
+import { Typography } from '@parapet/ui'
+import { useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import styles from './CollapsibleMenu.module.css'
 

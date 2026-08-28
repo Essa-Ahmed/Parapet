@@ -2,8 +2,8 @@ import { useGetB2BAppContextsByOrgQuery, useCreateB2BAppContextMutation } from '
 import get from 'lodash/get'
 import React, { useEffect, useRef, useState } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useOrganization } from '@open-condo/next/organization'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useOrganization } from '@parapet/next/organization'
 
 import { BlockedB2BAppTab } from '@condo/domains/billing/components/BillingPageContent/BlockedB2BAppTab'
 import { Loader } from '@condo/domains/common/components/Loader'

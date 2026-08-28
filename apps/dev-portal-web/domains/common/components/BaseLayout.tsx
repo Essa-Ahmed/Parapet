@@ -1,7 +1,7 @@
 import classnames from 'classnames'
 import React from 'react'
 
-import { useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import { Header } from '@/domains/common/components/Header'
 

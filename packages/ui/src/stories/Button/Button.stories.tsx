@@ -1,7 +1,7 @@
 import React from 'react'
 
-import * as condoIcons from '@open-condo/icons'
-import { Button } from '@open-condo/ui/src'
+import * as condoIcons from '@parapet/icons'
+import { Button } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

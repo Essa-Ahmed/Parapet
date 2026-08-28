@@ -3,8 +3,8 @@ import { phone as parsePhone } from 'phone'
 import React, { useCallback, useState } from 'react'
 import { FormattedMessage, useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Typography, Input } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Typography, Input } from '@parapet/ui'
 
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { CONFIRM_PHONE_ACTION_CODE_LENGTH } from '@dev-portal-api/domains/user/constants'

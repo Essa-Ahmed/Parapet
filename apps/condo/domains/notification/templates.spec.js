@@ -13,9 +13,9 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 const sample = require('lodash/sample')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, setFakeClientMode } = require('@open-condo/keystone/test.utils')
-const { getTranslations, getAvailableLocales } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, setFakeClientMode } = require('@parapet/keystone/test.utils')
+const { getTranslations, getAvailableLocales } = require('@parapet/locales/loader')
 
 const { LOCALES, EN_LOCALE, RU_LOCALE } = require('@condo/domains/common/constants/locale')
 const {
@@ -385,8 +385,8 @@ describe('Templates', () => {
         
         beforeEach(() => {
             jest.resetModules()
-            jest.doMock('@open-condo/config', () => {
-                const conf = jest.requireActual('@open-condo/config')
+            jest.doMock('@parapet/config', () => {
+                const conf = jest.requireActual('@parapet/config')
                 return new Proxy(conf, { set: () => {}, get: (_, p) => {
                     if (p === 'PUSH_MESSAGE_OVERRIDES') {
                         return JSON.stringify({

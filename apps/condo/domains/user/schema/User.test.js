@@ -4,8 +4,8 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 const {
     getRandomString,
     makeLoggedInAdminClient,
@@ -25,7 +25,7 @@ const {
     catchErrorFrom,
     expectToThrowAccessDeniedToManageFieldError,
     expectToThrowAccessDeniedToFieldError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { createTestB2BApp, B2BApp } = require('@condo/domains/miniapp/utils/testSchema')

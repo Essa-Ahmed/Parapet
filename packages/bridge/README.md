@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/bridge?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/bridge
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/bridge?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/bridge
 
-# `@open-condo/bridge` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/bridge` [![NPM][npm-badge-link]][npm-pkg-link]
 > A library that allows the client of your mini-application to communicate with the main user's condo client on different devices, using a common bridge API
 
 
@@ -13,17 +13,17 @@
 ## Installation
 To install package simply run the following command if you're using npm as your package manager:
 ```bash
-npm i @open-condo/bridge
+npm i @parapet/bridge
 ```
 or it's yarn alternative
 ```bash
-yarn add @open-condo/bridge
+yarn add @parapet/bridge
 ```
 
 ## Usage
 You can access and use the bridge as follows:
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 // Send event
 bridge.send('<event-name>')
@@ -41,7 +41,7 @@ bridge.send('<event-name>', { someArg: 'some value' })
 ```
 You can also use the bridge in the browser environment:
 ```html
-<script src="https://unpkg.com/@open-condo/bridge/dist/browser.min.js"></script>
+<script src="https://unpkg.com/@parapet/bridge/dist/browser.min.js"></script>
 <script>
     condoBridge.send('<event-name>')
 </script>
@@ -120,7 +120,7 @@ Unsubscribes a function from event listening
 **Example**
 
 ```typescript
-import bridge from "@open-condo/bridge";
+import bridge from "@parapet/bridge";
 
 const myListener = (event) => {
     logger.info(event)

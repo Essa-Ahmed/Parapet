@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { AddressServiceClient } = require('./AddressServiceClient')
 const { FakeAddressServiceClient } = require('./FakeAddressServiceClient')

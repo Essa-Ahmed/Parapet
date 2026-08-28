@@ -8,12 +8,12 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { IUseSoftDeleteActionType, IUseUpdateActionType } from '@open-condo/codegen/generate.hooks'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { ActionBar, Alert, Button, Tag, Typography } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { IUseSoftDeleteActionType, IUseUpdateActionType } from '@parapet/codegen/generate.hooks'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { ActionBar, Alert, Button, Tag, Typography } from '@parapet/ui'
 
 import {
     PageContent,

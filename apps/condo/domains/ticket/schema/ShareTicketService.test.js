@@ -1,4 +1,4 @@
-const { makeClient } = require('@open-condo/keystone/test.utils')
+const { makeClient } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')
 const { SHARE_TICKET_MUTATION } = require('@condo/domains/ticket/gql')

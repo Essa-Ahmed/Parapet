@@ -1,4 +1,4 @@
 #!/usr/bin/env node
 
-const { createservice } = require('@open-condo/codegen')
+const { createservice } = require('@parapet/codegen')
 createservice(process.argv)

@@ -6,8 +6,8 @@ const { get } = require('lodash')
 const isEmpty = require('lodash/isEmpty')
 const omit = require('lodash/omit')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { checkUserEmploymentInOrganizations } = require('@condo/domains/organization/utils/accessSchema')
 const { STAFF } = require('@condo/domains/user/constants/common')

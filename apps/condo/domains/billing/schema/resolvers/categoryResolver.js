@@ -1,6 +1,6 @@
 const { isEmpty, get } = require('lodash')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { DEFAULT_BILLING_CATEGORY_ID } = require('@condo/domains/billing/constants/constants')
 const { ERRORS } = require('@condo/domains/billing/constants/registerBillingReceiptService')

@@ -3,9 +3,9 @@ import getConfig from 'next/config'
 import React, { useCallback, useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import type { UploadFileResult } from '@open-condo/files'
-import { upload as uploadFiles } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import type { UploadFileResult } from '@parapet/files'
+import { upload as uploadFiles } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { MediaUpload } from '@/domains/miniapp/components/MediaUpload'

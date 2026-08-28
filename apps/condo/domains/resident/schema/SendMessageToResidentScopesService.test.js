@@ -11,7 +11,7 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError, waitFor,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SUCCESS_STATUS } = require('@condo/domains/common/constants')
 const { getStartDates } = require('@condo/domains/common/utils/date')

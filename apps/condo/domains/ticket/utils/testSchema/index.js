@@ -7,8 +7,8 @@
 const { faker } = require('@faker-js/faker')
 const { get } = require('lodash')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { EXCEL } = require('@condo/domains/common/constants/export')
 const { DEFAULT_ORGANIZATION_TIMEZONE } = require('@condo/domains/organization/constants/common')

@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/ui",
+  "name": "@parapet/ui",
   "description": "A set of React UI components for developing applications inside the condo ecosystem",
   "keywords": [
     "condo",
@@ -28,7 +28,7 @@
     "not IE 10"
   ],
   "scripts": {
-    "build:deps": "turbo build --filter=@open-condo/ui^...",
+    "build:deps": "turbo build --filter=@parapet/ui^...",
     "build:styles": "rimraf -g 'src/tokens/!(tokens.json)' && node bin/prepare-tokens.js && node bin/buildStyleVars/runner.js --web less css",
     "build:colors": "rimraf -g 'src/colors/!(index.ts)' && node bin/generate-colors.js",
     "build:tokens": "yarn build:styles && yarn build:colors",
@@ -82,7 +82,7 @@
     "@babel/preset-react": "^7.18.6",
     "@babel/preset-typescript": "^7.18.6",
     "@chromatic-com/storybook": "^4.0.1",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@storybook/addon-docs": "9.0.17",
     "@storybook/addon-links": "9.0.17",
     "@storybook/addon-webpack5-compiler-babel": "^3.0.6",
@@ -128,7 +128,7 @@
     "@dnd-kit/utilities": "^3.2.2",
     "@emoji-mart/data": "^1.2.1",
     "@emoji-mart/react": "^1.1.1",
-    "@open-condo/icons": "workspace:^",
+    "@parapet/icons": "workspace:^",
     "@tanstack/react-table": "^8.1.6",
     "@tiptap/core": "^3.20.0",
     "@tiptap/extension-character-count": "^3.20.0",

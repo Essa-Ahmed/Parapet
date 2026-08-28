@@ -6,7 +6,7 @@
 
 const { gql } = require('graphql-tag')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { PARKING_UNIT_TYPE, FLAT_UNIT_TYPE, WAREHOUSE_UNIT_TYPE, COMMERCIAL_UNIT_TYPE, APARTMENT_UNIT_TYPE } = require('@condo/domains/property/constants/common')
 

@@ -2,7 +2,7 @@ import get from 'lodash/get'
 import isFunction from 'lodash/isFunction'
 import { useMemo } from 'react'
 
-import type { SortState } from '@open-condo/ui'
+import type { SortState } from '@parapet/ui'
 
 import { QueryMeta, SorterColumn, convertSortersToSortBy } from '../utils/tables.utils'
 

@@ -1,4 +1,4 @@
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const { XMA_IDP_TYPE } = require('@condo/domains/user/constants/identityProviders')
 const { ERRORS } = require('@condo/domains/user/integration/xma/utils/errors')

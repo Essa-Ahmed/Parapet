@@ -2,9 +2,9 @@ import get from 'lodash/get'
 import React, { CSSProperties } from 'react'
 
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Space, Typography, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Space, Typography, Button } from '@parapet/ui'
 
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'
 import { B2BAppFrame } from '@condo/domains/miniapp/components/B2BAppFrame'

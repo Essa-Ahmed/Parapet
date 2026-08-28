@@ -4,8 +4,8 @@ const path = require('path')
 const dayjs = require('dayjs')
 const customParseFormat = require('dayjs/plugin/customParseFormat')
 
-const conf = require('@open-condo/config')
-const { catchErrorFrom } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 const { PARSED_TRANSACTIONS_TO_COMPARE } = require('@condo/domains/banking/utils/testSchema/assets/1CClientBankExchangeToKeystoneObjects')
 

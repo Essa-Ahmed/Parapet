@@ -1,8 +1,8 @@
 const get = require('lodash/get')
 const { z } = require('zod')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { RESIDENT, STAFF } = require('@condo/domains/user/constants/common')

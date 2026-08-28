@@ -13,9 +13,9 @@ You can wrap your App with this helpers!
 `pages/_app.js`:
 ```js
 import React from 'react'
-import { withApollo } from '@open-condo/next/apollo'
-import { withAuth } from '@open-condo/next/auth'
-import { withIntl } from '@open-condo/next/intl'
+import { withApollo } from '@parapet/next/apollo'
+import { withAuth } from '@parapet/next/auth'
+import { withIntl } from '@parapet/next/intl'
 
 const MyApp = ({ Component, pageProps }) => {
     return (<Component {...pageProps} />)
@@ -27,8 +27,8 @@ export default withApollo({ ssr: true })(withIntl({ ssr: true, messagesImporter:
 `Auth` and `Intl` example:
 ```js
 import React from 'react'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
 
 const SignInPage = () => {
     const intl = useIntl()

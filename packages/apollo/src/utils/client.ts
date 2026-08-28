@@ -5,9 +5,9 @@ import get from 'lodash/get'
 import isEqual from 'lodash/isEqual'
 import { useMemo, useState } from 'react'
 
-import { isSSR } from '@open-condo/miniapp-utils/helpers/environment'
-import { useEffectOnce } from '@open-condo/miniapp-utils/hooks/useEffectOnce'
-import { usePrevious } from '@open-condo/miniapp-utils/hooks/usePrevious'
+import { isSSR } from '@parapet/miniapp-utils/helpers/environment'
+import { useEffectOnce } from '@parapet/miniapp-utils/hooks/useEffectOnce'
+import { usePrevious } from '@parapet/miniapp-utils/hooks/usePrevious'
 
 
 import { addCacheToClient, createApolloCache } from './cache'
@@ -123,9 +123,9 @@ export function extractApolloState<PropsType> (
  * Apollo helper which is used to generate utils for CSR / SSR, based on common client configuration
  *
  * @example Init helper and export utils for app
- * import { ListHelper, ApolloHelper } from '@open-condo/apollo'
- * import { TracingMiddleware } from '@open-condo/miniapp-utils/apollo'
- * import type { InitCacheConfig } from '@open-condo/apollo'
+ * import { ListHelper, ApolloHelper } from '@parapet/apollo'
+ * import { TracingMiddleware } from '@parapet/miniapp-utils/apollo'
+ * import type { InitCacheConfig } from '@parapet/apollo'
  *
  * const cacheConfig: InitCacheConfig = (cacheOptions) => {
  *     const defaultListHelper = new ListHelper({ cacheOptions })
@@ -155,7 +155,7 @@ export function extractApolloState<PropsType> (
  *
  * export const initializeApollo = apolloHelper.initializeApollo
  * export const useApollo = apolloHelper.generateUseApolloHook()
- * export { extractApolloState } from '@open-condo/apollo'
+ * export { extractApolloState } from '@parapet/apollo'
  *
  * @example Use in SSR
  * import { initializeApollo, extractApolloState } from '@/domains/common/utils/apollo'

@@ -1,4 +1,4 @@
-import { catchErrorFrom } from '@open-condo/keystone/test.utils'
+import { catchErrorFrom } from '@parapet/keystone/test.utils'
 
 import { setLocaleForKeystoneContext } from './setLocaleForKeystoneContext'
 

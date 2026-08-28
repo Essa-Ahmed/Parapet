@@ -280,7 +280,7 @@ const BUTTON_TYPE_STYLES = {
     sberBlack: sberBlackCss,
 }
 
-/** @deprecated use Button from @open-condo/ui **/
+/** @deprecated use Button from @parapet/ui **/
 export const Button: React.FC<CustomButtonProps> = (props) => {
     const { type, secondary, id, onClick, ...restProps } = props
 

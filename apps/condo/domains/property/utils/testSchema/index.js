@@ -5,9 +5,9 @@
  */
 const { faker } = require('@faker-js/faker')
 const { makeClientWithResidentUser } = require('@condo/domains/user/utils/testSchema')
-const { throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { throwIfError } = require('@parapet/codegen/generate.test.utils')
 const { buildingMapJson } = require('@condo/domains/property/constants/property')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 const { buildFakeAddressAndMeta, buildPropertyMap } = require('./factories')
 const { Property: PropertyGQL } = require('@condo/domains/property/gql')
 const { makeClientWithRegisteredOrganization } = require('@condo/domains/organization/utils/testSchema/Organization')

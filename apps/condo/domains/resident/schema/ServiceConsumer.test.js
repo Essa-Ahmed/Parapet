@@ -3,13 +3,13 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const {

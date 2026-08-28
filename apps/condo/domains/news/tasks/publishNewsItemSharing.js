@@ -1,10 +1,10 @@
 const get = require('lodash/get')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById, find } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById, find } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { NEWS_ITEM_FILE_PUBLISHING_TIMEOUT_BY_NEWS_ITEM } = require('@condo/domains/common/constants/featureflags')
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/miniapp/constants')

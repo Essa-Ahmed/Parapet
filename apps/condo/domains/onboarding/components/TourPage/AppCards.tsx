@@ -2,9 +2,9 @@ import get from 'lodash/get'
 import getConfig from 'next/config'
 import React, { CSSProperties, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Card, Modal, Radio, RadioGroup, Space, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Card, Modal, Radio, RadioGroup, Space, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { EMOJI } from '@condo/domains/common/constants/emoji'
 import { GUIDE_LINK } from '@condo/domains/onboarding/utils/clientSchema/constants'

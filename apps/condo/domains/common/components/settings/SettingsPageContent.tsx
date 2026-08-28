@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { TabItem } from '@open-condo/ui'
+import { TabItem } from '@parapet/ui'
 
 import { TabsPageContent } from '@condo/domains/common/components/TabsPageContent'
 

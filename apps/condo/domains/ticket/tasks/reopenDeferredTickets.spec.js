@@ -7,7 +7,7 @@ const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 const { get } = require('lodash')
 
-const { makeLoggedInAdminClient, setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const {
     createTestOrganization,

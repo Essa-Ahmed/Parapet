@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { developmentClient, productionClient } = require('@dev-portal-api/domains/common/utils/serverClients')
 

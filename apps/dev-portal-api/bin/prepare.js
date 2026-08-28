@@ -11,7 +11,7 @@ const {
     updateAppEnvFile,
     safeExec,
     registerAppProxy,
-} = require('@open-condo/cli')
+} = require('@parapet/cli')
 
 const APP_NAME = path.basename(path.resolve(__dirname, '..'))
 const BOT_RIGHTS_SET = JSON.stringify({

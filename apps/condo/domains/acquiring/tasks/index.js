@@ -1,4 +1,4 @@
-const { createCronTask, removeCronTask, createTask } = require('@open-condo/keystone/tasks')
+const { createCronTask, removeCronTask, createTask } = require('@parapet/keystone/tasks')
 
 const {
     chargeRecurrentPayments,

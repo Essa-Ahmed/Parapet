@@ -6,9 +6,9 @@
 const { faker } = require('@faker-js/faker')
 const { random, isEmpty, sample, get } = require('lodash')
 
-const { getRandomString } = require('@open-condo/keystone/test.utils')
+const { getRandomString } = require('@parapet/keystone/test.utils')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const {
     PUSH_TRANSPORT_TYPES, DEVICE_PLATFORM_TYPES, INVITE_NEW_EMPLOYEE_MESSAGE_TYPE,

@@ -5,7 +5,7 @@ const {
     makeLoggedInAdminClient, makeClient,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { COMMON_ERRORS } = require('@condo/domains/common/constants/errors')
 const { HOLDING_TYPE } = require('@condo/domains/organization/constants/common')

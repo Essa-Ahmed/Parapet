@@ -2,9 +2,9 @@ const crypto = require('crypto')
 
 const express = require('express')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const metrics = require('@open-condo/keystone/metrics')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const metrics = require('@parapet/keystone/metrics')
 
 const { DEFAULT_HEALTHCHECK_URL } = require('./healthCheck')
 

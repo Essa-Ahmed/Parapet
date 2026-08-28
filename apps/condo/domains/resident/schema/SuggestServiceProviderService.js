@@ -4,7 +4,7 @@
 
 const { pick, uniqBy } = require('lodash')
 
-const { GQLCustomSchema, itemsQuery, find } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema, itemsQuery, find } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { ACQUIRING_INTEGRATION_ONLINE_PROCESSING_TYPE } = require('@condo/domains/acquiring/constants/integration')

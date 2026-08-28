@@ -23,19 +23,19 @@ import omit from 'lodash/omit'
 import throttle from 'lodash/throttle'
 import React, { CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { PlusCircle, QuestionCircle } from '@open-condo/icons'
-import { useApolloClient } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { PlusCircle, QuestionCircle } from '@parapet/icons'
+import { useApolloClient } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 import {
     Typography,
     Alert,
     Space,
     Tooltip,
     Checkbox,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import { CONTEXT_FINISHED_STATUS } from '@condo/domains/acquiring/constants/context'
 import { AcquiringIntegrationContext } from '@condo/domains/acquiring/utils/clientSchema'

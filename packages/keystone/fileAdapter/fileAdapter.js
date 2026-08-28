@@ -5,9 +5,9 @@ const express = require('express')
 const jwt = require('jsonwebtoken')
 const { isEmpty, get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { AwsFileAdapter, AWSFilesMiddleware } = require('@open-condo/keystone/fileAdapter/awsFileAdapter')
-const { SberCloudFileAdapter, OBSFilesMiddleware } = require('@open-condo/keystone/fileAdapter/sberCloudFileAdapter')
+const conf = require('@parapet/config')
+const { AwsFileAdapter, AWSFilesMiddleware } = require('@parapet/keystone/fileAdapter/awsFileAdapter')
+const { SberCloudFileAdapter, OBSFilesMiddleware } = require('@parapet/keystone/fileAdapter/sberCloudFileAdapter')
 
 const { DEFAULT_FILE_ADAPTER } = require('./constants')
 const { getFileServicePublicOrigin } = require('./origins')

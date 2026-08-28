@@ -10,9 +10,9 @@ import debounce from 'lodash/debounce'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, ActionBar } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
+import { Button, ActionBar } from '@parapet/ui'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 import { NEWS_ITEM_FILES_MINIAPPS, NEWS_ITEM_FILES } from '@condo/domains/common/constants/featureflags'

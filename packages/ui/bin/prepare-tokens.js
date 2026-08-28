@@ -33,7 +33,7 @@ function prepareTokens (tokenFile) {
         // nosemgrep: javascript.lang.security.audit.spawn-shell-true.spawn-shell-true
         const chile_process = spawn('yarn', [
             'workspace',
-            '@open-condo/ui',
+            '@parapet/ui',
             'token-transformer',
             `src/tokens/${filename}`,
             `src/tokens/sets/${setName}.json`,

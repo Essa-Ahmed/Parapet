@@ -1,4 +1,4 @@
-const { isFileMeta } = require('@open-condo/keystone/fieldsUtils/ExternalContent/isFileMeta')
+const { isFileMeta } = require('@parapet/keystone/fieldsUtils/ExternalContent/isFileMeta')
 
 /**
  * Parses ExternalContent field value and determines if it's file metadata or legacy content.

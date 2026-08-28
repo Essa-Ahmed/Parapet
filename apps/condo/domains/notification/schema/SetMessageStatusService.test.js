@@ -4,8 +4,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, UUID_RE, waitFor } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, UUID_RE, waitFor } = require('@parapet/keystone/test.utils')
 
 const {
     TICKET_ASSIGNEE_CONNECTED_TYPE,

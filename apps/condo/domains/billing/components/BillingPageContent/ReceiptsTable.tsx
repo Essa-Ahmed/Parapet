@@ -7,10 +7,10 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import bridge from '@open-condo/bridge'
-import { useLazyQuery } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import bridge from '@parapet/bridge'
+import { useLazyQuery } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 import {
     ActionBar,
     ActionBarProps,
@@ -22,7 +22,7 @@ import {
     Table,
     TableRef,
     Space,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import { ServicesModal } from '@condo/domains/billing/components/BillingPageContent/ServicesModal'
 import { BillingReceiptForOrganization as BillingReceiptForOrganizationGQL } from '@condo/domains/billing/gql'

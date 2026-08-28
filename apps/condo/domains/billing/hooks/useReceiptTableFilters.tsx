@@ -2,7 +2,7 @@ import { BillingReceiptWhereInput } from '@app/condo/schema'
 import isEmpty from 'lodash/isEmpty'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 
 import { BillingProperty as BillingPropertyGQL } from '@condo/domains/billing/gql'

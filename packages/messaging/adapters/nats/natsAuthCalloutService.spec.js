@@ -1,7 +1,7 @@
 const jwt = require('jsonwebtoken')
 const nkeys = require('nkeys.js')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { APP_PREFIX } = require('../../core/topic')
 

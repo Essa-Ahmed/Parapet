@@ -3,7 +3,7 @@
  */
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 async function canResetUser ({ args, authentication: { item: user } }) {
     if (!user) return throwAuthenticationError()

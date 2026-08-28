@@ -5,16 +5,16 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const conf = require('@open-condo/config')
-const { GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const conf = require('@parapet/config')
+const { GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
 const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')
 const { B2C_APP_CORDOVA_TYPE } = require('@dev-portal-api/domains/miniapp/constants/b2c')

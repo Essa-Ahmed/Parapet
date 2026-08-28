@@ -39,8 +39,8 @@ export type UseSSRCookies<CookiesList extends ReadonlyArray<string>> = () => SSR
  * that's why each application must define the list of allowed cookies itself.
  *
  * @example Init helper and export utils for app
- * import { SSRCookiesHelper } from '@open-condo/miniapp-utils/helpers/cookies'
- * import type { SSRCookiesContextValues } from '@open-condo/miniapp-utils/helpers/cookies'
+ * import { SSRCookiesHelper } from '@parapet/miniapp-utils/helpers/cookies'
+ * import type { SSRCookiesContextValues } from '@parapet/miniapp-utils/helpers/cookies'
  *
  * import type { Context } from 'react'
  *

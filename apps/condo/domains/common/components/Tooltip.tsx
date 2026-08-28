@@ -7,7 +7,7 @@ import { colors } from '../constants/style'
 export type TooltipProps = DefaultTooltipProps & { textColor?: string }
 const MOUSE_ENTER_DELAY_IN_SECONDS = 0.15
 
-/** @deprecated use Tooltip from @open-condo/ui **/
+/** @deprecated use Tooltip from @parapet/ui **/
 export const Tooltip: React.FC<TooltipProps> = (props) => {
     const overlayInnerStyle: React.CSSProperties = get(props, 'overlayInnerStyle', {})
     overlayInnerStyle.color = get(props, 'textColor', colors.black)

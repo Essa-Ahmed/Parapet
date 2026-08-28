@@ -16,7 +16,7 @@ import {
     OptionsItem,
     FilterComponent,
     TableColumn,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import { ISearchInputProps } from '@condo/domains/common/components/GraphQlSearchInput'
 import {

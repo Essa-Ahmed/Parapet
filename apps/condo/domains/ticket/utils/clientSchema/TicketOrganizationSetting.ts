@@ -11,7 +11,7 @@ import {
 import isNull from 'lodash/isNull'
 import isUndefined from 'lodash/isUndefined'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { TICKET_DEFAULT_DEADLINE_DURATION_FIELDS } from '@condo/domains/ticket/constants/common'
 import { TicketOrganizationSetting as TicketOrganizationSettingGQL } from '@condo/domains/ticket/gql'

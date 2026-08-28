@@ -1,4 +1,4 @@
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')
 

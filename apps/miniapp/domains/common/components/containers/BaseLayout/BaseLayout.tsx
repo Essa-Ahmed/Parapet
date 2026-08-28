@@ -4,7 +4,7 @@ import { Layout } from 'antd'
 import classnames from 'classnames'
 import React, { CSSProperties, FunctionComponent, PropsWithChildren } from 'react'
 
-import { colors } from '@open-condo/ui/dist/colors'
+import { colors } from '@parapet/ui/dist/colors'
 
 import { MAX_CONTENT_WIDTH } from '@miniapp/domains/common/constants/style'
 

@@ -1,8 +1,8 @@
 import dayjs from 'dayjs'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Space } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Space } from '@parapet/ui'
 
 type TTicket = {
     id: string

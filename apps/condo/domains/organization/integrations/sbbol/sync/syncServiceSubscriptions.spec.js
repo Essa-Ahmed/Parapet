@@ -5,7 +5,7 @@
 const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 
-const { setFakeClientMode, setFeatureFlag, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, setFeatureFlag, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { ACTIVE_BANKING_SUBSCRIPTION_PLAN_ID } = require('@condo/domains/common/constants/featureflags')
 const { createTestOrganization } = require('@condo/domains/organization/utils/testSchema')

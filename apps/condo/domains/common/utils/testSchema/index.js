@@ -5,7 +5,7 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { _INTERNAL_SCHEDULE_TASK_BY_NAME_MUTATION } = require('@condo/domains/common/gql')
 /* AUTOGENERATE MARKER <IMPORT> */

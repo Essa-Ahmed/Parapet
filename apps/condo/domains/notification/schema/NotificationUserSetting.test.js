@@ -13,12 +13,12 @@ const {
     expectToThrowGraphQLRequestError,
     expectToThrowUniqueConstraintViolationError,
     expectToThrowCheckConstraintViolationError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { NEWS_ITEM_COMMON_MESSAGE_TYPE, PUSH_TRANSPORT } = require('@condo/domains/notification/constants/constants')
 const {

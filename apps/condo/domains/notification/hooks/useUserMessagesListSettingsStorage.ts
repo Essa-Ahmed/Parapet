@@ -7,10 +7,10 @@ import { MessageType, NotificationUserSettingMessageTransportType } from '@app/c
 import debounce from 'lodash/debounce'
 import { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import { LocalStorageManager } from '@condo/domains/common/utils/localStorageManager'
 import { MessageTypeAllowedToFilterType, USER_MESSAGE_TYPES_FILTER_ON_CLIENT } from '@condo/domains/notification/utils/client/constants'

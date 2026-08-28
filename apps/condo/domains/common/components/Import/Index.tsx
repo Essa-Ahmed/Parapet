@@ -5,8 +5,8 @@ import isFunction from 'lodash/isFunction'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import XLSX from 'xlsx'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, CardBodyProps, CardHeaderProps } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, CardBodyProps, CardHeaderProps } from '@parapet/ui'
 
 import { DataImporter } from '@condo/domains/common/components/DataImporter'
 import { useImporter } from '@condo/domains/common/hooks/useImporter'

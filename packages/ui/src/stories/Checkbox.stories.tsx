@@ -1,4 +1,4 @@
-import { Checkbox as Component } from '@open-condo/ui/src'
+import { Checkbox as Component } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

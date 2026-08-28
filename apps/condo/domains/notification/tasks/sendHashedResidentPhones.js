@@ -7,11 +7,11 @@ const { promisify } = require('util')
 const { stringify } = require('csv-stringify')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { isEmailAdapterConfigured } = require('@open-condo/keystone/emailAdapter')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { createTask } = require('@open-condo/keystone/tasks')
+const conf = require('@parapet/config')
+const { isEmailAdapterConfigured } = require('@parapet/keystone/emailAdapter')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { RESIDENT } = require('@condo/domains/user/constants/common')
 

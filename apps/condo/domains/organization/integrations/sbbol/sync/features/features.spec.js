@@ -5,7 +5,7 @@ jest.mock('./config')
 
 const index = require('@app/condo/index')
 
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const {
     createTestAcquiringIntegration,
@@ -52,7 +52,7 @@ describe('syncFeatures', () => {
         getSPPConfig.mockReturnValue({ BillingIntegrationId: billingId, AcquiringIntegrationId: acquiringId })
     })
 
-    it('Mocking @open-condo/config should work fine', async () => {
+    it('Mocking @parapet/config should work fine', async () => {
         const { getSPPConfig } = require('./config')
         const config = await getSPPConfig()
         expect(billingId).toBeDefined()

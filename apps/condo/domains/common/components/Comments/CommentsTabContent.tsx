@@ -6,9 +6,9 @@ import { Empty } from 'antd'
 import cookie from 'js-cookie'
 import React, { MouseEventHandler, UIEventHandler, useCallback, useEffect, useMemo } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { useIntl } from '@open-condo/next/intl'
-import { Tooltip, Tour, Typography } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { useIntl } from '@parapet/next/intl'
+import { Tooltip, Tour, Typography } from '@parapet/ui'
 
 import { AIFlowButton } from '@condo/domains/ai/components/AIFlowButton'
 import { Loader } from '@condo/domains/common/components/Loader'

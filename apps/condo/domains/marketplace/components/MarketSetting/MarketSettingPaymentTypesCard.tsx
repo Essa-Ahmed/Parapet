@@ -1,8 +1,8 @@
 import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { SettingCard } from '@condo/domains/common/components/settings/SettingCard'
 

@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find } = require('@open-condo/keystone/schema')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find } = require('@parapet/keystone/schema')
 
 const { ACTIVE_BANKING_SUBSCRIPTION_PLAN_ID } = require('@condo/domains/common/constants/featureflags')
 const { UUID_REGEXP } = require('@condo/domains/common/constants/regexps')

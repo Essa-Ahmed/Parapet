@@ -5,7 +5,7 @@ import has from 'lodash/has'
 import isNil from 'lodash/isNil'
 import React, { ComponentProps, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { ChangeHistory } from '@condo/domains/common/components/ChangeHistory'
 import { SafeUserMention } from '@condo/domains/common/components/ChangeHistory/SafeUserMention'

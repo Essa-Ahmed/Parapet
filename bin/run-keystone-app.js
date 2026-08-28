@@ -1,5 +1,5 @@
 // eslint-disable-next-line
-const conf = require('@open-condo/config')  // Note: we need to prepare process.env first
+const conf = require('@parapet/config')  // Note: we need to prepare process.env first
 // eslint-disable-next-line
 const tracer = require('dd-trace')  // Note: required for monkey patching
 
@@ -15,9 +15,9 @@ const path = require('path')
 
 const chalk = require('chalk')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
-const { getAppName, getXRemoteApp, getXRemoteClient, getXRemoteVersion } = require('@open-condo/keystone/tracingUtils')
+const { getLogger } = require('@parapet/keystone/logging')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
+const { getAppName, getXRemoteApp, getXRemoteClient, getXRemoteVersion } = require('@parapet/keystone/tracingUtils')
 
 const PORT = conf['PORT'] || '3000'
 const SPORT = conf['SPORT']

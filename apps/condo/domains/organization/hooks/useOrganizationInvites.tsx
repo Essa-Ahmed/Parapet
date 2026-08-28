@@ -3,11 +3,11 @@ import { OrganizationEmployee as OrganizationEmployeeType, OrganizationTypeType 
 import { notification } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { FormattedMessage, useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { FormattedMessage, useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout/BaseLayout'
 

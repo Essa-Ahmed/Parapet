@@ -10,9 +10,9 @@ const path = require('path')
 const commander = require('commander')
 const { map, chunk } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
-const { find } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
+const { find } = require('@parapet/keystone/schema')
 
 const { UUID_REGEXP } = require('@condo/domains/common/constants/regexps')
 const { discoverServiceConsumers } = require('@condo/domains/resident/utils/serverSchema')

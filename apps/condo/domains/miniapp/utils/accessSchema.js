@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 async function checkAccessRight (userId, appId, accessRightModel) {
     if (!userId || !appId) return false

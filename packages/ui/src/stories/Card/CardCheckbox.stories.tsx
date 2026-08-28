@@ -1,7 +1,7 @@
 import React, { ComponentProps } from 'react'
 
-import { PlusCircle } from '@open-condo/icons'
-import { Card as Component, CardCheckboxProps } from '@open-condo/ui/src'
+import { PlusCircle } from '@parapet/icons'
+import { Card as Component, CardCheckboxProps } from '@parapet/ui/src'
 
 import type { Meta, StoryFn, StoryObj } from '@storybook/react-webpack5'
 

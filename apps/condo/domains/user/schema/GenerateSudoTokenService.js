@@ -5,9 +5,9 @@
 const dayjs = require('dayjs')
 const { get } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { COMMON_ERRORS } = require('@condo/domains/common/constants/errors')
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')

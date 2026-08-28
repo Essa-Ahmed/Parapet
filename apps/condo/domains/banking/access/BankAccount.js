@@ -3,8 +3,8 @@
  */
 const { get, uniq, map } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { canManageBankEntityWithOrganization } = require('@condo/domains/banking/utils/accessSchema')
 const { checkBankIntegrationsAccessRights } = require('@condo/domains/banking/utils/accessSchema')

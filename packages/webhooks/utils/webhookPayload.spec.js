@@ -6,13 +6,13 @@ const mockLogger = {
     error: jest.fn(),
 }
 
-jest.mock('@open-condo/keystone/fetch')
-jest.mock('@open-condo/keystone/logging', () => ({
+jest.mock('@parapet/keystone/fetch')
+jest.mock('@parapet/keystone/logging', () => ({
     getLogger: jest.fn(() => mockLogger),
 }))
 
-const { fetch, TimeoutError } = require('@open-condo/keystone/fetch')
-const { WEBHOOK_PAYLOAD_RETRY_INTERVALS_IN_SEC, WEBHOOK_PAYLOAD_TIMEOUT_IN_MS } = require('@open-condo/webhooks/constants')
+const { fetch, TimeoutError } = require('@parapet/keystone/fetch')
+const { WEBHOOK_PAYLOAD_RETRY_INTERVALS_IN_SEC, WEBHOOK_PAYLOAD_TIMEOUT_IN_MS } = require('@parapet/webhooks/constants')
 
 const {
     generateSignature,

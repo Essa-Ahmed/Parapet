@@ -1,4 +1,4 @@
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger('database-adapter')
 

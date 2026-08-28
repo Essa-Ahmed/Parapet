@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { GQLError } = require('@open-condo/keystone/errors')
+const conf = require('@parapet/config')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const {
     MAX_REQUESTS_FOR_IP_PER_DAY,

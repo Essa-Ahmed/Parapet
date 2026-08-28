@@ -2,7 +2,7 @@ const express = require('express')
 const { get, isObject } = require('lodash')
 const { generators, Issuer } = require('openid-client')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { createOrUpdateUser } = require('@address-service/domains/common/utils/serverSchema/createOrUpdateUser')
 

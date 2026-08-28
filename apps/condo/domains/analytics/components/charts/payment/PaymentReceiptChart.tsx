@@ -1,9 +1,9 @@
 import { Row, Col } from 'antd'
 import React, { useMemo } from 'react'
 
-import { Info } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Tooltip, Space } from '@open-condo/ui'
+import { Info } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Tooltip, Space } from '@parapet/ui'
 
 import { CustomChartView, CHART_CONTAINER_HEIGHT } from '@condo/domains/analytics/components/CustomChartView'
 

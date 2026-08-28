@@ -3,9 +3,9 @@ const pick = require('lodash/pick')
 const set = require('lodash/set')
 const uniq = require('lodash/uniq')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { find } = require('@parapet/keystone/schema')
 
 const _redisClient = getKVClient('default', 'cache')
 // NOTE: larger = better, but it can affect "after migration" state, where roles are changed via SQL

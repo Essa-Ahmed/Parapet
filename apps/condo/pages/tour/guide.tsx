@@ -4,10 +4,10 @@ import getConfig from 'next/config'
 import Head from 'next/head'
 import React, { CSSProperties, useMemo, useState } from 'react'
 
-import { Download, ExternalLink } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Card, Modal, Space, Typography, Carousel, Banner } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Download, ExternalLink } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Card, Modal, Space, Typography, Carousel, Banner } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { AuthRequired } from '@condo/domains/common/components/containers/AuthRequired'
 import {

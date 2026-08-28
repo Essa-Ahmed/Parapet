@@ -5,8 +5,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError, setFeatureFlag } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError, setFeatureFlag } = require('@parapet/keystone/test.utils')
+const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { SUBSCRIPTIONS } = require('@condo/domains/common/constants/featureflags')
 const { MANAGING_COMPANY_TYPE } = require('@condo/domains/organization/constants/common')

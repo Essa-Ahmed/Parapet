@@ -10,13 +10,13 @@ import getConfig from 'next/config'
 import Head from 'next/head'
 import React, { useContext, useEffect } from 'react'
 
-import { withApollo } from '@open-condo/next/apollo'
-import { withAuth } from '@open-condo/next/auth'
-import { LocaleContext, useIntl, withIntl } from '@open-condo/next/intl'
+import { withApollo } from '@parapet/next/apollo'
+import { withAuth } from '@parapet/next/auth'
+import { LocaleContext, useIntl, withIntl } from '@parapet/next/intl'
 
 import GlobalStyle from '@condo/domains/common/components/containers/GlobalStyle'
 
-import '@open-condo/ui/dist/styles.min.css'
+import '@parapet/ui/dist/styles.min.css'
 
 import { AppFrameWrapper } from '@{{name}}/domains/common/components/AppFrameWrapper'
 import { BaseLayout } from '@{{name}}/domains/common/components/containers/BaseLayout'

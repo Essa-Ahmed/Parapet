@@ -5,7 +5,7 @@
  */
 const { isEmpty } = require('lodash')
 
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
 
 const { GqlWithKnexLoadList } = require('@condo/domains/common/utils/serverSchema')
 const { AddressMetaDataFields } = require('@condo/domains/property/schema/fields/AddressMetaField')

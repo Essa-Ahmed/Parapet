@@ -8,8 +8,8 @@ const createAdapter = async (
 
     const fetchMock = jest.fn()
 
-    jest.doMock('@open-condo/config', () => config, { virtual: true })
-    jest.doMock('@open-condo/keystone/fetch', () => ({ fetch: fetchMock }), { virtual: true })
+    jest.doMock('@parapet/config', () => config, { virtual: true })
+    jest.doMock('@parapet/keystone/fetch', () => ({ fetch: fetchMock }), { virtual: true })
 
     const { N8NAdapter } = require('./N8NAdapter')
 

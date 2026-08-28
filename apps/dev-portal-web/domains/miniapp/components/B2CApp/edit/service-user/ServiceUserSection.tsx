@@ -3,8 +3,8 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import type { SelectProps } from '@open-condo/ui'
-import { Select } from '@open-condo/ui'
+import type { SelectProps } from '@parapet/ui'
+import { Select } from '@parapet/ui'
 
 import { Spin } from '@/domains/common/components/Spin'
 import { Section, SubSection } from '@/domains/miniapp/components/AppSettings'

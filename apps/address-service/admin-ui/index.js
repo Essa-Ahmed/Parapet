@@ -4,10 +4,10 @@ import { ItemId, AddNewItem } from '@open-keystone/app-admin-ui/components'
 import React, { useCallback } from 'react'
 import { useLocation } from 'react-router-dom'
 
-import { Download, Link } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Button, Space } from '@open-condo/ui'
-import '@open-condo/ui/dist/styles.min.css'
+import { Download, Link } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Button, Space } from '@parapet/ui'
+import '@parapet/ui/dist/styles.min.css'
 
 const TARGET_URL_PART = 'addresses'
 

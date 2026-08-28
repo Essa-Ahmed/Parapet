@@ -4,9 +4,9 @@ import Head from 'next/head'
 import React, { useCallback, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntersectionObserver } from '@open-condo/miniapp-utils/hooks/useIntersectionObserver'
-import { Typography } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntersectionObserver } from '@parapet/miniapp-utils/hooks/useIntersectionObserver'
+import { Typography } from '@parapet/ui'
 
 import { BaseLayout } from '@/domains/common/components/BaseLayout'
 import { useCreateAppContext } from '@/domains/common/components/CreateAppContext'

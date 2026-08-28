@@ -1,9 +1,9 @@
 const get = require('lodash/get')
 
-const { ApolloServerClient } = require('@open-condo/apollo-server-client')
-const conf = require('@open-condo/config')
-const { uploadFilesFromServer } = require('@open-condo/files/server')
-const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
+const { ApolloServerClient } = require('@parapet/apollo-server-client')
+const conf = require('@parapet/config')
+const { uploadFilesFromServer } = require('@parapet/files/server')
+const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@parapet/keystone/errors')
 
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')
 const { MULTIPLE_FOUND } = require('@dev-portal-api/domains/common/constants/errors')

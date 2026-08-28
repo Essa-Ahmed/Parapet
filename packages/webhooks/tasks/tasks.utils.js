@@ -1,7 +1,7 @@
 const { gql } = require('graphql-tag')
 const pluralize = require('pluralize')
 
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const buildQuery = (modelName, fields) => {
     const pluralName = pluralize.plural(modelName)

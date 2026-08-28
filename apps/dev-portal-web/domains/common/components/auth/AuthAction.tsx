@@ -2,8 +2,8 @@ import { Dropdown, DropdownProps } from 'antd'
 import React, { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { MoreVertical } from '@open-condo/icons'
-import { Button, Space, Typography } from '@open-condo/ui'
+import { MoreVertical } from '@parapet/icons'
+import { Button, Space, Typography } from '@parapet/ui'
 
 import { useAuth } from '@/domains/user/utils/auth'
 

@@ -2,8 +2,8 @@ const path = require('path')
 
 const { escapeRegExp } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const conf = require('@parapet/config')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { B2BApp } = require('@condo/domains/miniapp/utils/serverSchema')
 const { OidcClient } = require('@condo/domains/user/utils/serverSchema')

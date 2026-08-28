@@ -2,10 +2,10 @@ import { useGetTourStepsQuery, useSyncTourStepsMutation, useUpdateTourStepMutati
 import { TourStepStatusType, TourStepTypeType } from '@app/condo/schema'
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { MUTATION_RESULT_EVENT, MutationEmitter } from '@open-condo/next/_useEmitterMutation'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { MUTATION_RESULT_EVENT, MutationEmitter } from '@parapet/next/_useEmitterMutation'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import { IMPORT_EVENT, ImportEmitter } from '@condo/domains/common/components/Import/Index'
 import { ACTIVE_STEPS_STORAGE_KEY, FIRST_LEVEL_STEPS, STEP_TYPES } from '@condo/domains/onboarding/constants/steps'

@@ -8,7 +8,7 @@ const { getExecutionOrder } = require('mono-pub/utils')
 
 /** @type {import('mono-pub').MonoPubPlugin} */
 const builder = {
-    name: '@open-condo/turbo-builder',
+    name: '@parapet/turbo-builder',
     async prepareAll ({ foundPackages }, ctx) {
         const batches = getExecutionOrder(foundPackages, { batching: true })
         for (const batch of batches) {

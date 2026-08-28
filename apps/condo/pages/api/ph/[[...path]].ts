@@ -1,7 +1,7 @@
 import httpProxy from 'http-proxy'
 import getConfig from 'next/config'
 
-import { getPosthogEndpoint } from '@open-condo/miniapp-utils'
+import { getPosthogEndpoint } from '@parapet/miniapp-utils'
 
 import type { NextApiRequest, NextApiResponse } from 'next'
 

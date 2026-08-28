@@ -9,9 +9,9 @@ import {
 import get from 'lodash/get'
 import React, { useCallback, useMemo } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
 
 import { useTaskLauncher } from '@condo/domains/common/components/tasks/TaskLauncher'
 

@@ -10,7 +10,7 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { getFilterIcon } from '@condo/domains/common/components/Table/Filters'
 import {

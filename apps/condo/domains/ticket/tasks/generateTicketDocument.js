@@ -1,9 +1,9 @@
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { COUNTRIES } = require('@condo/domains/common/constants/countries')
 const { TASK_WORKER_FINGERPRINT } = require('@condo/domains/common/constants/tasks')

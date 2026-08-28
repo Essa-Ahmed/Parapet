@@ -1,10 +1,10 @@
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
-const { WebhookTests } = require('@open-condo/webhooks/schema/models/Webhook.test')
-const { WebhookPayloadTests } = require('@open-condo/webhooks/schema/models/WebhookPayload.test')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
+const { WebhookTests } = require('@parapet/webhooks/schema/models/Webhook.test')
+const { WebhookPayloadTests } = require('@parapet/webhooks/schema/models/WebhookPayload.test')
 const {
     WebhookSubscriptionBasicTests,
     WebhookSubscriptionModelSwitchTests, 
-} = require('@open-condo/webhooks/schema/models/WebhookSubscription.test')
+} = require('@parapet/webhooks/schema/models/WebhookSubscription.test')
 
 const { WEBHOOK_EVENTS } = require('@condo/domains/common/constants/webhooks')
 const { makeClientWithSupportUser } = require('@condo/domains/user/utils/testSchema')

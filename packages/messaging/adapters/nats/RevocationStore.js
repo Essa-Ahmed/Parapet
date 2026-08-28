@@ -1,4 +1,4 @@
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger()
 
@@ -13,7 +13,7 @@ function getRedis () {
     if (redisAvailable === true) return redis
 
     try {
-        const { getKVClient } = require('@open-condo/keystone/kv')
+        const { getKVClient } = require('@parapet/keystone/kv')
         redis = getKVClient('messaging')
         if (!redis) {
             redisAvailable = false

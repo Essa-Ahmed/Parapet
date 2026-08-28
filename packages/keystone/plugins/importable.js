@@ -1,6 +1,6 @@
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { composeNonResolveInputHook } = require('@open-condo/keystone/plugins/utils')
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { composeNonResolveInputHook } = require('@parapet/keystone/plugins/utils')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
 
 
 const IMPORT_ID_FIELD_NAME = 'importId'

@@ -4,8 +4,8 @@ const util = require('util')
 const jwtDecode = require('jwt-decode') // decode jwt without validation
 const { Issuer, custom } = require('openid-client') // certified openid client will all checks
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const SBBOL_AUTH_CONFIG = conf.SBBOL_AUTH_CONFIG ? JSON.parse(conf.SBBOL_AUTH_CONFIG) : {}
 const SBBOL_AUTH_CONFIG_EXTENDED = conf.SBBOL_AUTH_CONFIG_EXTENDED ? JSON.parse(conf.SBBOL_AUTH_CONFIG_EXTENDED) : {}

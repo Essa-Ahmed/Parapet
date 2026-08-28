@@ -10,7 +10,7 @@ const path = require('path')
 
 const { GraphQLApp } = require('@open-keystone/app-graphql')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { BankAccount } = require('@condo/domains/banking/utils/serverSchema')
 const { BillingRecipient } = require('@condo/domains/billing/utils/serverSchema')

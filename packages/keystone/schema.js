@@ -1,12 +1,12 @@
 /** @type {import('ow').default} */
-const debug = require('debug')('@open-condo/keystone/schema')
+const debug = require('debug')('@parapet/keystone/schema')
 const Emittery = require('emittery')
 const { pickBy, identity, isFunction, isArray, memoize } = require('lodash')
 const get = require('lodash/get')
 const ow = require('ow')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { GQL_SCHEMA_PLUGIN } = require('./plugins/utils/typing')
 

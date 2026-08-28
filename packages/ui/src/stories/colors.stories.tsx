@@ -3,9 +3,9 @@ import get from 'lodash/get'
 import React from 'react'
 import { styled } from 'storybook/theming'
 
-import { Space, Typography, Card } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
-import tokens from '@open-condo/ui/src/tokens/tokens.json'
+import { Space, Typography, Card } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
+import tokens from '@parapet/ui/src/tokens/tokens.json'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

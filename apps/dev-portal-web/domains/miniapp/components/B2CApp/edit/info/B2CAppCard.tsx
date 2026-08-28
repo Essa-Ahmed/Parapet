@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import React from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import { B2C_LOGO_SIZE } from '@/domains/miniapp/constants/common'
 

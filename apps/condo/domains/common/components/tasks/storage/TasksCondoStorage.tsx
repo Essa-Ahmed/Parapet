@@ -3,8 +3,8 @@ import dayjs from 'dayjs'
 import isFunction from 'lodash/isFunction'
 import { useCallback } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useMutation } from '@open-condo/next/apollo'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useMutation } from '@parapet/next/apollo'
 
 import { TASK_POLL_INTERVAL } from '@condo/domains/common/constants/tasks'
 import { nonNull } from '@condo/domains/common/utils/nonNull'

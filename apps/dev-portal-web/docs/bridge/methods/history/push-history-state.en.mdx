@@ -25,7 +25,7 @@ If successful, the method will return a JSON object containing a single `success
 If all you need is to update the displayed title when navigating inside the mini-app, you can pass only `title`:
 
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 await bridge.send('CondoWebAppPushHistoryState', {
     title: 'Profile settings',
@@ -38,7 +38,7 @@ In addition to a title, you can attach arbitrary state (any serializable object)
 When the user presses Back, a `CondoWebAppHistoryPopStateEvent` will arrive and you can restore any data you need:
 
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 bridge.subscribe((event) => {
     if (event.type === 'CondoWebAppHistoryPopStateEvent') {

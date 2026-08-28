@@ -4,7 +4,7 @@
 
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const JSON_NO_REQUIRED_ATTR_ERROR = '[json:noRequiredAttr:'
 const JSON_SUSPICIOUS_ATTR_NAME_ERROR = '[json:suspiciousAttrName:'

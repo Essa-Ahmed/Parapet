@@ -1,7 +1,7 @@
 import { Divider } from 'antd'
 import React from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import styles from './SubDivider.module.css'
 

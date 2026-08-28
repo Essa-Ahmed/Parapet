@@ -3,9 +3,9 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { Typography } from '@open-condo/ui'
-import { useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { useAuth } from '@parapet/next/auth'
+import { Typography } from '@parapet/ui'
+import { useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import { Logo } from '@condo/domains/common/components/Logo'
 import { formatPhone } from '@condo/domains/common/utils/helpers'

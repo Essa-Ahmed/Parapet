@@ -12,11 +12,11 @@ const {
     expectToThrowUniqueConstraintViolationError,
     expectToThrowGQLError,
     expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { createTestAcquiringIntegration } = require('@condo/domains/acquiring/utils/testSchema')

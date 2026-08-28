@@ -18,7 +18,7 @@ const {
     expectToThrowGraphQLRequestError,
     catchErrorFrom, expectToThrowGQLError,
     makeClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const {

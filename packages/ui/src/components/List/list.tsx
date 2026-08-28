@@ -2,8 +2,8 @@ import { List as DefaultList } from 'antd'
 import React, { useMemo } from 'react'
 
 
-import { Typography } from '@open-condo/ui/src'
-import type { TypographyTextProps } from '@open-condo/ui/src'
+import { Typography } from '@parapet/ui/src'
+import type { TypographyTextProps } from '@parapet/ui/src'
 
 import type { ListProps as DefaultListProps } from 'antd'
 import type { ListItemProps as DefaultListItemProps } from 'antd/lib/list'

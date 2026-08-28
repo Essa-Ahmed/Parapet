@@ -1,6 +1,6 @@
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, NOT_FOUND } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { GQLCustomSchema, getById } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, NOT_FOUND } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { GQLCustomSchema, getById } = require('@parapet/keystone/schema')
 
 const access = require('@address-service/domains/address/access/ResolveAddressDuplicateService')
 const { ensureCoordinateHeuristic } = require('@address-service/domains/address/utils/ensureCoordinateHeuristic')

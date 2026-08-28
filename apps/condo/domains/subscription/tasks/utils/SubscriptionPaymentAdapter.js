@@ -1,5 +1,5 @@
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger('SubscriptionPaymentAdapter')
 

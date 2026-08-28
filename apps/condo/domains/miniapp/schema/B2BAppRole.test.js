@@ -15,7 +15,7 @@ const {
     expectToThrowGQLError,
     isUniqueConstraintViolationMessage,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     B2BAppRole,

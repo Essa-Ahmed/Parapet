@@ -2,8 +2,8 @@ const jwt = require('jsonwebtoken')
 const { connect } = require('nats')
 const nkeys = require('nkeys.js')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { decodeNatsJwt, createUserJwt, createAuthResponseJwt, computePermissions } = require('./natsJwt')
 const {

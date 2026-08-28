@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/files",
+  "name": "@parapet/files",
   "version": "0.0.0-development",
   "author": {
     "name": "Ivan Sitnikov",
@@ -35,8 +35,8 @@
     "./utils.test": "./utils.test.js"
   },
   "dependencies": {
-    "@open-condo/config": "workspace:^",
-    "@open-condo/miniapp-utils": "workspace:^",
+    "@parapet/config": "workspace:^",
+    "@parapet/miniapp-utils": "workspace:^",
     "express": "^4.21.2",
     "file-type": "16.5.4",
     "formidable": "^3.5.4",
@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^7.6.0",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@types/jsonwebtoken": "^9.0.0",
     "form-data": "^4.0.4",
     "rimraf": "^6.0.1",

@@ -7,9 +7,9 @@ const path = require('path')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient, waitFor, getUploadingFile } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObjects } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient, waitFor, getUploadingFile } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObjects } = require('@parapet/keystone/test.utils')
 
 const { PROPERTIES_CATEGORY } = require('@condo/domains/common/constants/menuCategories')
 const {

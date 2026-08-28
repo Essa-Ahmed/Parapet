@@ -1,7 +1,7 @@
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { TableRecord } from '@condo/domains/common/components/Table/Index'
 import { getTextRender, getMoneyRender } from '@condo/domains/common/components/Table/Renders'

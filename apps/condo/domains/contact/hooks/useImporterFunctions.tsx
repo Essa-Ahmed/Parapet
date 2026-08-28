@@ -1,9 +1,9 @@
 import { ContactCreateInput } from '@app/condo/schema'
 import { useEffect, useRef } from 'react'
 
-import { useApolloClient } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useApolloClient } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { useAddressApi } from '@condo/domains/common/components/AddressApi'
 import { SPECIAL_CHAR_REGEXP } from '@condo/domains/common/constants/regexps'

@@ -2,9 +2,9 @@ const { get } = require('lodash')
 const compact = require('lodash/compact')
 const uniq = require('lodash/uniq')
 
-const conf = require('@open-condo/config')
-const { getByCondition, getSchemaCtx, getById } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const conf = require('@parapet/config')
+const { getByCondition, getSchemaCtx, getById } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { COUNTRIES } = require('@condo/domains/common/constants/countries')
 const { TICKET_COMMENT_ADDED_TYPE } = require('@condo/domains/notification/constants/constants')

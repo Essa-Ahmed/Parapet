@@ -17,7 +17,7 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAccessDeniedErrorToObjects,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { OVERRIDING_ROOT } = require('@address-service/domains/address/constants')
 const {

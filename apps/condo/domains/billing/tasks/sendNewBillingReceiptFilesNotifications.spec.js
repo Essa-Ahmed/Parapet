@@ -10,7 +10,7 @@ const Upload = require('graphql-upload/Upload.js')
 
 const {
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { BillingReceiptFile } = require('@condo/domains/billing/utils/serverSchema')
 const {

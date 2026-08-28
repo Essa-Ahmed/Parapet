@@ -61,7 +61,7 @@
 const Big = require('big.js')
 const { get } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const {
     FEE_DISTRIBUTION_UNSUPPORTED_FORMULA,

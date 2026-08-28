@@ -1,7 +1,7 @@
 import { B2BApp, B2BAppPermission } from '@app/condo/schema'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 
 export type PermissionRow = {

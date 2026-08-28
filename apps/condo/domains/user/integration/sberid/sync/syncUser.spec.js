@@ -5,7 +5,7 @@
 const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithRegisteredOrganization } = require('@condo/domains/organization/utils/testSchema/Organization')
 const { RESIDENT } = require('@condo/domains/user/constants/common')

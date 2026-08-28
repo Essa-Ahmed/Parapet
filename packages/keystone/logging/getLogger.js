@@ -3,7 +3,7 @@ const path = require('path')
 
 const pino = require('pino')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const {
     _extractPropertiesFromPath,

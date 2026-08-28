@@ -1,8 +1,8 @@
 import React, { useCallback, useRef, useState } from 'react'
 
-import { Check, Copy, Download } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Dropdown, Markdown, Tooltip, Typography } from '@open-condo/ui'
+import { Check, Copy, Download } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Dropdown, Markdown, Tooltip, Typography } from '@parapet/ui'
 
 import { AIChatDocument } from '@condo/domains/ai/components/AIChatFile'
 import { exportAIMessage, type ExportAIMessageFormat, type ExportAIMessageOptions } from '@condo/domains/ai/utils/exportAIMessage'

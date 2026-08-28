@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
-const { getById } = require('@open-condo/keystone/schema')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
+const { getById } = require('@parapet/keystone/schema')
 
 const addOrganizationFieldPlugin = ({ fromField, isRequired }) => plugin(({ fields = {}, ...rest }) => {
     let requiredConfig = isRequired ?

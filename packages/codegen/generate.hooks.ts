@@ -8,9 +8,9 @@ import get from 'lodash/get'
 import isFunction from 'lodash/isFunction'
 import { useCallback, useEffect, useState, useMemo } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useMutation, useQuery } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useMutation, useQuery } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
 
 import { useDeepCompareEffect } from './utils/useDeepCompareEffect'
 

@@ -1,6 +1,6 @@
-const AllIcons = require('@open-condo/icons')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { find } = require('@open-condo/keystone/schema')
+const AllIcons = require('@parapet/icons')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { find } = require('@parapet/keystone/schema')
 
 const { DEFAULT_MENU_CATEGORY, ALL_MENU_CATEGORIES } = require('@condo/domains/common/constants/menuCategories')
 const { CONTEXT_STATUSES, CONTEXT_IN_PROGRESS_STATUS, B2B_APPS_LABELS } = require('@condo/domains/miniapp/constants')

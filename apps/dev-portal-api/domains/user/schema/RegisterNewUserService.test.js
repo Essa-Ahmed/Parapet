@@ -1,8 +1,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { expectToThrowGQLError, makeClient, expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { expectToThrowGQLError, makeClient, expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { USER_ALREADY_EXISTS, ACTION_NOT_FOUND } = require('@dev-portal-api/domains/user/constants/errors')
 const {

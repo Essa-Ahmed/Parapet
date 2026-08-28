@@ -6,8 +6,8 @@ const {
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
-const { makeClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { makeClient } = require('@parapet/keystone/test.utils')
 
 const {
     CALL_METER_READING_SOURCE_ID,

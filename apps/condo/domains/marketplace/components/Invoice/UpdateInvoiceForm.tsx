@@ -5,9 +5,9 @@ import isEmpty from 'lodash/isEmpty'
 import omit from 'lodash/omit'
 import React, { ComponentProps, useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { ActionBar, Button, Tooltip } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { ActionBar, Button, Tooltip } from '@parapet/ui'
 
 import { BaseModalForm } from '@condo/domains/common/components/containers/FormList'
 import {

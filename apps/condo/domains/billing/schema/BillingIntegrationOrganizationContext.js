@@ -3,8 +3,8 @@
  */
 const get = require('lodash/get')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { find, getById, GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { find, getById, GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/BillingIntegrationOrganizationContext')
 const { validateReport } = require('@condo/domains/billing/utils/validation.utils')

@@ -1,4 +1,4 @@
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 
 const TOKEN_TYPES = {

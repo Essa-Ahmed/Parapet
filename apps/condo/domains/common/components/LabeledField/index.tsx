@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { QuestionCircle } from '@open-condo/icons'
-import { Space, Tooltip } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { QuestionCircle } from '@parapet/icons'
+import { Space, Tooltip } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import styles from './styles.module.css'
 

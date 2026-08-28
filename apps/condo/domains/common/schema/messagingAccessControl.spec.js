@@ -2,16 +2,16 @@ const jwt = require('jsonwebtoken')
 const { connect, JSONCodec, createInbox } = require('nats')
 const nkeys = require('nkeys.js')
 
-const conf = require('@open-condo/config')
-const { buildOrganizationTopic } = require('@open-condo/messaging')
+const conf = require('@parapet/config')
+const { buildOrganizationTopic } = require('@parapet/messaging')
 const {
     computePermissions,
     createAuthResponseJwt,
     createUserJwt,
     decodeNatsJwt,
     NatsSubscriptionRelay,
-} = require('@open-condo/messaging/adapters/nats')
-const { ADMIN_REVOKE_PREFIX, ADMIN_UNREVOKE_PREFIX } = require('@open-condo/messaging/topic')
+} = require('@parapet/messaging/adapters/nats')
+const { ADMIN_REVOKE_PREFIX, ADMIN_UNREVOKE_PREFIX } = require('@parapet/messaging/topic')
 
 const MESSAGING_CONFIG = conf.MESSAGING_CONFIG ? JSON.parse(conf.MESSAGING_CONFIG) : {}
 

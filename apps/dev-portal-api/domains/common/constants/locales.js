@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const RU_LOCALE = 'ru'
 const EN_LOCALE = 'en'

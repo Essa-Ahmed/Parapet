@@ -1,10 +1,10 @@
 const dayjs = require('dayjs')
 const { get, isEmpty, uniq } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { BillingIntegrationOrganizationContext, BillingProperty, BillingReceipt, BillingAccount } = require('@condo/domains/billing/utils/serverSchema')
 const { COUNTRIES } = require('@condo/domains/common/constants/countries')

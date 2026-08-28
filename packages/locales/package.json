@@ -1,8 +1,8 @@
 {
-  "name": "@open-condo/locales",
+  "name": "@parapet/locales",
   "version": "1.0.0",
   "dependencies": {
-    "@open-condo/config": "workspace:^",
+    "@parapet/config": "workspace:^",
     "lodash": "catalog:",
     "next-cookies": "^2.0.3"
   },

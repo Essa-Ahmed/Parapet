@@ -6,12 +6,12 @@ const path = require('path')
 
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields, getUploadingFile, expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields, getUploadingFile, expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { MarketItemFile, createTestMarketItemFile, updateTestMarketItemFile } = require('@condo/domains/marketplace/utils/testSchema')
 const { createTestMarketCategory, createTestMarketItem } = require('@condo/domains/marketplace/utils/testSchema')

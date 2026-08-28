@@ -6,8 +6,8 @@ const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { itemsQuery } = require('@open-condo/keystone/schema')
-const { setFakeClientMode, catchErrorFrom, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { itemsQuery } = require('@parapet/keystone/schema')
+const { setFakeClientMode, catchErrorFrom, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { md5 } = require('@condo/domains/common/utils/crypto')
 const { createTestContact } = require('@condo/domains/contact/utils/testSchema')

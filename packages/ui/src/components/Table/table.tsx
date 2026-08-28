@@ -13,16 +13,16 @@ import {
 } from '@tanstack/react-table'
 import React, { forwardRef, useImperativeHandle, useMemo, useState, useEffect, useCallback, useRef } from 'react'
 
-import { Checkbox } from '@open-condo/ui/src'
-import { TableBody } from '@open-condo/ui/src/components/Table/components/TableBody'
-import { TableHeader } from '@open-condo/ui/src/components/Table/components/TableHeader'
-import { TablePagination } from '@open-condo/ui/src/components/Table/components/TablePagination'
+import { Checkbox } from '@parapet/ui/src'
+import { TableBody } from '@parapet/ui/src/components/Table/components/TableBody'
+import { TableHeader } from '@parapet/ui/src/components/Table/components/TableHeader'
+import { TablePagination } from '@parapet/ui/src/components/Table/components/TablePagination'
 import {
     DEFAULT_MIN_SIZE,
     DEFAULT_PAGE_SIZE, 
     COLUMN_ID_SELECTION,
-} from '@open-condo/ui/src/components/Table/constants'
-import { useTableSetting } from '@open-condo/ui/src/components/Table/hooks/useTableSetting'
+} from '@parapet/ui/src/components/Table/constants'
+import { useTableSetting } from '@parapet/ui/src/components/Table/hooks/useTableSetting'
 import type { 
     TableProps, 
     FilterState, 
@@ -32,10 +32,10 @@ import type {
     TableColumnMeta,
     ColumnDefWithId,
     FullTableState,
-} from '@open-condo/ui/src/components/Table/types'
-import '@open-condo/ui/src/components/Table/types'
-import { getFilterComponentByKey } from '@open-condo/ui/src/components/Table/utils/filterComponents'
-import { renderTextWithTooltip } from '@open-condo/ui/src/components/Table/utils/renderCellUtils'
+} from '@parapet/ui/src/components/Table/types'
+import '@parapet/ui/src/components/Table/types'
+import { getFilterComponentByKey } from '@parapet/ui/src/components/Table/utils/filterComponents'
+import { renderTextWithTooltip } from '@parapet/ui/src/components/Table/utils/renderCellUtils'
 
 import type { CheckboxChangeEvent } from 'antd/lib/checkbox'
 

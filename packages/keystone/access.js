@@ -1,8 +1,8 @@
 const get = require('lodash/get')
 const pluralize =  require('pluralize')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { graphqlCtx } = require('@open-condo/keystone/KSv5v6/utils/graphqlCtx')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { graphqlCtx } = require('@parapet/keystone/KSv5v6/utils/graphqlCtx')
 
 const RESIDENT_TYPE_USER = 'resident'
 

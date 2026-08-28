@@ -3,13 +3,13 @@
  */
 const dayjs = require('dayjs')
 
-const { GQLInternalErrorTypes, GQLErrorCode } = require('@open-condo/keystone/errors')
+const { GQLInternalErrorTypes, GQLErrorCode } = require('@parapet/keystone/errors')
 const {
     makeLoggedInAdminClient, makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationError,
     expectToThrowUniqueConstraintViolationError, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SERVICE } = require('@condo/domains/user/constants/common')
 const {

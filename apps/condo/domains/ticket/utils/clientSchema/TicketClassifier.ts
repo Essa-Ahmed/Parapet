@@ -10,7 +10,7 @@ import {
     TicketClassifierWhereInput,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { TicketClassifier as TicketClassifierGQL } from '@condo/domains/ticket/gql'
 

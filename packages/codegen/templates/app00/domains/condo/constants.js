@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const APP_TOKEN_KEY = conf.APP_TOKEN_KEY || 'appToken'
 const CONDO_ACCESS_TOKEN_KEY = conf.CONDO_ACCESS_TOKEN_KEY || 'condoAccessToken'

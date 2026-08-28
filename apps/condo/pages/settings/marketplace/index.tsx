@@ -3,7 +3,7 @@ import { Gutter } from 'antd/es/grid/row'
 import Head from 'next/head'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { PageContent, PageWrapper } from '@condo/domains/common/components/containers/BaseLayout'
 import { PageComponentType } from '@condo/domains/common/types'

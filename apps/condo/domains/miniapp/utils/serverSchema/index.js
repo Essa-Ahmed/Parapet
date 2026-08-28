@@ -4,7 +4,7 @@
  * Please, don't remove `AUTOGENERATE MARKER`s
  */
 
-const { execGqlWithoutAccess, generateServerUtils } = require('@open-condo/codegen/generate.server.utils')
+const { execGqlWithoutAccess, generateServerUtils } = require('@parapet/codegen/generate.server.utils')
 
 const {
     ALL_MINI_APPS_QUERY,

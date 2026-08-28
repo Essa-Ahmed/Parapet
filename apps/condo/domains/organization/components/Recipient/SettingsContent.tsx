@@ -4,9 +4,9 @@ import { Gutter } from 'antd/es/grid/row'
 import get from 'lodash/get'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { colors } from '@parapet/ui/colors'
 
 import { BankingInfo } from '@condo/domains/banking/components/BankAccountInfo'
 import { BankAccount } from '@condo/domains/banking/utils/clientSchema'

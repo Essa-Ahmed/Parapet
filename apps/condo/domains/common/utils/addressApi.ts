@@ -1,7 +1,7 @@
 import { AddressMetaField } from '@app/condo/schema'
 import getConfig from 'next/config'
 
-import { getClientSideFingerprint } from '@open-condo/miniapp-utils/helpers/sender'
+import { getClientSideFingerprint } from '@parapet/miniapp-utils/helpers/sender'
 
 import { makeId } from './makeid.utils'
 

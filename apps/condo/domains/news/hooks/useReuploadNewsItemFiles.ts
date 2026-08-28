@@ -3,10 +3,10 @@ import { CreateNewsItemFileMutation } from '@app/condo/gql/operation.types'
 import getConfig from 'next/config'
 import { useCallback, useMemo, useState } from 'react'
 
-import { buildMeta, upload as uploadFiles } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { buildMeta, upload as uploadFiles } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 const { publicRuntimeConfig: { fileClientId } = {} } = getConfig()

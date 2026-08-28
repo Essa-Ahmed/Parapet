@@ -4,8 +4,8 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { colors } from '@parapet/ui/colors'
 
 import { getFilterIcon } from '@condo/domains/common/components/Table/Filters'
 import {

@@ -1,5 +1,5 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const logger = getLogger('simple-cron-task')
 

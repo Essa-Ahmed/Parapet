@@ -3,8 +3,8 @@ import { Ticket } from '@app/condo/schema'
 import { Typography } from 'antd'
 import { FC, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 

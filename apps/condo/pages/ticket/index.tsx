@@ -24,13 +24,13 @@ import Link from 'next/link'
 import { NextRouter, useRouter } from 'next/router'
 import React, { CSSProperties, Key, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { Search, Phone } from '@open-condo/icons'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { Search, Phone } from '@parapet/icons'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 import {
     ActionBar,
     Typography,
@@ -39,9 +39,9 @@ import {
     Radio,
     Space,
     Checkbox,
-} from '@open-condo/ui'
-// TODO(DOMA-4844): Replace with @open-condo/ui/colors
-import { colors } from '@open-condo/ui/colors'
+} from '@parapet/ui'
+// TODO(DOMA-4844): Replace with @parapet/ui/colors
+import { colors } from '@parapet/ui/colors'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { PageHeader, PageWrapper, useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'

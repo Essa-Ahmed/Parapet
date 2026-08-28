@@ -1,4 +1,4 @@
-const { KVLocker } = require('@open-condo/keystone/locks')
+const { KVLocker } = require('@parapet/keystone/locks')
 
 class AppLocker {
     constructor () {

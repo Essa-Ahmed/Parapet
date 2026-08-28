@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { Tour } from '@open-condo/ui'
-import { useBreakpoints } from '@open-condo/ui/hooks'
+import { Tour } from '@parapet/ui'
+import { useBreakpoints } from '@parapet/ui/hooks'
 
 import { EXTENSION_TAB_KEY } from '@condo/domains/billing/constants/constants'
 

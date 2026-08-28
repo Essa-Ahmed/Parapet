@@ -8,7 +8,7 @@ const {
     makeClient,
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { normalizeEmail } = require('@app/condo/domains/common/utils/mail')
 const {

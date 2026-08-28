@@ -3,16 +3,16 @@ const dayjs = require('dayjs')
 const jwtDecode = require('jwt-decode')
 const { Issuer, generators } = require('openid-client')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
 const {
     createAxiosClientWithCookie,
     getRandomString,
     makeLoggedInAdminClient,
     catchErrorFrom,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
-const { replaceDomainPrefix } = require('@open-condo/miniapp-utils/helpers/urls')
+} = require('@parapet/keystone/test.utils')
+const { replaceDomainPrefix } = require('@parapet/miniapp-utils/helpers/urls')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { createTestB2BApp, createTestB2CApp, updateTestB2BApp, updateTestB2CApp, B2BApp, B2CApp } = require('@condo/domains/miniapp/utils/testSchema')

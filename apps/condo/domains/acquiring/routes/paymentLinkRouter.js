@@ -2,10 +2,10 @@ const querystring = require('querystring')
 
 const { get, has, isNil } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
 
 const {
     PAYMENT_LINK_QP: {

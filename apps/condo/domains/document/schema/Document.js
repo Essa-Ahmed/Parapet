@@ -3,11 +3,11 @@
  */
 const get = require('lodash/get')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getFileMetaAfterChange } = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getById } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getFileMetaAfterChange } = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getById } = require('@parapet/keystone/schema')
 
 const { META_FIELD } = require('@condo/domains/common/schema/fields')
 const access = require('@condo/domains/document/access/Document')

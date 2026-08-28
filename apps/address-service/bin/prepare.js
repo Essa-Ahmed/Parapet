@@ -1,4 +1,4 @@
-const { prepareAppEnvLocalAdminUsers, prepareCondoAppOidcConfig, updateAppEnvFile } = require('@open-condo/cli')
+const { prepareAppEnvLocalAdminUsers, prepareCondoAppOidcConfig, updateAppEnvFile } = require('@parapet/cli')
 
 async function main () {
     // register oidc url in condo!

@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInClient, makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObj } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInClient, makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObj } = require('@parapet/keystone/test.utils')
 
 const { MANAGING_COMPANY_TYPE, ORGANIZATION_TYPES } = require('@condo/domains/organization/constants/common')
 const { DEFAULT_ROLES } = require('@condo/domains/organization/constants/common.js')

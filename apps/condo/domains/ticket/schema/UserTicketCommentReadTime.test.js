@@ -4,7 +4,7 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, UUID_RE, expectToThrowAccessDeniedErrorToObj, expectToThrowUniqueConstraintViolationError } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, UUID_RE, expectToThrowAccessDeniedErrorToObj, expectToThrowUniqueConstraintViolationError } = require('@parapet/keystone/test.utils')
 
 const { HOLDING_TYPE } = require('@condo/domains/organization/constants/common')
 const {

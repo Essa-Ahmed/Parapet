@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 
-const { expectToThrowAuthenticationErrorToResult, expectToThrowGraphQLRequestError, expectToThrowAccessDeniedErrorToResult } = require('@open-condo/keystone/test.utils')
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToResult, expectToThrowGraphQLRequestError, expectToThrowAccessDeniedErrorToResult } = require('@parapet/keystone/test.utils')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { getTicketReport } = require('@condo/domains/analytics/utils/testSchema')
 const { createTestOrganizationEmployeeRole } = require('@condo/domains/organization/utils/testSchema')

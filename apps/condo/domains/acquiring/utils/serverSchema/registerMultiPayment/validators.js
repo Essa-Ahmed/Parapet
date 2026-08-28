@@ -1,6 +1,6 @@
 const Big = require('big.js')
 
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { REGISTER_MULTI_PAYMENT_ERRORS: ERRORS } = require('@condo/domains/acquiring/constants/registerMultiPaymentErrors')

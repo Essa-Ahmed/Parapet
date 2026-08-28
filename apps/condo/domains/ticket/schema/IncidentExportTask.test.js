@@ -5,16 +5,16 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE, waitFor,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { CANCELLED } = require('@condo/domains/common/constants/export')
 const { COMPLETED, EXPORT_PROCESSING_BATCH_SIZE } = require('@condo/domains/common/constants/export')

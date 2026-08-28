@@ -10,8 +10,8 @@ const {
     initTestExpressApp,
     getTestExpressApp,
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
-const { WebhookPayload } = require('@open-condo/webhooks/schema/utils/serverSchema')
+} = require('@parapet/keystone/test.utils')
+const { WebhookPayload } = require('@parapet/webhooks/schema/utils/serverSchema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { PAYMENT_DONE_STATUS } = require('@condo/domains/acquiring/constants/payment')

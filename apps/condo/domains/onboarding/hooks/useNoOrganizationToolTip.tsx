@@ -1,7 +1,7 @@
 import { TooltipPlacement } from 'antd/es/tooltip'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { Tooltip } from '@condo/domains/common/components/Tooltip'
 

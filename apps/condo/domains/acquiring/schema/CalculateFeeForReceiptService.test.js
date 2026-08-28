@@ -5,7 +5,7 @@
 const { faker } = require('@faker-js/faker')
 const Big = require('big.js')
 
-const { expectToThrowGQLError, expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
+const { expectToThrowGQLError, expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { GQL_ERRORS: { PAYMENT_AMOUNT_LESS_THAN_MINIMUM } } = require('@condo/domains/acquiring/constants/errors')
 const { calculateFeeForReceiptByTestClient } = require('@condo/domains/acquiring/utils/testSchema')

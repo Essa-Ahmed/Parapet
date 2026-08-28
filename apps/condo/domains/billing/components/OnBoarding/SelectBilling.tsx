@@ -4,8 +4,8 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { useCallback, useEffect } from 'react'
 
-import { useOrganization } from '@open-condo/next/organization'
-import { Typography, Modal } from '@open-condo/ui'
+import { useOrganization } from '@parapet/next/organization'
+import { Typography, Modal } from '@parapet/ui'
 
 import { BillingDescriptionModalContent } from '@condo/domains/billing/components/OnBoarding/BillingDescriptionModalContent'
 import { INTEGRATION_TYPE_BILLING } from '@condo/domains/billing/constants/constants'

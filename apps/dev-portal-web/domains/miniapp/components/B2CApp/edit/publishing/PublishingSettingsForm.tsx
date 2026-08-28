@@ -2,8 +2,8 @@ import { Form, Collapse } from 'antd'
 import React, { useCallback, useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Checkbox, Alert, Button, Typography } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Checkbox, Alert, Button, Typography } from '@parapet/ui'
 
 import { SubDivider } from '@/domains/common/components/SubDivider'
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'

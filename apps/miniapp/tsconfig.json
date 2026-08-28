@@ -1,5 +1,5 @@
 {
-  "extends": "@open-condo/tsconfig/next-app.json",
+  "extends": "@parapet/tsconfig/next-app.json",
   "compilerOptions": {
     "target": "es2017",
     "lib": [

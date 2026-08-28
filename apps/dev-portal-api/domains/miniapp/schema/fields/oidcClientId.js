@@ -1,4 +1,4 @@
-const { userIsAdminOrIsSupport } = require('@open-condo/keystone/access')
+const { userIsAdminOrIsSupport } = require('@parapet/keystone/access')
 
 const OIDC_CLIENT_ID_FIELD = {
     schemaDoc:

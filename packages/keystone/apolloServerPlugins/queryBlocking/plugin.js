@@ -1,4 +1,4 @@
-const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@open-condo/keystone/errors')
+const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@parapet/keystone/errors')
 
 const { validatePluginConfig } = require('./config.utils')
 

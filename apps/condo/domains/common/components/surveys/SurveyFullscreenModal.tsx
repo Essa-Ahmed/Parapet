@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button, Space, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button, Space, Typography } from '@parapet/ui'
 
 import { Logo } from '@condo/domains/common/components/Logo'
 

@@ -2,8 +2,8 @@ import { get } from 'lodash'
 import React from 'react'
 import { styled } from 'storybook/theming'
 
-import { Carousel as Component } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+import { Carousel as Component } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

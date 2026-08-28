@@ -5,8 +5,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 const {
     makeLoggedInAdminClient,
     makeClient,
@@ -20,7 +20,7 @@ const {
     expectToThrowAccessDeniedToRelationFieldError,
     catchErrorFrom,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { _internalScheduleTaskByNameByTestClient } = require('@condo/domains/common/utils/testSchema')
 const { SENDING_DELAY_SEC } = require('@condo/domains/news/constants/common')

@@ -9,7 +9,7 @@ import {
     QueryAllMeterResourceOwnersArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MeterResourceOwner as MeterResourceOwnerGQL } from '@condo/domains/meter/gql'
 

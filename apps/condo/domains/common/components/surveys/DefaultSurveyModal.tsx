@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal, Space, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal, Space, Typography } from '@parapet/ui'
 
 import { ModalProps } from './SurveyModal'
 import { SurveyQuestionContent } from './SurveyQuestionContent'

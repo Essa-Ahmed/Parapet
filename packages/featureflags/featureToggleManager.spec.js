@@ -1,11 +1,11 @@
 /**
  * @jest-environment node
  */
-jest.mock('@open-condo/keystone/fetch', () => ({ fetch: jest.fn() }))
-jest.mock('@open-condo/keystone/kv', () => ({ getKVClient: jest.fn() }))
+jest.mock('@parapet/keystone/fetch', () => ({ fetch: jest.fn() }))
+jest.mock('@parapet/keystone/kv', () => ({ getKVClient: jest.fn() }))
 
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { _FeatureToggleManagerClass } = require('./featureToggleManager')
 

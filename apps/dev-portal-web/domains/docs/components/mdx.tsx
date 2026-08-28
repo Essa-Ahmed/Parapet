@@ -1,7 +1,7 @@
 import omit from 'lodash/omit'
 import React from 'react'
 
-import { Typography, MarkdownCodeWrapper } from '@open-condo/ui'
+import { Typography, MarkdownCodeWrapper } from '@parapet/ui'
 
 import { Alert } from '@/domains/docs/components/Alert'
 import { CardLink } from '@/domains/docs/components/CardLink'

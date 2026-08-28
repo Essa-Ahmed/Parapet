@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find, getByCondition } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find, getByCondition } = require('@parapet/keystone/schema')
 
 function canReadAppLinkedModelAsOwner ({ authentication: { item: user } }, appField = 'app') {
     return { [appField]: { createdBy: { id: user.id } } }

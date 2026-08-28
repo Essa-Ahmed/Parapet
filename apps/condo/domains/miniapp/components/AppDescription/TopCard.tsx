@@ -5,13 +5,13 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { HtmlHTMLAttributes, CSSProperties, useCallback, useMemo, useRef, useState } from 'react'
 
-import { ChevronRight } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Typography, Tag, Carousel, Button, Tooltip } from '@open-condo/ui'
-import type { ButtonProps, CarouselRef } from '@open-condo/ui'
-// TODO(DOMA-4844): Replace with @open-condo/ui/colors
-import { colors } from '@open-condo/ui/colors'
+import { ChevronRight } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Typography, Tag, Carousel, Button, Tooltip } from '@parapet/ui'
+import type { ButtonProps, CarouselRef } from '@parapet/ui'
+// TODO(DOMA-4844): Replace with @parapet/ui/colors
+import { colors } from '@parapet/ui/colors'
 
 import { SETTINGS_TAB_SUBSCRIPTION } from '@condo/domains/common/constants/settingsTabs'
 import { useContainerSize } from '@condo/domains/common/hooks/useContainerSize'

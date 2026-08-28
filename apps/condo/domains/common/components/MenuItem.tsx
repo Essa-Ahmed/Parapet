@@ -2,9 +2,9 @@ import classnames from 'classnames'
 import { useRouter } from 'next/router'
 import React, { useCallback, useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography, Tooltip } from '@open-condo/ui'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography, Tooltip } from '@parapet/ui'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 import { renderLink } from '@condo/domains/common/utils/Renders'

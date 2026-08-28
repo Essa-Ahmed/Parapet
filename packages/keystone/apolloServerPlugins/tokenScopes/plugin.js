@@ -7,7 +7,7 @@
 
 const { z } = require('zod')
 
-const { GQLError, GQLErrorCode: { FORBIDDEN, INTERNAL_ERROR  } } = require('@open-condo/keystone/errors')
+const { GQLError, GQLErrorCode: { FORBIDDEN, INTERNAL_ERROR  } } = require('@parapet/keystone/errors')
 
 const { extractQueriesAndMutationsFromRequest } = require('../utils/requests')
 

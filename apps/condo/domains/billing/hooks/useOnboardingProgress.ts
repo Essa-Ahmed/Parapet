@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router'
 import { useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
 
 import { UUID_REGEXP } from '@condo/domains/common/constants/regexps'
 

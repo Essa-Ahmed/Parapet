@@ -1,4 +1,4 @@
-const { GQLErrorCode: { BAD_USER_INPUT, FORBIDDEN, INTERNAL_ERROR, UNAUTHENTICATED, PAYLOAD_TOO_LARGE, TOO_MANY_REQUESTS } } = require('@open-condo/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT, FORBIDDEN, INTERNAL_ERROR, UNAUTHENTICATED, PAYLOAD_TOO_LARGE, TOO_MANY_REQUESTS } } = require('@parapet/keystone/errors')
 
 const HTTP_STATUS_BY_CODE = {
     [INTERNAL_ERROR]: 500,

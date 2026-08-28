@@ -4,8 +4,8 @@
 const dayjs = require('dayjs')
 const { isEmpty, get, uniq, compact, omit } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/SendNewReceiptMessagesToResidentScopesService')
 const { BillingCategory, BillingProperty, BillingIntegrationOrganizationContext } = require('@condo/domains/billing/utils/serverSchema')

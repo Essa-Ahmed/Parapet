@@ -12,11 +12,11 @@ import {
 import { UploadFile } from 'antd/lib/upload/interface'
 import getConfig from 'next/config'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
-import { upload as uploadFiles, buildMeta } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
+import { upload as uploadFiles, buildMeta } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import { UserHelpRequestFile as UserHelpRequestFileGQL } from '@condo/domains/onboarding/gql'
 

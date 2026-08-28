@@ -3,8 +3,8 @@ import groupBy from 'lodash/groupBy'
 import keyBy from 'lodash/keyBy'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Select } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Select } from '@parapet/ui'
 
 interface Template {
     key: string

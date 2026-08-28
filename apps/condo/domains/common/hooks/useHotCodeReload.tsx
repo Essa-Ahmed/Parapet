@@ -2,9 +2,9 @@ import { notification } from 'antd'
 import Router from 'next/router'
 import React, { useCallback, useEffect } from 'react'
 
-import { usePrevious } from '@open-condo/codegen/utils/usePrevious'
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
+import { usePrevious } from '@parapet/codegen/utils/usePrevious'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
 
 import { useCurrentBuild } from './useCurrentBuild'
 

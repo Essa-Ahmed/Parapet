@@ -3,8 +3,8 @@
  */
 const { get } = require('lodash')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
-const { scheduleTaskByNameWithArgsAndOpts } = require('@open-condo/keystone/tasks')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
+const { scheduleTaskByNameWithArgsAndOpts } = require('@parapet/keystone/tasks')
 
 const access = require('@condo/domains/common/access/_internalScheduleTaskByNameService')
 

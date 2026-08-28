@@ -1,6 +1,6 @@
 import get from 'lodash/get'
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 
 type TUseNewsItemsAccess = {

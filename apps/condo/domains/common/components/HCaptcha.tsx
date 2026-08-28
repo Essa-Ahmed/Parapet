@@ -4,8 +4,8 @@ import get from 'lodash/get'
 import getConfig from 'next/config'
 import React, { createContext, useCallback, useContext, useMemo, useRef } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
 
 import { makeId } from '@condo/domains/common/utils/makeid.utils'
 

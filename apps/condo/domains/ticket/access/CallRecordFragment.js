@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const {
     checkPermissionsInEmployedOrRelatedOrganizations,

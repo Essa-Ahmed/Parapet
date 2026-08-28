@@ -1,7 +1,7 @@
 const fs = require('fs')
 
-const conf = require('@open-condo/config')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { i18n } = require('@parapet/locales/loader')
 
 const { STATUS_IDS } = require('@condo/domains/ticket/constants/statusTransitions')
 

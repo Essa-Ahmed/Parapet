@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/bridge",
+  "name": "@parapet/bridge",
   "description": "A library that allows the client of your mini-application to communicate with the main user's client on different devices, using a common bridge API ",
   "keywords": [
     "condo",
@@ -34,7 +34,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@rollup/plugin-terser": "^0.4.4",
     "@rollup/plugin-typescript": "^11.0.0",
     "rollup": "^4.59.0",

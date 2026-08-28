@@ -1,6 +1,6 @@
 const { isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { SbbolSecretStorage } = require('../SbbolSecretStorage')
 

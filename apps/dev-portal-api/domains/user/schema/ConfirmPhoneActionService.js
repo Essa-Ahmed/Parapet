@@ -3,9 +3,9 @@
  */
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { TOO_MANY_REQUESTS, BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { TOO_MANY_REQUESTS, BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { extractReqLocale, getLocalizedMessage } = require('@dev-portal-api/domains/common/utils/messages')
 const { sendMessage } = require('@dev-portal-api/domains/common/utils/sms')

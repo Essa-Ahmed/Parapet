@@ -1,10 +1,10 @@
 const dayjs = require('dayjs')
 const { isEmpty, get, isNumber } = require('lodash')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const { MAX_COUNT_COMPLETED_TICKET_TO_CLOSE_FOR_ORGANIZATION_TASK } = require('@condo/domains/common/constants/featureflags')
 const { STATUS_IDS } = require('@condo/domains/ticket/constants/statusTransitions')

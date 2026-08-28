@@ -1,9 +1,9 @@
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { ActionBar, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { ActionBar, Button } from '@parapet/ui'
 
 import { TicketPropertyHint } from '@condo/domains/ticket/utils/clientSchema'
 

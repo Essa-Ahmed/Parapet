@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { convertEncoding, detectEncoding } = require('@open-condo/keystone/file/utils')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { convertEncoding, detectEncoding } = require('@parapet/keystone/file/utils')
+const { getLogger } = require('@parapet/keystone/logging')
 
 
 const logger = getLogger()

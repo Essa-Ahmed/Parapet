@@ -20,12 +20,12 @@ If your application has its own backend and you need to verify signatures receiv
 
 ### Uploading files
 
-Use the `@open-condo/files` package to upload files:
+Use the `@parapet/files` package to upload files:
 
 <Tabs labels={['TypeScript example', 'JavaScript example', 'cURL example', 'Response']}>
 ```typescript
-import { upload, buildMeta } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { upload, buildMeta } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 import getConfig from 'next/config'
 
 const { publicRuntimeConfig: { fileClientId } } = getConfig()
@@ -51,8 +51,8 @@ async function uploadFile(file: File, userId: string, organizationId?: string) {
 ```
 
 ```javascript
-import { upload, buildMeta } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { upload, buildMeta } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 import getConfig from 'next/config'
 
 const { publicRuntimeConfig: { fileClientId } } = getConfig()
@@ -230,7 +230,7 @@ You can attach a file to a model during upload in a single request:
 
 <Tabs labels={['TypeScript example']}>
 ```typescript
-import { upload, buildMeta } from '@open-condo/files'
+import { upload, buildMeta } from '@parapet/files'
 
 const uploadResult = await upload({
   files: [file],
@@ -260,7 +260,7 @@ Share an uploaded file with another user or app:
 
 <Tabs labels={['TypeScript example', 'cURL example']}>
 ```typescript
-import { share } from '@open-condo/files'
+import { share } from '@parapet/files'
 
 const shareResult = await share({
   payload: {
@@ -302,7 +302,7 @@ Attach a previously uploaded file to a model:
 
 <Tabs labels={['TypeScript example', 'cURL example']}>
 ```typescript
-import { attach } from '@open-condo/files'
+import { attach } from '@parapet/files'
 
 const attachResult = await attach({
   payload: {

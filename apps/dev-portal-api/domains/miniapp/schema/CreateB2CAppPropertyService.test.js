@@ -5,13 +5,13 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { APP_NOT_FOUND } = require('@dev-portal-api/domains/miniapp/constants/errors')
 const {

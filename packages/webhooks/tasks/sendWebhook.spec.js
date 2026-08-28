@@ -8,9 +8,9 @@ const {
     softDeleteTestWebhook,
     softDeleteTestWebhookSubscription,
     updateTestWebhookSubscription,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
+} = require('@parapet/webhooks/schema/utils/testSchema')
 // eslint-disable-next-line import/order
-const utils = require('@open-condo/webhooks/tasks/tasks.utils')
+const utils = require('@parapet/webhooks/tasks/tasks.utils')
 
 const STABLE_URL = faker.internet.url()
 const STABLE_CALLS = []
@@ -36,7 +36,7 @@ jest.spyOn(utils, 'trySendData').mockImplementation((url, objs) => {
 })
 
 // eslint-disable-next-line import/order
-const { getWebhookRegularTasks } = require('@open-condo/webhooks/tasks/regularTasks')
+const { getWebhookRegularTasks } = require('@parapet/webhooks/tasks/regularTasks')
 
 const SendWebhookTests = (appName, actorsInitializer, userCreator, userDestroyer) => {
     describe(`sendWebhook task basic tests for ${appName} app`, () => {

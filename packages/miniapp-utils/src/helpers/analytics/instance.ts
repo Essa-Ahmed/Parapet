@@ -9,8 +9,8 @@ import type { AnyPayload, AnalyticsConfig, AnalyticsInstanceWithGroups, PageData
  * with support of group method (Posthog inspired) to group users into cohorts
  *
  * @example Init analytics in your app with type-guards
- * import { Analytics } from '@open-condo/miniapp-utils/helpers/analytics'
- * import { isDebug } from '@open-condo/miniapp-utils/helpers/environment'
+ * import { Analytics } from '@parapet/miniapp-utils/helpers/analytics'
+ * import { isDebug } from '@parapet/miniapp-utils/helpers/environment'
  *
  * type MyAppEvents = {
  *     'order_create': { orderId: string, itemIds: Array<string> }
@@ -34,7 +34,7 @@ import type { AnyPayload, AnalyticsConfig, AnalyticsInstanceWithGroups, PageData
  * import { Router } from 'next/router'
  * import { useEffect } from 'react'
  *
- * import { isValidCondoUIMessage } from '@open-condo/ui/events'
+ * import { isValidCondoUIMessage } from '@parapet/ui/events'
  *
  * import { analytics } from '@/domains/common/utils/analytics'
  * import { useAuth } from '@/domains/user/utils/auth'

@@ -1,4 +1,4 @@
-const { createWorker } = require('@open-condo/keystone/tasks')
+const { createWorker } = require('@parapet/keystone/tasks')
 
 const index = require('./index')
 

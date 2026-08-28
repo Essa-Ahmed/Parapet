@@ -1,6 +1,6 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { composeNonResolveInputHook } = require('@open-condo/keystone/plugins/utils')
-const { GQL_SCHEMA_PLUGIN } = require('@open-condo/keystone/plugins/utils/typing')
+const { getLogger } = require('@parapet/keystone/logging')
+const { composeNonResolveInputHook } = require('@parapet/keystone/plugins/utils')
+const { GQL_SCHEMA_PLUGIN } = require('@parapet/keystone/plugins/utils/typing')
 
 const { publish } = require('../core/Publisher')
 const { buildTopic } = require('../core/topic')

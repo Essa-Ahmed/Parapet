@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { MIN_PASSWORD_LENGTH } from '@condo/domains/user/constants/common'
 

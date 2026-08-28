@@ -4,13 +4,13 @@ const {
     WEBHOOK_PAYLOAD_STATUS_PENDING,
     WEBHOOK_PAYLOAD_STATUS_SENT,
     WEBHOOK_PAYLOAD_STATUS_ERROR,
-} = require('@open-condo/webhooks/constants')
+} = require('@parapet/webhooks/constants')
 const {
     createTestWebhookPayload,
     softDeleteTestWebhookPayload,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
-const { getWebhookCronTasks } = require('@open-condo/webhooks/tasks/cronTasks')
-const { getWebhookRegularTasks } = require('@open-condo/webhooks/tasks/regularTasks')
+} = require('@parapet/webhooks/schema/utils/testSchema')
+const { getWebhookCronTasks } = require('@parapet/webhooks/tasks/cronTasks')
+const { getWebhookRegularTasks } = require('@parapet/webhooks/tasks/regularTasks')
 
 const RetryFailedWebhookPayloadsTests = (appName, actorsInitializer) => {
     describe(`retryFailedWebhookPayloads cron task tests for ${appName} app`, () => {

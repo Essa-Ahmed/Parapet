@@ -3,7 +3,7 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     makeClient,
     makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { GET_ORGANIZATION_EMPLOYEE_BY_ID_WITH_INVITE_CODE_QUERY } = require('@condo/domains/organization/gql')
 const {

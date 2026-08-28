@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { createInstance } = require('@open-condo/clients/pullenti-client')
-const conf = require('@open-condo/config')
+const { createInstance } = require('@parapet/clients/pullenti-client')
+const conf = require('@parapet/config')
 
 const { HEURISTIC_TYPE_FIAS_ID, HEURISTIC_TYPE_FALLBACK } = require('@address-service/domains/common/constants/heuristicTypes')
 const { PULLENTI_PROVIDER } = require('@address-service/domains/common/constants/providers')

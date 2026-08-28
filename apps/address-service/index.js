@@ -1,8 +1,8 @@
 const identity = require('lodash/identity')
 
-const conf = require('@open-condo/config')
-const { HealthCheck, getRedisHealthCheck, getPostgresHealthCheck } = require('@open-condo/keystone/healthCheck')
-const { prepareKeystone } = require('@open-condo/keystone/KSv5v6/v5/prepareKeystone')
+const conf = require('@parapet/config')
+const { HealthCheck, getRedisHealthCheck, getPostgresHealthCheck } = require('@parapet/keystone/healthCheck')
+const { prepareKeystone } = require('@parapet/keystone/KSv5v6/v5/prepareKeystone')
 
 const { OIDCKeystoneApp } = require('@address-service/domains/common/oidc')
 const {

@@ -1,10 +1,10 @@
-const conf = require('@open-condo/config')
-const { uuided, versioned, tracked, softDeleted, dvAndSender, historical } = require('@open-condo/keystone/plugins')
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const { DEFAULT_MAX_PACK_SIZE, DEFAULT_UNAVAILABILITY_THRESHOLD } = require('@open-condo/webhooks/constants')
-const { WebHookModelValidator, getModelValidator, setModelValidator } = require('@open-condo/webhooks/model-validator')
-const access = require('@open-condo/webhooks/schema/access/WebhookSubscription')
+const conf = require('@parapet/config')
+const { uuided, versioned, tracked, softDeleted, dvAndSender, historical } = require('@parapet/keystone/plugins')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const { DEFAULT_MAX_PACK_SIZE, DEFAULT_UNAVAILABILITY_THRESHOLD } = require('@parapet/webhooks/constants')
+const { WebHookModelValidator, getModelValidator, setModelValidator } = require('@parapet/webhooks/model-validator')
+const access = require('@parapet/webhooks/schema/access/WebhookSubscription')
 
 
 const configureModelField = ({ validator, validateFields, validateFilters, setHasAvailableModels }) => plugin(({ fields = {}, ...rest }) => {

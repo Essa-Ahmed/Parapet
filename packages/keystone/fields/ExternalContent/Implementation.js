@@ -3,8 +3,8 @@ const { Readable } = require('node:stream')
 
 const { Implementation } = require('@open-keystone/fields')
 
-const { ExternalContent } = require('@open-condo/keystone/fieldsUtils')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { ExternalContent } = require('@parapet/keystone/fieldsUtils')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger()
 
@@ -18,7 +18,7 @@ const DEFAULT_MAX_SIZE_BYTES = 10 * 1024 * 1024 // Default max size: 10MB
  * Stores large data externally in files rather than directly in the database.
  * Provides transparent access to file content through GraphQL with DataLoader batching.
  * 
- * @typedef {import('@open-condo/keystone/fieldsUtils/ExternalContent/defaultProcessors').ExternalContentProcessor} ExternalContentProcessor
+ * @typedef {import('@parapet/keystone/fieldsUtils/ExternalContent/defaultProcessors').ExternalContentProcessor} ExternalContentProcessor
  * 
  * @extends {import('@keystonejs/fields').Implementation}
  */

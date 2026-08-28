@@ -2,7 +2,7 @@ import { Form, Divider } from 'antd'
 import React, { CSSProperties } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Typography, Input } from '@open-condo/ui'
+import { Typography, Input } from '@parapet/ui'
 
 import { AppEnvironment } from '@/gql'
 

@@ -6,7 +6,7 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const truncate = require('lodash/truncate')
 
-const { waitFor, UUID_RE, makeLoggedInAdminClient, setFakeClientMode, getRandomString } = require('@open-condo/keystone/test.utils')
+const { waitFor, UUID_RE, makeLoggedInAdminClient, setFakeClientMode, getRandomString } = require('@parapet/keystone/test.utils')
 
 const { notifyResidentsAboutNewsItem } = require('@condo/domains/news/tasks/notifyResidentsAboutNewsItem')
 const { updateTestNewsItem, createTestNewsItem, createTestNewsItemScope, publishTestNewsItem } = require('@condo/domains/news/utils/testSchema')

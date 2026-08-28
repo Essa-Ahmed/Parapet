@@ -1,10 +1,10 @@
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { Readings, NewAppeal, Smartphone, Plus } from '@open-condo/icons'
-import type { IconProps } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Button, Dropdown, DropdownProps } from '@open-condo/ui'
+import { Readings, NewAppeal, Smartphone, Plus } from '@parapet/icons'
+import type { IconProps } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Button, Dropdown, DropdownProps } from '@parapet/ui'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 import { MenuItem } from '@condo/domains/common/components/MenuItem'

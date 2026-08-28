@@ -4,9 +4,9 @@
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { isSoftDelete } = require('@open-condo/keystone/access')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById, getByCondition, find } = require('@open-condo/keystone/schema')
+const { isSoftDelete } = require('@parapet/keystone/access')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById, getByCondition, find } = require('@parapet/keystone/schema')
 
 const { getAvailableResidentMeters } = require('@condo/domains/meter/utils/serverSchema')
 const {

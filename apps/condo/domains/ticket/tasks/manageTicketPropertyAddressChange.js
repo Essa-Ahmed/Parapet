@@ -1,5 +1,5 @@
-const { getSchemaCtx, find } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getSchemaCtx, find } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { Ticket } = require('@condo/domains/ticket/utils/serverSchema')
 

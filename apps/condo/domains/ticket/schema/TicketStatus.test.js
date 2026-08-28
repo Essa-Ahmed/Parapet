@@ -3,9 +3,9 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj } = require('@open-condo/keystone/test.utils')
-const { getTranslations, getAvailableLocales } = require('@open-condo/locales/loader')
+const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj } = require('@parapet/keystone/test.utils')
+const { getTranslations, getAvailableLocales } = require('@parapet/locales/loader')
 
 const { createTestOrganization } = require('@condo/domains/organization/utils/testSchema')
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')

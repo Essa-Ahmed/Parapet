@@ -1,9 +1,9 @@
 import getConfig from 'next/config'
 
-import { ListHelper, ApolloHelper } from '@open-condo/apollo'
-import type { InitCacheConfig, InitializeApollo, UseApollo } from '@open-condo/apollo'
-import { getTracingMiddleware, getSSRProxyingMiddleware } from '@open-condo/miniapp-utils/helpers/apollo'
-import { isDebug, isSSR } from '@open-condo/miniapp-utils/helpers/environment'
+import { ListHelper, ApolloHelper } from '@parapet/apollo'
+import type { InitCacheConfig, InitializeApollo, UseApollo } from '@parapet/apollo'
+import { getTracingMiddleware, getSSRProxyingMiddleware } from '@parapet/miniapp-utils/helpers/apollo'
+import { isDebug, isSSR } from '@parapet/miniapp-utils/helpers/environment'
 
 import type {
     NormalizedCacheObject,
@@ -77,5 +77,5 @@ const apolloHelper = new ApolloHelper({
 export const initializeApollo = apolloHelper.initializeApollo as InitializeApollo<ApolloClient<NormalizedCacheObject>>
 export const useApollo = apolloHelper.generateUseApolloHook() as UseApollo<ApolloClient<NormalizedCacheObject>>
 
-export { extractApolloState } from '@open-condo/apollo'
-export { prepareSSRContext } from '@open-condo/miniapp-utils/helpers/apollo'
+export { extractApolloState } from '@parapet/apollo'
+export { prepareSSRContext } from '@parapet/miniapp-utils/helpers/apollo'

@@ -1,7 +1,7 @@
 import { css, Global } from '@emotion/react'
 import React, { useEffect } from 'react'
 
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 const BODY_RESIZE_STYLES = css`
   body {

@@ -1,9 +1,9 @@
 import { useGetTicketInvoicesQuery } from '@app/condo/gql'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Button, Modal } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Button, Modal } from '@parapet/ui'
 
 
 type useTicketCancelModalType = (updateTicket: (id: string) => void, ticketId: string) => { openModal: (statusCanceledId: string) => void, cancelTicketModal: JSX.Element, closeModal: () => void }

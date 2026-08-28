@@ -8,7 +8,7 @@ module.exports = {
     moduleFileExtensions: ['js', 'ts'],
     projects: [
         {
-            displayName: '@open-condo/migrator',
+            displayName: '@parapet/migrator',
             testEnvironment: 'node',
             transform: {
                 '^.+\\.ts?$': ['ts-jest', { tsconfig: '<rootDir>/tsconfig.json' }],

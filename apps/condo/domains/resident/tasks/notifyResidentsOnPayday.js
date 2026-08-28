@@ -1,9 +1,9 @@
 const dayjs = require('dayjs')
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { INSURANCE_BILLING_CATEGORY } = require('@condo/domains/acquiring/constants/recurrentPayment')

@@ -1,4 +1,4 @@
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { CONTEXT_STATUSES } = require('../../constants')
 

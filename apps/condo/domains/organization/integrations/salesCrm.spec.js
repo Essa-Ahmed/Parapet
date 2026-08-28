@@ -6,7 +6,7 @@ const mockPushOrganizationToSalesCRM = jest.fn()
 
 const index = require('@app/condo/index')
 
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithNewRegisteredAndLoggedInUser } = require('@condo/domains/user/utils/testSchema')
 

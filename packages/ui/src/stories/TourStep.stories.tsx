@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 
-import { Button, Input, Space, Tour } from '@open-condo/ui/src'
+import { Button, Input, Space, Tour } from '@parapet/ui/src'
 
 const Component = Tour.TourStep
 

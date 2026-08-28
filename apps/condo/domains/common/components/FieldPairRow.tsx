@@ -1,7 +1,7 @@
 import { Col, ColProps } from 'antd'
 import React from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 import { NotDefinedField } from '@condo/domains/user/components/NotDefinedField'
 

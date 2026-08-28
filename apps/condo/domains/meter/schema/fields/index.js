@@ -1,6 +1,6 @@
 const dayjs = require('dayjs')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 
 const { NUMBER_OF_TARIFFS_NOT_VALID } = require('@condo/domains/meter/constants/errors')
 const { RESIDENT } = require('@condo/domains/user/constants/common')

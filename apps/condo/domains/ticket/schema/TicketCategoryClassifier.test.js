@@ -4,8 +4,8 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient, makeLoggedInClient, expectValuesOfCommonFields } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, makeLoggedInClient, expectValuesOfCommonFields } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj } = require('@parapet/keystone/test.utils')
 
 const { TicketCategoryClassifier, createTestTicketCategoryClassifier, updateTestTicketCategoryClassifier } = require('@condo/domains/ticket/utils/testSchema')
 const { makeClientWithSupportUser } = require('@condo/domains/user/utils/testSchema')

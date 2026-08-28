@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { SEND_BILLING_RECEIPTS_NOTIFICATIONS_TASK } = require('@condo/domains/common/constants/featureflags')
 const { LAST_SEND_BILLING_RECEIPT_NOTIFICATION_DATE } = require('@condo/domains/resident/constants/constants')

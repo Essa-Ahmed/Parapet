@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router'
 import { useCallback, useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
 
 type TabUpdateHandler = (key: string) => void
 

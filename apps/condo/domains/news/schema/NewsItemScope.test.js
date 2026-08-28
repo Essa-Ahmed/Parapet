@@ -15,7 +15,7 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowValidationFailureError, expectToThrowAccessDeniedErrorToObjects,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { _internalScheduleTaskByNameByTestClient } = require('@condo/domains/common/utils/testSchema')
 const { SENDING_DELAY_SEC } = require('@condo/domains/news/constants/common')

@@ -6,7 +6,7 @@
 
 const { gql } = require('@apollo/client')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { ADDRESS_META_SUBFIELDS_TABLE_LIST } = require('@condo/domains/property/schema/fields/AddressMetaField')
 

@@ -5,7 +5,7 @@ const {
     makeClient,
     expectToThrowGQLError,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { MIN_PASSWORD_LENGTH, MAX_PASSWORD_LENGTH, RESIDENT, SERVICE } = require('@condo/domains/user/constants/common')
 const {

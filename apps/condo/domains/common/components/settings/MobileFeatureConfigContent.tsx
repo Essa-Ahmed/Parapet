@@ -3,8 +3,8 @@ import { Gutter } from 'antd/es/grid/row'
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useOrganization } from '@open-condo/next/organization'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useOrganization } from '@parapet/next/organization'
 
 import { CardsContainer } from '@condo/domains/common/components/Card/CardsContainer'
 import { SettingCardSkeleton } from '@condo/domains/common/components/settings/SettingCard'

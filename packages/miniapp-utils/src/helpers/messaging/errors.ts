@@ -1,4 +1,4 @@
-import type { ErrorReason, ErrorCode } from '@open-condo/bridge'
+import type { ErrorReason, ErrorCode } from '@parapet/bridge'
 
 export function getClientErrorMessage<Reason extends ErrorReason> (
     reason: Reason,

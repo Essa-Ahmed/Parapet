@@ -1,4 +1,4 @@
-const { GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR, NOT_FOUND } } = require('@open-condo/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR, NOT_FOUND } } = require('@parapet/keystone/errors')
 
 const MISSING_QUERY_PARAMETER = 'MISSING_QUERY_PARAMETER'
 const INVALID_USER_TYPE = 'INVALID_USER_TYPE'

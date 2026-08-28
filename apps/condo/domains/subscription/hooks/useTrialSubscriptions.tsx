@@ -1,6 +1,6 @@
 import { useGetOrganizationTrialSubscriptionsQuery } from '@app/condo/gql'
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 export const useTrialSubscriptions = () => {
     const { organization } = useOrganization()

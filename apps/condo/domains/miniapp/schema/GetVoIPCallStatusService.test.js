@@ -1,10 +1,10 @@
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { 
     SEND_VOIP_CALL_CANCEL_MESSAGE_CANCEL_REASON_ANSWERED, SEND_VOIP_CALL_CANCEL_MESSAGE_CANCEL_REASON_ENDED,

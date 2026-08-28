@@ -4,10 +4,10 @@
 
 const { isArray, map } = require('lodash')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { GQLCustomSchema, itemsQuery } = require('@open-condo/keystone/schema')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { GQLCustomSchema, itemsQuery } = require('@parapet/keystone/schema')
 
 const { DV_VERSION_MISMATCH, WRONG_FORMAT } = require('@condo/domains/common/constants/errors')
 const { loadListByChunks } = require('@condo/domains/common/utils/serverSchema')

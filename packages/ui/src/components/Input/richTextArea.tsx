@@ -41,7 +41,7 @@ import {
     Smile,
     Subtitles,
     Undo,
-} from '@open-condo/icons'
+} from '@parapet/icons'
 
 import { Input as TextInput } from './input'
 

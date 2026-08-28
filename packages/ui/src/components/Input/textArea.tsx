@@ -5,7 +5,7 @@ import { TextAreaProps as AntdTextAreaProps } from 'antd/es/input'
 import classNames from 'classnames'
 import React, { forwardRef, useCallback, useEffect, useMemo, useRef, useState, TextareaHTMLAttributes } from 'react'
 
-import { ArrowUp, Smile } from '@open-condo/icons'
+import { ArrowUp, Smile } from '@parapet/icons'
 
 import { Button } from '../Button'
 import { Dropdown } from '../Dropdown'

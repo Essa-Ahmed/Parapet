@@ -2,7 +2,7 @@ const { Session } = require('express-session')
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { nonNull } = require('@open-condo/miniapp-utils')
+const { nonNull } = require('@parapet/miniapp-utils')
 
 const PAYLOAD_SCHEMA = {
     allowedOrganizations: {

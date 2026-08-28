@@ -7,7 +7,7 @@ const { makeLoggedInAdminClient, makeClient, UUID_RE, waitFor,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedErrorToObjects,
     expectToThrowUniqueConstraintViolationError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     DIRTY_INVITE_NEW_EMPLOYEE_EMAIL_MESSAGE_TYPE,

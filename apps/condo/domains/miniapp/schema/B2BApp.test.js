@@ -4,15 +4,15 @@
 
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
-const { replaceDomainPrefix } = require('@open-condo/miniapp-utils/helpers/urls')
+} = require('@parapet/keystone/test.utils')
+const { replaceDomainPrefix } = require('@parapet/miniapp-utils/helpers/urls')
 
 const {
     MAP_GENERATION_FEATURE,

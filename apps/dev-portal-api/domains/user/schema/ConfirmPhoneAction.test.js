@@ -7,7 +7,7 @@ const {
     expectToThrowAccessDeniedErrorToObjects,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONFIRM_PHONE_ACTION_CODE_LENGTH } = require('@dev-portal-api/domains/user/constants')
 const {

@@ -4,7 +4,7 @@ import isEmpty from 'lodash/isEmpty'
 import getConfig from 'next/config'
 import { useCallback } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 
 import { GENERATE_PAYMENT_LINK_QUERY } from '@condo/domains/acquiring/gql'
 

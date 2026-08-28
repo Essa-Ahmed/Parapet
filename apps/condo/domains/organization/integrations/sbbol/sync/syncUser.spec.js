@@ -6,7 +6,7 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const { getItem, getItems } = require('@open-keystone/server-side-graphql-client')
 
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithRegisteredOrganization } = require('@condo/domains/organization/utils/testSchema/Organization')
 const { SBBOL_IDP_TYPE } = require('@condo/domains/user/constants/identityProviders')

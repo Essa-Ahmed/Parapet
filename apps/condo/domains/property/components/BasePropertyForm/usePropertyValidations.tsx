@@ -1,7 +1,7 @@
 import get from 'lodash/get'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import type { FormRule as Rule } from 'antd'
 

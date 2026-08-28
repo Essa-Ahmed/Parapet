@@ -1,7 +1,7 @@
 import { Form } from 'antd'
 import React, { ReactElement } from 'react'
 
-import { ActionBar } from '@open-condo/ui'
+import { ActionBar } from '@parapet/ui'
 
 import { useExportToExcel, UseExportToExcelInputType } from '@condo/domains/common/hooks/useExportToExcel'
 

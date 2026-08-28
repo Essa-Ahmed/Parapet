@@ -3,7 +3,7 @@ import React, { useCallback } from 'react'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 
-/** @deprecated use Radio from "@open-condo/ui" */
+/** @deprecated use Radio from "@parapet/ui" */
 const Radio = (props: RadioProps) => {
     const { onChange, id, value, ...restProps } = props
 

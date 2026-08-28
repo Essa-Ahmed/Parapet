@@ -13,7 +13,7 @@ const os = require('os')
 
 const StatsD = require('hot-shots')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const STATSD_METRIC_PREFIX = conf['STATSD_METRIC_PREFIX'] || 'condo.'
 const STATSD_PORT = conf['STATSD_PORT'] || 8125

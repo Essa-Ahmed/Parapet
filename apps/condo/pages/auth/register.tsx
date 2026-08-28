@@ -4,9 +4,9 @@ import Head from 'next/head'
 import Router, { useRouter } from 'next/router'
 import React, { useCallback, useEffect, useState, useMemo } from 'react'
 
-import { useEffectOnce } from '@open-condo/miniapp-utils'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Typography } from '@open-condo/ui'
+import { useEffectOnce } from '@parapet/miniapp-utils'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Typography } from '@parapet/ui'
 
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'
 import { COOKIE_MAX_AGE_IN_SEC } from '@condo/domains/common/constants/cookies'

@@ -4,7 +4,7 @@
 
 const { omit } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 async function canReadAddresses ({ authentication: { item: user } }) {
     if (!user) return throwAuthenticationError()

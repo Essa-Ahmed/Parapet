@@ -5,10 +5,10 @@ const Big = require('big.js')
 const dayjs = require('dayjs')
 const { isNil, map } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { find, getById, GQLCustomSchema, getByCondition } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { find, getById, GQLCustomSchema, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/GeneratePaymentLinkService')
 const {

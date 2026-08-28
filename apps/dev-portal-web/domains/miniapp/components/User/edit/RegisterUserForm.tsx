@@ -1,7 +1,7 @@
 import React, { useCallback, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Button } from '@open-condo/ui'
+import { Button } from '@parapet/ui'
 
 import { EmptySubSectionView } from '@/domains/miniapp/components/EmptySubSectionView'
 

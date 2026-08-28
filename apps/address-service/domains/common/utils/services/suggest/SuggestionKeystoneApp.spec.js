@@ -5,8 +5,8 @@
 const index = require('@app/address-service/index')
 const { faker } = require('@faker-js/faker')
 
-const { fetch } = require('@open-condo/keystone/fetch')
-const { makeClient, setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const { fetch } = require('@parapet/keystone/fetch')
+const { makeClient, setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const { generateDadataSuggestionItem } = require('@address-service/domains/address/utils/testSchema/dadataUtils')
 const { DadataSuggestionProvider } = require('@address-service/domains/common/utils/services/suggest/providers')

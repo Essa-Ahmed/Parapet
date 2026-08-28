@@ -5,16 +5,16 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowValidationFailureError,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
-const { replaceDomainPrefix } = require('@open-condo/miniapp-utils/helpers/urls')
+} = require('@parapet/keystone/test.utils')
+const { replaceDomainPrefix } = require('@parapet/miniapp-utils/helpers/urls')
 
 const { TICKETS_NATIVE_APP_FEATURE, NEWS_NATIVE_APP_FEATURE, INVALID_NATIVE_APP_FEATURES_ERROR } = require('@condo/domains/miniapp/constants')
 const { B2CApp, createTestB2CApp, updateTestB2CApp } = require('@condo/domains/miniapp/utils/testSchema')

@@ -2,8 +2,8 @@ import { GetContactsForTableQuery } from '@app/condo/gql'
 import { ContactWhereInput } from '@app/condo/schema'
 import { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { TableColumn, RenderTableCell } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { TableColumn, RenderTableCell } from '@parapet/ui'
 
 import {
     getAddressRender, 

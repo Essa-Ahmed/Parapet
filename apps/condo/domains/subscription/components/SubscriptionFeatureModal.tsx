@@ -2,9 +2,9 @@ import { AvailableSubscriptionPlan } from '@app/condo/schema'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
-import { Banner, Button, Modal, Space, Typography } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
+import { Banner, Button, Modal, Space, Typography } from '@parapet/ui'
 
 import { UI_HIDE_PAID_FEATURES } from '@condo/domains/common/constants/featureflags'
 import { SETTINGS_TAB_SUBSCRIPTION } from '@condo/domains/common/constants/settingsTabs'

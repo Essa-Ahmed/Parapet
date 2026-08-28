@@ -1,6 +1,6 @@
 import getConfig from 'next/config'
 
-import { createProxy } from '@open-condo/miniapp-utils/helpers/proxying'
+import { createProxy } from '@parapet/miniapp-utils/helpers/proxying'
 
 const {
     publicRuntimeConfig: { serverUrl },

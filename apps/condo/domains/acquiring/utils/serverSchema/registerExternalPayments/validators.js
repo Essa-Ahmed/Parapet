@@ -2,7 +2,7 @@ const Big = require('big.js')
 const dayjs = require('dayjs')
 const customParseFormat = require('dayjs/plugin/customParseFormat')
 
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const { PAYMENTS_LIMIT } = require('@condo/domains/acquiring/constants/registerExternalPayments')
 const { REGISTER_EXTERNAL_PAYMENTS_ERRORS: ERRORS } = require('@condo/domains/acquiring/constants/registerExternalPaymentsErrors')

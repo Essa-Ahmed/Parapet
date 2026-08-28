@@ -11,8 +11,8 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowValidationFailureError,
     catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 
 const { makeOrganizationIntegrationManager } = require('@condo/domains/billing/utils/testSchema')
 const { BillingIntegrationOrganizationContext } = require('@condo/domains/billing/utils/testSchema')

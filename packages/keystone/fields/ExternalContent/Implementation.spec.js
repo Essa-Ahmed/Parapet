@@ -6,12 +6,12 @@ jest.mock('node:fs/promises', () => ({
 
 // Mock fetch before importing Implementation
 const mockFetch = jest.fn()
-jest.mock('@open-condo/keystone/fetch', () => ({
+jest.mock('@parapet/keystone/fetch', () => ({
     fetch: mockFetch,
 }))
 
 // Mock logger to avoid console output in tests
-jest.mock('@open-condo/keystone/logging', () => ({
+jest.mock('@parapet/keystone/logging', () => ({
     getLogger: () => ({
         debug: jest.fn(),
         info: jest.fn(),

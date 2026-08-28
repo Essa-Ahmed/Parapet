@@ -2,7 +2,7 @@ import { Image } from 'antd'
 import React, { CSSProperties } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Button, Card, Typography, Space } from '@open-condo/ui'
+import { Button, Card, Typography, Space } from '@parapet/ui'
 
 import styles from './B2BAppCard.module.css'
 

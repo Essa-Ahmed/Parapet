@@ -9,7 +9,7 @@ import localFont from 'next/font/local'
 import { useMemo } from 'react'
 import { IntlProvider } from 'react-intl'
 
-import { CachePersistorContext } from '@open-condo/apollo'
+import { CachePersistorContext } from '@parapet/apollo'
 
 import { CreateAppContextProvider } from '@/domains/common/components/CreateAppContext'
 import { SeoProvider } from '@/domains/common/components/SeoProvider'
@@ -24,8 +24,8 @@ import type { ReactNode } from 'react'
 
 
 import 'antd/dist/reset.css'
-import '@open-condo/ui/dist/styles.min.css'
-import '@open-condo/ui/style-vars/css'
+import '@parapet/ui/dist/styles.min.css'
+import '@parapet/ui/style-vars/css'
 import 'easymde/dist/easymde.min.css'
 import './global.css'
 

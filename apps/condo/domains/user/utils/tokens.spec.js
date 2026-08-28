@@ -1,6 +1,6 @@
 const { faker } = require('@faker-js/faker')
 
-const { UUID_RE } = require('@open-condo/keystone/test.utils')
+const { UUID_RE } = require('@parapet/keystone/test.utils')
 
 const { generateToken, detectTokenType, TOKEN_TYPES, ABBREVIATION_BY_TOKEN_TYPE } = require('./tokens')
 

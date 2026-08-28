@@ -1,7 +1,7 @@
 import classNames from 'classnames'
 import React from 'react'
 
-import { ChevronRight } from '@open-condo/icons'
+import { ChevronRight } from '@parapet/icons'
 
 type ArrowControlProps = React.HtmlHTMLAttributes<HTMLDivElement> & {
     type: 'next' | 'prev'

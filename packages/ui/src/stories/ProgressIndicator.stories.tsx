@@ -4,7 +4,7 @@ import {
     ProgressIndicator,
     ProgressIndicatorProps,
     ProgressIndicatorStep,
-} from '@open-condo/ui/src'
+} from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

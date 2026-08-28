@@ -6,7 +6,7 @@ const { PrismaAdapter: OriginalPrismaAdapter, PrismaListAdapter, PrismaFieldAdap
 const { Decimal, Relationship } = require('@open-keystone/fields')
 const { mapKeys } = require('@open-keystone/utils')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const _PrismaDecimalInterface = Decimal.adapters.prisma
 const _PrismaRelationshipInterface = Relationship.adapters.prisma

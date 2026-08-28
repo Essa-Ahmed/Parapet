@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { GQLCustomSchema, getById, getByCondition } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { GQLCustomSchema, getById, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@address-service/domains/address/access/ActualizeAddressesService')
 const { mergeAddresses } = require('@address-service/domains/address/utils/mergeAddresses')

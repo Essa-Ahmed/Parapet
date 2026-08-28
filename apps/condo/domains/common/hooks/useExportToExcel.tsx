@@ -3,11 +3,11 @@ import { DocumentNode } from 'graphql'
 import get from 'lodash/get'
 import React, { useCallback } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useLazyQuery } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
-import type { ButtonProps } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useLazyQuery } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
+import type { ButtonProps } from '@parapet/ui'
 
 export type UseExportToExcelInputType = {
     sortBy: string | string[]

@@ -6,7 +6,7 @@ import { ItemId, AddNewItem } from '@open-keystone/app-admin-ui/components'
 import React, { useCallback, useMemo } from 'react'
 import { useLocation } from 'react-router-dom'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 
 
 const SIGNIN_AS_USER_MUTATION = gql`

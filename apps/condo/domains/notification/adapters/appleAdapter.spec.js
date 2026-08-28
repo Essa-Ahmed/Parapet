@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const {
     PUSH_FAKE_TOKEN_SUCCESS,
@@ -29,8 +29,8 @@ const APPLE_TEST_PUSHTOKEN = conf[APPLE_CONFIG_TEST_PUSHTOKEN_ENV] || null
 const APPLE_TEST_VOIP_PUSHTOKEN = conf[APPLE_CONFIG_TEST_VOIP_PUSHTOKEN_ENV] || null
 
 
-jest.mock('@open-condo/config',  () => {
-    const actual = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config',  () => {
+    const actual = jest.requireActual('@parapet/config')
     return {
         ...actual,
         APPS_WITH_DISABLED_NOTIFICATIONS: '["condo.app.clients"]',

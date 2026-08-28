@@ -5,9 +5,9 @@ import get from 'lodash/get'
 import isNull from 'lodash/isNull'
 import React, { CSSProperties, useCallback, useEffect, useMemo } from 'react'
 
-import { QuestionCircle, Settings } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Tooltip } from '@open-condo/ui'
+import { QuestionCircle, Settings } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Tooltip } from '@parapet/ui'
 
 import { FormItemTooltipWrapper } from '@condo/domains/common/components/Form/FormItemTooltipWrapper'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

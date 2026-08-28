@@ -1,13 +1,13 @@
 const { faker } = require('@faker-js/faker')
 
-const { GQLInternalErrorTypes, GQLErrorCode } = require('@open-condo/keystone/errors')
+const { GQLInternalErrorTypes, GQLErrorCode } = require('@parapet/keystone/errors')
 const {
     makeLoggedInAdminClient,
     makeClient,
     expectToThrowGQLErrorToResult,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { STAFF, RESIDENT } = require('@condo/domains/user/constants/common')
 const { SBER_ID_IDP_TYPE } = require('@condo/domains/user/constants/identityProviders')

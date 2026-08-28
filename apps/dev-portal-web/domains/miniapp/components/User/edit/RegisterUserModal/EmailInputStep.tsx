@@ -2,7 +2,7 @@ import { Col, Form, Row } from 'antd'
 import React, { useEffect } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Input, Alert } from '@open-condo/ui'
+import { Input, Alert } from '@parapet/ui'
 
 import { useValidations } from '@/domains/common/hooks/useValidations'
 

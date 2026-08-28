@@ -5,9 +5,9 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import { CSSProperties, useCallback, useEffect, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Radio, RadioGroup, Tabs, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Radio, RadioGroup, Tabs, Typography } from '@parapet/ui'
 
 import { PageHeader, PageWrapper, useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'
 import { useGlobalHints } from '@condo/domains/common/hooks/useGlobalHints'

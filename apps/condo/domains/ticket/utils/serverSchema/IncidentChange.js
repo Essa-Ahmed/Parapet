@@ -1,6 +1,6 @@
 const { get } = require('lodash')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { IncidentChange } = require('./index')
 

@@ -1,8 +1,8 @@
 import classNames from 'classnames'
 import React from 'react'
 
-import { Check } from '@open-condo/icons'
-import { Space, Typography, Tooltip } from '@open-condo/ui/src'
+import { Check } from '@parapet/icons'
+import { Space, Typography, Tooltip } from '@parapet/ui/src'
 
 export type StepItem = {
     title: string

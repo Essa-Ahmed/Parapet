@@ -8,7 +8,7 @@ const {
     makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields, expectToThrowAccessDeniedErrorToObjects,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedToFieldError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { B2CAppIntercomConfig, B2CAppIntercomConfigAdmin, createTestB2CAppIntercomConfig, updateTestB2CAppIntercomConfig } = require('@condo/domains/miniapp/utils/testSchema')
 const { makeClientWithNewRegisteredAndLoggedInUser, makeClientWithSupportUser } = require('@condo/domains/user/utils/testSchema')

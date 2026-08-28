@@ -10,8 +10,8 @@ const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToResult } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { sleep } = require('@condo/domains/common/utils/sleep')
 const {

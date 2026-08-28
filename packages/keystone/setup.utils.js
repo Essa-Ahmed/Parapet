@@ -3,8 +3,8 @@ const connectRedis = require('connect-redis')
 const session = require('express-session')
 const { v5: uuidv5 } = require('uuid')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { FakeDatabaseAdapter, BalancingReplicaKnexAdapter, BalancingReplicaPrismaAdapter, KnexAdapter, PrismaAdapter } = require('./databaseAdapters')
 

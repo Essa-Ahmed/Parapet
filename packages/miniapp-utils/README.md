@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/miniapp-utils?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/miniapp-utils
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/miniapp-utils?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/miniapp-utils
 
-# `@open-condo/miniapp-utils` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/miniapp-utils` [![NPM][npm-badge-link]][npm-pkg-link]
 > A set of helper functions / components / hooks used to build new Parapet apps fast. \
 > \
 > The purpose of this package is to take away from you the tedious code
@@ -38,17 +38,17 @@
 
 #### Install all (NPM)
 ```bash
-npm i @open-condo/miniapp-utils react react-dom @apollo/client
+npm i @parapet/miniapp-utils react react-dom @apollo/client
 ```
 
 #### Install all (Yarn)
 ```bash
-yarn add @open-condo/miniapp-utils react react-dom @apollo/client
+yarn add @parapet/miniapp-utils react react-dom @apollo/client
 ```
 
 ## Usage
 You can import needed helpers / hooks / components by its name
 ```typescript
-import { isDebug, isSSR } from '@open-condo/miniapp-utils/helpers/environment'
-import { usePrevious } from '@open-condo/miniapp-utils/hooks/usePrevious'
+import { isDebug, isSSR } from '@parapet/miniapp-utils/helpers/environment'
+import { usePrevious } from '@parapet/miniapp-utils/hooks/usePrevious'
 ```

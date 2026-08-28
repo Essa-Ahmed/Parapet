@@ -1,4 +1,4 @@
 #!/usr/bin/env node
 
-const { createschema } = require('@open-condo/codegen')
+const { createschema } = require('@parapet/codegen')
 createschema(process.argv)

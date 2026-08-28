@@ -1,6 +1,6 @@
 import { PaymentWhereInput, PaymentsFileWhereInput } from '@app/condo/schema'
 
-import { useQuery } from '@open-condo/next/apollo'
+import { useQuery } from '@parapet/next/apollo'
 
 import { SUM_PAYMENTS_QUERY } from '@condo/domains/acquiring/gql'
 

@@ -4,14 +4,14 @@
 
 const dayjs = require('dayjs')
 
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
-const { catchErrorFrom } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_STATUSES } = require('@condo/domains/miniapp/constants')
 const {

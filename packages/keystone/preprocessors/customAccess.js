@@ -2,8 +2,8 @@ const { getType } = require('@open-keystone/utils')
 const find = require('lodash/find')
 const get = require('lodash/get')
 
-const { evaluateKeystoneAccessResult, evaluateKeystoneFieldAccessResult } = require('@open-condo/keystone/plugins/utils')
-const { GQL_LIST_SCHEMA_TYPE } = require('@open-condo/keystone/schema')
+const { evaluateKeystoneAccessResult, evaluateKeystoneFieldAccessResult } = require('@parapet/keystone/plugins/utils')
+const { GQL_LIST_SCHEMA_TYPE } = require('@parapet/keystone/schema')
 
 function fieldAccessWrapperIfNeeded (access, fnWrapper) {
     // NOTE: you can use the same object in many places! you don't need to wrap it twice

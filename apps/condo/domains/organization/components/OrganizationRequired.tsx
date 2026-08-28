@@ -3,9 +3,9 @@ import { Typography } from 'antd'
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { AccessDeniedPage } from '@condo/domains/common/components/containers/AccessDeniedPage'
 import { AuthRequired } from '@condo/domains/common/components/containers/AuthRequired'

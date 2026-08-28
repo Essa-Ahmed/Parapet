@@ -4,9 +4,9 @@
 
 const Big = require('big.js')
 
-const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@open-condo/keystone/databaseAdapters/utils')
-const { GQLError } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getSchemaCtx, allItemsQueryByChunks } = require('@open-condo/keystone/schema')
+const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@parapet/keystone/databaseAdapters/utils')
+const { GQLError } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getSchemaCtx, allItemsQueryByChunks } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/SumBillingReceiptsService')
 const { PERIOD_REGEX } = require('@condo/domains/billing/constants/constants')

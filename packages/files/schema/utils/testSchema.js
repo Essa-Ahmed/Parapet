@@ -1,5 +1,5 @@
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
 
 const { FILE_RECORD_ATTACHMENTS, FILE_RECORD_META_FIELDS } = require('../models/FileRecord')
 

@@ -1,5 +1,5 @@
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { find } = require('@open-condo/keystone/schema')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     CONTEXT_FINISHED_STATUS: ACQUIRING_CONTEXT_FINISHED_STATUS,

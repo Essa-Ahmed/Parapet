@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeClient, expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+const { makeClient, expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 
 const {
     CONFIRM_PHONE_ACTION_TTL_IN_SEC,

@@ -3,9 +3,9 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Check, Trash, Close } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Button, Typography, Modal } from '@open-condo/ui'
+import { Check, Trash, Close } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Button, Typography, Modal } from '@parapet/ui'
 
 import { HighlightedText } from '@/domains/common/components/HighlightedText'
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'

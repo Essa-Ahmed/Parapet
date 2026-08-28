@@ -9,8 +9,8 @@ import {
     SelectProps,
     CheckboxProps,
     TableColumn,
-} from '@open-condo/ui/src'
-import type { FilterComponent, FilterConfig } from '@open-condo/ui/src/components/Table/types'
+} from '@parapet/ui/src'
+import type { FilterComponent, FilterConfig } from '@parapet/ui/src/components/Table/types'
 
 type OptionType = {
     label: string

@@ -2,9 +2,9 @@ const dayjs = require('dayjs')
 const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask, createCronTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask, createCronTask } = require('@parapet/keystone/tasks')
 
 const { BANK_SYNC_TASK_STATUS } = require('@condo/domains/banking/constants')
 const { BankSyncTask } = require('@condo/domains/banking/utils/serverSchema')

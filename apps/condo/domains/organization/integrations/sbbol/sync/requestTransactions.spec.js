@@ -5,7 +5,7 @@ const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { BANK_INTEGRATION_IDS } = require('@condo/domains/banking/constants')
 const { BankAccount, BankIntegrationAccountContext, BankIntegration } = require('@condo/domains/banking/utils/testSchema')

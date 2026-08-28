@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { Sparkles } from '@open-condo/icons'
-import { Button, ButtonProps } from '@open-condo/ui'
+import { Sparkles } from '@parapet/icons'
+import { Button, ButtonProps } from '@parapet/ui'
 
 import styles from './AIFlowButton.module.css'
 

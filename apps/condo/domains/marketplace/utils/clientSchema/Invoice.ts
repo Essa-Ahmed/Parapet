@@ -15,7 +15,7 @@ import isUndefined from 'lodash/isUndefined'
 import omit from 'lodash/omit'
 import pickBy from 'lodash/pickBy'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { NEW_CONTACT_NAME_FORM_ITEM_NAME } from '@condo/domains/contact/components/ContactsEditor/NewContactFields'
 import { INVOICE_PAYMENT_TYPES, INVOICE_STATUSES } from '@condo/domains/marketplace/constants'

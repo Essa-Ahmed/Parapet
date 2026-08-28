@@ -11,8 +11,8 @@ jest.mock('@condo/domains/acquiring/tasks', () => ({
     },
 }))
 
-jest.mock('@open-condo/keystone/schema', () => {
-    const actual = jest.requireActual('@open-condo/keystone/schema')
+jest.mock('@parapet/keystone/schema', () => {
+    const actual = jest.requireActual('@parapet/keystone/schema')
 
     return {
         ...actual,
@@ -22,7 +22,7 @@ jest.mock('@open-condo/keystone/schema', () => {
 
 const { faker } = require('@faker-js/faker')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { sendPaymentStatusChangeWebhook } = require('@condo/domains/acquiring/tasks')
 

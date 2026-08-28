@@ -1,8 +1,8 @@
 import React from 'react'
 
-import * as condoIcons from '@open-condo/icons'
-import { Tag as Component } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+import * as condoIcons from '@parapet/icons'
+import { Tag as Component } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

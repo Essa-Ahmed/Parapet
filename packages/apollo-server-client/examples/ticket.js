@@ -3,7 +3,7 @@ const { resolve } = require('path')
 
 const { gql } = require('graphql-tag')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { ApolloServerClient } = require('../index')
 

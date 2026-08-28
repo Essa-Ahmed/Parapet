@@ -1,4 +1,5 @@
 version: '3.8'
+name: parapet
 x-postgres-common:
   &postgres-common
   image: ${REGISTRY}postgres:16.8

@@ -1,10 +1,10 @@
 const { get } = require('lodash')
 
-const { execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getById } = require('@open-condo/keystone/schema')
+const { execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getById } = require('@parapet/keystone/schema')
 
 const { DEFAULT_ROLES } = require('../../constants/common')
 const { Organization, OrganizationEmployee } = require('../../gql')

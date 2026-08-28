@@ -1,6 +1,6 @@
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const access = require('@open-condo/webhooks/schema/access/Webhook')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const access = require('@parapet/webhooks/schema/access/Webhook')
 
 const Webhook = new GQLListSchema('Webhook', {
     schemaDoc: 'Webhooks are a way that the APP can send automated web callback with some messages ' +

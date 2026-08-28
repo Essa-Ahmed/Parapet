@@ -1,6 +1,6 @@
 const isEqual = require('lodash/isEqual')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { User } = require('@address-service/domains/user/utils/serverSchema')
 

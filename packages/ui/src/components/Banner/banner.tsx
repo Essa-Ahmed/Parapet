@@ -1,7 +1,7 @@
 import classNames from 'classnames'
 import React, { useCallback } from 'react'
 
-import { ChevronRight } from '@open-condo/icons'
+import { ChevronRight } from '@parapet/icons'
 
 import { colors } from '../../colors'
 import { sendAnalyticsClickEvent } from '../_utils/analytics'

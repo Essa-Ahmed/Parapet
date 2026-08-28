@@ -4,8 +4,8 @@
 
 const { map } = require('lodash')
 
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj } = require('@parapet/keystone/test.utils')
 
 const { BankIntegration, createTestBankIntegration, updateTestBankIntegration } = require('@condo/domains/banking/utils/testSchema')
 const { makeClientWithNewRegisteredAndLoggedInUser } = require('@condo/domains/user/utils/testSchema')

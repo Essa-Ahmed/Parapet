@@ -2,9 +2,9 @@ import { Radio as DefaultRadio } from 'antd'
 import classNames from 'classnames'
 import React, { useState, useCallback } from 'react'
 
-import { ChevronDown } from '@open-condo/icons'
-import { Radio, Typography, Space } from '@open-condo/ui/src'
-import type { RadioProps } from '@open-condo/ui/src'
+import { ChevronDown } from '@parapet/icons'
+import { Radio, Typography, Space } from '@parapet/ui/src'
+import type { RadioProps } from '@parapet/ui/src'
 
 import type { RadioGroupProps as DefaultRadioGroupProps } from 'antd'
 

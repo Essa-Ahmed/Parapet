@@ -1,4 +1,4 @@
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 const { canExecuteServiceAsB2CAppServiceUser } = require('@condo/domains/miniapp/utils/b2cAppServiceUserAccess/server.utils')
 const { SERVICE } = require('@condo/domains/user/constants/common')

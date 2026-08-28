@@ -3,16 +3,16 @@ import { Col, FormInstance, notification, Row, Form } from 'antd'
 import classNames from 'classnames'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { CheckCircle, Copy, Sparkles } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { CheckCircle, Copy, Sparkles } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
 import {
     Button,
     Input,
     RichTextAreaProps,
     Tooltip,
     Typography,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import AIInputNotification from '@condo/domains/ai/components/AIInputNotification'
 import { FLOW_TYPES } from '@condo/domains/ai/constants'

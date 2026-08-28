@@ -21,7 +21,7 @@ import type {
     CloseModalWindowParams,
     CondoBridgeResultResponseEvent,
     AnyRequestMethodName,
-} from '@open-condo/bridge'
+} from '@parapet/bridge'
 
 
 import { isSafeUrl } from '../../urls'

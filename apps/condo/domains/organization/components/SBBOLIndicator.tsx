@@ -2,7 +2,7 @@ import { Organization } from '@app/condo/schema'
 import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 
-import { Sber } from '@open-condo/icons'
+import { Sber } from '@parapet/icons'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 import { colors } from '@condo/domains/common/constants/style'

@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { getUrlMeta } from '@open-condo/miniapp-utils/helpers/urls'
+import { getUrlMeta } from '@parapet/miniapp-utils/helpers/urls'
 
 import { isValidPassword } from '@dev-portal-api/domains/user/utils/password'
 import { normalizePhone } from '@dev-portal-api/domains/user/utils/phone'

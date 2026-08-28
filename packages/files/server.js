@@ -3,9 +3,9 @@ const { Readable } = require('stream')
 const FormData = require('form-data')
 const jwt = require('jsonwebtoken')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { parseAndValidateFileMetaSignature, validateFileUploadSignature, processFileUpload, processFileAttach } = require('./utils')
 

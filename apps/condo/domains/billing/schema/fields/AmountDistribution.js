@@ -8,9 +8,9 @@ const {
     getVorItems,
     hasFeePayers,
     areAllRecipientsUnique,
-} = require('@open-condo/billing/utils/paymentSplitter')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { find } = require('@open-condo/keystone/schema')
+} = require('@parapet/billing/utils/paymentSplitter')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     RECIPIENT_FIELD_NAME,
@@ -107,11 +107,11 @@ const ajv = new Ajv()
 const feeDistributionJsonSchema = {
     type: 'object',
     /**
-     * @see {import('@open-condo/billing/utils/paymentSplitter').TDistribution}
+     * @see {import('@parapet/billing/utils/paymentSplitter').TDistribution}
      */
     properties: {
         /**
-         * @see {import('@open-condo/billing/utils/paymentSplitter').TRecipient}
+         * @see {import('@parapet/billing/utils/paymentSplitter').TRecipient}
          */
         recipient: RecipientSchema,
         amount: { type: 'string' },

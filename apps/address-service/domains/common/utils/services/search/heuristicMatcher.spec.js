@@ -5,7 +5,7 @@
 const index = require('@app/address-service/index')
 const { faker } = require('@faker-js/faker')
 
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { Address: AddressServerUtils, AddressHeuristic: AddressHeuristicServerUtils } = require('@address-service/domains/address/utils/serverSchema')
 const { createTestAddress, createTestAddressHeuristic } = require('@address-service/domains/address/utils/testSchema')

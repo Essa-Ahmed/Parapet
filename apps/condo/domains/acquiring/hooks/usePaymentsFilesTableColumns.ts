@@ -2,7 +2,7 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { getPaymentsFileStatusRender } from '@condo/domains/acquiring/utils/clientSchema/Renders'
 import {

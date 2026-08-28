@@ -1,4 +1,4 @@
-const { generateServerUtils } = require('@open-condo/codegen/generate.server.utils')
+const { generateServerUtils } = require('@parapet/codegen/generate.server.utils')
 
 const FileRecord = generateServerUtils('FileRecord')
 

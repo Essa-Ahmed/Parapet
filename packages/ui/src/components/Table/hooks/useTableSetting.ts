@@ -2,12 +2,12 @@ import { RowData, ColumnDef } from '@tanstack/react-table'
 import debounce from 'lodash/debounce'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 
-import { DEFAULT_MIN_SIZE, DEBOUNCE_SETTINGS_SAVE } from '@open-condo/ui/src/components/Table/constants'
-import { useColumnOrder } from '@open-condo/ui/src/components/Table/hooks/useColumnOrder'
-import { useColumnSizing } from '@open-condo/ui/src/components/Table/hooks/useColumnSizing'
-import { useColumnVisibility } from '@open-condo/ui/src/components/Table/hooks/useColumnVisibility'
-import { ColumnDefWithId, TableSettings } from '@open-condo/ui/src/components/Table/types'
-import { getStorage, saveStorage } from '@open-condo/ui/src/components/Table/utils/storage'
+import { DEFAULT_MIN_SIZE, DEBOUNCE_SETTINGS_SAVE } from '@parapet/ui/src/components/Table/constants'
+import { useColumnOrder } from '@parapet/ui/src/components/Table/hooks/useColumnOrder'
+import { useColumnSizing } from '@parapet/ui/src/components/Table/hooks/useColumnSizing'
+import { useColumnVisibility } from '@parapet/ui/src/components/Table/hooks/useColumnVisibility'
+import { ColumnDefWithId, TableSettings } from '@parapet/ui/src/components/Table/types'
+import { getStorage, saveStorage } from '@parapet/ui/src/components/Table/utils/storage'
 
 interface UsePersistentTableStateProps<TData extends RowData = RowData> {
     storageKey: string

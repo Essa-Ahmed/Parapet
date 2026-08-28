@@ -3,11 +3,11 @@
  */
 const { get, set } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getByCondition, getById, find } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getByCondition, getById, find } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
+const { i18n } = require('@parapet/locales/loader')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { ACQUIRING_INTEGRATION_ONLINE_PROCESSING_TYPE } = require('@condo/domains/acquiring/constants/integration')

@@ -7,7 +7,7 @@ const path = require('path')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
@@ -22,7 +22,7 @@ const {
     DATETIME_RE,
     expectToThrowValidationFailureError,
     expectToThrowGQLError, catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SENDING_DELAY_SEC } = require('@condo/domains/news/constants/common')
 const {

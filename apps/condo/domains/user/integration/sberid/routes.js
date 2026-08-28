@@ -1,9 +1,9 @@
 const { isNil } = require('lodash')
 const { generators } = require('openid-client')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { RESIDENT, SBER_ID_SESSION_KEY } = require('@condo/domains/user/constants/common')
 const { SberIdIdentityIntegration } = require('@condo/domains/user/integration/sberid/SberIdIdentityIntegration')

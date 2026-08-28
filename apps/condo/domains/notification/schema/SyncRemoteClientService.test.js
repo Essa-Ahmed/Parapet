@@ -6,9 +6,9 @@ const { faker } = require('@faker-js/faker')
 const omit = require('lodash/omit')
 const pick = require('lodash/pick')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { makeClient, makeLoggedInClient, makeLoggedInAdminClient, expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { makeClient, makeLoggedInClient, makeLoggedInAdminClient, expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { PUSH_TYPE_SILENT_DATA, DEVICE_PLATFORM_IOS, DEVICE_PLATFORM_ANDROID, PUSH_TRANSPORT_FIREBASE, PUSH_TRANSPORT_APPLE } = require('@condo/domains/notification/constants/constants')
 const { ERRORS } = require('@condo/domains/notification/schema/SyncRemoteClientService')

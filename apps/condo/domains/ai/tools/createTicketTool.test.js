@@ -3,7 +3,7 @@
  * every other domain schema test in this codebase: real GraphQL calls (via execGqlAsUser, in
  * this tool's case) against a real Postgres/Redis, no mocked resolvers.
  */
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { createCreateTicketTool } = require('@condo/domains/ai/tools/createTicketTool')
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')

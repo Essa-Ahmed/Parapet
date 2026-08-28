@@ -5,8 +5,8 @@
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const {
     getEmployedOrRelatedOrganizationsByPermissions,

@@ -1,7 +1,7 @@
 import withLess from 'next-with-less'
 
-import conf from '@open-condo/config'
-import { nextCamelCaseCSSModulesTransform } from '@open-condo/miniapp-utils/helpers/webpack'
+import conf from '@parapet/config'
+import { nextCamelCaseCSSModulesTransform } from '@parapet/miniapp-utils/helpers/webpack'
 
 import { antGlobalVariables } from '@app/condo/domains/common/constants/style'
 import { DEFAULT_LOCALE } from '@miniapp/domains/common/constants'
@@ -18,8 +18,8 @@ const defaultLocale = DEFAULT_LOCALE
 
 const nextConfig: NextConfig = {
     transpilePackages: [
-        '@open-condo/codegen',
-        '@open-condo/next',
+        '@parapet/codegen',
+        '@parapet/next',
         '@app/condo',
         '@miniapp/domains',
     ],

@@ -5,9 +5,9 @@ const dayjs = require('dayjs')
 const { filter, flatMap, map, omit, pick, uniq } = require('lodash')
 
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { ACQUIRING_INTEGRATION_ONLINE_PROCESSING_TYPE } = require('@condo/domains/acquiring/constants/integration')

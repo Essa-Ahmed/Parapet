@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { RESIDENT_COMMENT_TYPE, ORGANIZATION_COMMENT_TYPE } = require('@condo/domains/ticket/constants')
 const { sendTicketCommentCreatedNotifications } = require('@condo/domains/ticket/tasks')

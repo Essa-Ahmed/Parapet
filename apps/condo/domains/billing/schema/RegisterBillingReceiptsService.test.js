@@ -7,7 +7,7 @@ const dayjs = require('dayjs')
 
 const {
     catchErrorFrom, expectToThrowAuthenticationErrorToResult, expectToThrowAccessDeniedErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     BILLING_ACCOUNT_OWNER_TYPE_COMPANY,

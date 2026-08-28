@@ -2,8 +2,8 @@ const path = require('path')
 
 const toString = require('lodash/toString')
 
-const { getExecutionContext } = require('@open-condo/keystone/executionContext')
-const { graphqlCtx } = require('@open-condo/keystone/KSv5v6/utils/graphqlCtx')
+const { getExecutionContext } = require('@parapet/keystone/executionContext')
+const { graphqlCtx } = require('@parapet/keystone/KSv5v6/utils/graphqlCtx')
 
 const { KNOWN_FIELDS } = require('./serializers')
 

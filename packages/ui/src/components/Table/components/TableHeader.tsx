@@ -10,14 +10,14 @@ import {
     SortDesc, 
     Filter, 
     Close,
-} from '@open-condo/icons'
-import { Button, Dropdown } from '@open-condo/ui/src'
-import { ColumnSettings } from '@open-condo/ui/src/components/Table/components/ColumnSettings'
-import { DROPDOWN_TRIGGER_CLICK, DROPDOWN_TRIGGER_HOVER } from '@open-condo/ui/src/components/Table/constants'
+} from '@parapet/icons'
+import { Button, Dropdown } from '@parapet/ui/src'
+import { ColumnSettings } from '@parapet/ui/src/components/Table/components/ColumnSettings'
+import { DROPDOWN_TRIGGER_CLICK, DROPDOWN_TRIGGER_HOVER } from '@parapet/ui/src/components/Table/constants'
 import type { 
     TableLabels, 
     ColumnDefWithId,
-} from '@open-condo/ui/src/components/Table/types'
+} from '@parapet/ui/src/components/Table/types'
 
 
 type TableHeaderProps<TData> = Readonly<{

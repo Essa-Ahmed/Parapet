@@ -10,10 +10,10 @@ import { TicketWhereInput } from '@app/condo/schema'
 import { createContext, useCallback, useContext, useMemo } from 'react'
 import React from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 import { TICKET_OBSERVERS } from '@condo/domains/common/constants/featureflags'
 import {

@@ -1,9 +1,9 @@
 const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const { BANK_INTEGRATION_IDS } = require('@condo/domains/banking/constants')
 const { BankIntegration } = require('@condo/domains/banking/utils/serverSchema')

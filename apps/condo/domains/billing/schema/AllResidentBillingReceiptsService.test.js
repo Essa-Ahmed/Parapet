@@ -8,7 +8,7 @@ const { faker } = require('@faker-js/faker')
 const Big = require('big.js')
 const dayjs = require('dayjs')
 
-const { DATETIME_RE } = require('@open-condo/keystone/test.utils')
+const { DATETIME_RE } = require('@parapet/keystone/test.utils')
 
 const {
     CONTEXT_FINISHED_STATUS: ACQUIRING_CONTEXT_FINISHED_STATUS,

@@ -5,7 +5,7 @@ import isNull from 'lodash/isNull'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { SettingCard } from '@condo/domains/common/components/settings/SettingCard'
 import { TICKET_DEFAULT_DEADLINE_DURATION_FIELDS } from '@condo/domains/ticket/constants/common'

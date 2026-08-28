@@ -6,8 +6,8 @@
 
 const { get } = require('lodash')
 
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { REGISTER_RESIDENT_MUTATION } = require('@condo/domains/property/gql')
 const { SUGGEST_SERVICE_PROVIDER_QUERY } = require('@condo/domains/resident/gql')

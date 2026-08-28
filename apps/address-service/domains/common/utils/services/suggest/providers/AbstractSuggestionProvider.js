@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { suggestionContexts } = require('@address-service/domains/common/constants/contexts')
 

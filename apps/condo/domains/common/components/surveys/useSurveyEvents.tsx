@@ -1,7 +1,7 @@
 import { Survey } from 'posthog-js'
 import { useCallback } from 'react'
 
-import { SurveyResponse } from '@open-condo/surveys'
+import { SurveyResponse } from '@parapet/surveys'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 

@@ -1,6 +1,6 @@
 const {
     expectToThrowAccessDeniedErrorToResult, makeClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS: BILLING_CONTEXT_FINISHED_STATUS } = require('@condo/domains/billing/constants/constants')
 const { registerBillingReceiptsByTestClient } = require('@condo/domains/billing/utils/testSchema')

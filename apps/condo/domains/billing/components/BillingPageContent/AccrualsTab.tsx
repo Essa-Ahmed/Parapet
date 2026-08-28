@@ -2,7 +2,7 @@ import { Row, Col } from 'antd'
 import get from 'lodash/get'
 import React from 'react'
 
-import { Alert, ActionBar } from '@open-condo/ui'
+import { Alert, ActionBar } from '@parapet/ui'
 
 
 import { useBillingAndAcquiringContexts } from './ContextProvider'

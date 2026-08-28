@@ -3,12 +3,12 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
-jest.mock('@open-condo/keystone/schema', () => ({
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
+jest.mock('@parapet/keystone/schema', () => ({
     getSchemaCtx: jest.fn().mockResolvedValue({ keystone: {} }),
     getById: jest.fn(),
 }))
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 // Use real EncryptionManager to encrypt test secrets
 const encryptionManager = new EncryptionManager()

@@ -6,21 +6,21 @@ const Big = require('big.js')
 const dayjs = require('dayjs')
 const { pick } = require('lodash')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { fetch } = require('@open-condo/keystone/fetch')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { fetch } = require('@parapet/keystone/fetch')
 const {
     makeClient,
     makeLoggedInAdminClient,
     UUID_RE,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowValidationFailureError, catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
-const { expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const {

@@ -2,7 +2,7 @@
  * Utility function to find matching pricing rule for an organization
  */
 
-const { itemsQuery } = require('@open-condo/keystone/schema')
+const { itemsQuery } = require('@parapet/keystone/schema')
 
 const { evaluateConditions } = require('./conditionsEvaluator')
 

@@ -1,6 +1,6 @@
 const { get, uniq, isArray } = require('lodash')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     checkPermissionsInEmployedOrRelatedOrganizations,

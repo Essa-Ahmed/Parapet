@@ -2,9 +2,9 @@ import { useGetLastFailedPaymentContextQuery } from '@app/condo/gql'
 import getConfig from 'next/config'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Alert, Typography, Space } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Alert, Typography, Space } from '@parapet/ui'
 
 import { SUBSCRIPTION_CONTEXT_STATUS } from '@condo/domains/subscription/constants'
 

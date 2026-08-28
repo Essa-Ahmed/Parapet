@@ -1,7 +1,7 @@
 const path = require('path')
 
-const conf = require('@open-condo/config')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const conf = require('@parapet/config')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { AcquiringIntegration, AcquiringIntegrationContext } = require('@condo/domains/acquiring/utils/serverSchema')

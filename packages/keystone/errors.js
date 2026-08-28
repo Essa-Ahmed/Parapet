@@ -4,7 +4,7 @@
  *
  * @example
  * ```js
- * const { GQLError, GQLErrorCode } = require('@open-condo/keystone/errors')
+ * const { GQLError, GQLErrorCode } = require('@parapet/keystone/errors')
  *
  * // Declare all errors, that can be thrown by a custom action, implemented below
  * const ERRORS = {
@@ -64,9 +64,9 @@
 const cuid = require('cuid')
 const { cloneDeep, template, templateSettings, isArray, isEmpty, isObject, isError, every } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
-const { getTranslations } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
+const { getTranslations } = require('@parapet/locales/loader')
 
 const { getLogger } = require('./logging')
 const { GQLErrorCode, GQLInternalErrorTypes, HTTPStatusByGQLErrorCode } = require('./utils/errors/constants')

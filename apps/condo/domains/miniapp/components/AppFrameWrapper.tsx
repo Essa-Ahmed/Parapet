@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 const TAG_ID = 'condo-app-frame-wrapper-styles'
 const COUNTER_DATA_ATTR_NAME = 'data-same-style-requests-counter'

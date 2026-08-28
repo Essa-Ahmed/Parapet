@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 
-const { find } = require('@open-condo/keystone/schema')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { find } = require('@parapet/keystone/schema')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const publishNewsItemSharing = require('./publishNewsItemSharing')
 

@@ -1,8 +1,8 @@
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 
 const CancelStatusModal = ({ open, onCancel, onButtonClick }) => {

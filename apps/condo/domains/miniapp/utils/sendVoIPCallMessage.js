@@ -3,9 +3,9 @@ const get = require('lodash/get')
 const omit = require('lodash/omit')
 const { z } = require('zod')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, NOT_FOUND } } = require('@open-condo/keystone/errors')
-const { getByCondition, find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, NOT_FOUND } } = require('@parapet/keystone/errors')
+const { getByCondition, find } = require('@parapet/keystone/schema')
 
 const {
     DEFAULT_NOTIFICATION_WINDOW_MAX_COUNT,

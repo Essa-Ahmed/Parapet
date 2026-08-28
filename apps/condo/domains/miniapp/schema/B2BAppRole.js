@@ -5,10 +5,10 @@
 const Ajv = require('ajv')
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { getById, getByCondition, find } = require('@open-condo/keystone/schema')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { getById, getByCondition, find } = require('@parapet/keystone/schema')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')
 const { getGQLErrorValidator } = require('@condo/domains/common/schema/json.utils')

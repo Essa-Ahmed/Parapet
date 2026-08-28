@@ -802,8 +802,8 @@ jobs:
         run: |
           npm i -g turbo
           yarn install --immutable
-      - name: Run @open-condo/migrator tests
-        run: yarn workspace @open-condo/migrator test
+      - name: Run @parapet/migrator tests
+        run: yarn workspace @parapet/migrator test
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
           PROMETHEUS_USER: ${{ secrets.K6_PROMETHEUS_USER }}
@@ -829,8 +829,8 @@ jobs:
         run: |
           npm i -g turbo
           yarn install --immutable
-      - name: Run @open-condo/miniapp-utils tests
-        run: yarn workspace @open-condo/miniapp-utils test
+      - name: Run @parapet/miniapp-utils tests
+        run: yarn workspace @parapet/miniapp-utils test
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
           PROMETHEUS_USER: ${{ secrets.K6_PROMETHEUS_USER }}
@@ -1041,7 +1041,7 @@ jobs:
           npm i -g turbo
           yarn install --immutable
       - name: Test webhooks utils
-        run: yarn workspace @open-condo/webhooks test
+        run: yarn workspace @parapet/webhooks test
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
           PROMETHEUS_USER: ${{ secrets.K6_PROMETHEUS_USER }}

@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { GET_USER_EMAIL_QUERY } = require('@dev-portal-api/domains/common/gql')
 const { productionClient, developmentClient } = require('@dev-portal-api/domains/common/utils/serverClients')

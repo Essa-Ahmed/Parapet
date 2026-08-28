@@ -1,8 +1,8 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { WebhookGQL, WebhookSubscriptionGQL, WebhookPayloadGQL } = require('@open-condo/webhooks/schema/gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { WebhookGQL, WebhookSubscriptionGQL, WebhookPayloadGQL } = require('@parapet/webhooks/schema/gql')
 
 const Webhook = generateGQLTestUtils(WebhookGQL)
 const WebhookSubscription = generateGQLTestUtils(WebhookSubscriptionGQL)

@@ -7,7 +7,7 @@ const { gql } = require('graphql-tag')
 const get = require('lodash/get')
 const pick = require('lodash/pick')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     NUMBER_RE, UUID_RE, DATETIME_RE,
     makeClient, makeLoggedInAdminClient, waitFor,
@@ -20,7 +20,7 @@ const {
     expectToThrowGQLError,
     expectValuesOfCommonFields,
     setFeatureFlag,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { WRONG_VALUE } = require('@app/condo/domains/common/constants/errors')
 const { SKIP_DAILY_TICKET_LIMIT, SKIP_DAILY_SAME_TICKET_LIMIT } = require('@condo/domains/common/constants/featureflags')

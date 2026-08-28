@@ -11,7 +11,7 @@ const {
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowGQLError,
     expectToThrowUniqueConstraintViolationError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     PaymentStatusChangeWebhookUrl,

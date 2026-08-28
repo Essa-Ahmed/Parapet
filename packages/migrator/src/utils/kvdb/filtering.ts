@@ -1,6 +1,6 @@
 import type { PackageInfoWithLocation } from '@/utils/packages'
 
-const DEPS_TO_DETECT = ['ioredis', '@open-condo/keystone']
+const DEPS_TO_DETECT = ['ioredis', '@parapet/keystone']
 
 export function isAppUsingKV (pkg: PackageInfoWithLocation): boolean {
     const devDeps = Object.keys(pkg.devDependencies || {})

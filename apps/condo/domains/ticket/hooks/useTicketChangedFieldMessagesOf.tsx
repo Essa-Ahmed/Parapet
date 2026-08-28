@@ -17,8 +17,8 @@ import isNull from 'lodash/isNull'
 import Link from 'next/link'
 import React, { ComponentProps, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
 
 import { ChangeHistory } from '@condo/domains/common/components/ChangeHistory'
 import { SafeUserMention } from '@condo/domains/common/components/ChangeHistory/SafeUserMention'

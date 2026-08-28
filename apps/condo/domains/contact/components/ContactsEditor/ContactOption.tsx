@@ -2,8 +2,8 @@ import { Contact as ContactType } from '@app/condo/schema'
 import { Col, Row, Form, RowProps, FormItemProps } from 'antd'
 import React, { CSSProperties, useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Radio, Space } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Radio, Space } from '@parapet/ui'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

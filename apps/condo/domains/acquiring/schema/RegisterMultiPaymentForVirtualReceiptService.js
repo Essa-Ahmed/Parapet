@@ -4,9 +4,9 @@
 const Big = require('big.js')
 const { get, isNil } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { checkDvAndSender } = require('@open-condo/keystone/plugins/dvAndSender')
-const { getByCondition, GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { checkDvAndSender } = require('@parapet/keystone/plugins/dvAndSender')
+const { getByCondition, GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/RegisterMultiPaymentForVirtualReceiptService')
 const {

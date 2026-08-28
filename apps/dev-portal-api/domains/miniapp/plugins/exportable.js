@@ -1,5 +1,5 @@
-const { userIsAdminOrIsSupport } = require('@open-condo/keystone/access')
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
+const { userIsAdminOrIsSupport } = require('@parapet/keystone/access')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
 
 const { getEnvironmentalFields } = require('@dev-portal-api/domains/miniapp/schema/fields/environmental')
 

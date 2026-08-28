@@ -2,7 +2,7 @@ import Image from 'next/image'
 import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
-import { Card, Typography } from '@open-condo/ui'
+import { Card, Typography } from '@parapet/ui'
 
 import { B2C_LOGO_SIZE } from '@/domains/miniapp/constants/common'
 

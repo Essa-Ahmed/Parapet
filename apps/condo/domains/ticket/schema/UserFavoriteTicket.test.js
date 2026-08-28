@@ -4,7 +4,7 @@
 
 const dayjs = require('dayjs')
 
-const { UUID_RE, expectToThrowAccessDeniedErrorToObj, expectToThrowUniqueConstraintViolationError } = require('@open-condo/keystone/test.utils')
+const { UUID_RE, expectToThrowAccessDeniedErrorToObj, expectToThrowUniqueConstraintViolationError } = require('@parapet/keystone/test.utils')
 
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')
 const { UserFavoriteTicket, createTestUserFavoriteTicket, updateTestUserFavoriteTicket, createTestTicket } = require('@condo/domains/ticket/utils/testSchema')

@@ -1,8 +1,8 @@
 import { Row, Col } from 'antd'
 import React from 'react'
 
-import { Paperclip } from '@open-condo/icons'
-import { Typography } from '@open-condo/ui'
+import { Paperclip } from '@parapet/icons'
+import { Typography } from '@parapet/ui'
 
 import styles from './DocumentsPreview.module.css'
 

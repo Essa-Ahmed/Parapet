@@ -1,6 +1,6 @@
 import React, { MouseEventHandler } from 'react'
 
-import { IconProps } from '@open-condo/icons'
+import { IconProps } from '@parapet/icons'
 
 import { CARD_CLASS_PREFIX } from './constants'
 

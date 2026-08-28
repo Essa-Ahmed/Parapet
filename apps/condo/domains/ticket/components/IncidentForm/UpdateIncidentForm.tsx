@@ -8,10 +8,10 @@ import dayjs from 'dayjs'
 import { useRouter } from 'next/router'
 import React, { ComponentProps, useCallback, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button } from '@parapet/ui'
 
 import LoadingOrErrorPage from '@condo/domains/common/components/containers/LoadingOrErrorPage'
 

@@ -4,8 +4,8 @@ const path = require('path')
 const { File } = require('@open-keystone/fields')
 const { LocalFileAdapter } = require('@open-keystone/file-adapters')
 
-const { SberCloudFileAdapter } = require('@open-condo/keystone/fileAdapter/sberCloudFileAdapter')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { SberCloudFileAdapter } = require('@parapet/keystone/fileAdapter/sberCloudFileAdapter')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const APPS = ['condo']
 const excludedManyRelationshipCheckLists = ['MultiPayment', 'Ticket']

@@ -1,10 +1,10 @@
-jest.mock('@open-condo/keystone/fetch', () => ({ fetch: jest.fn() }))
+jest.mock('@parapet/keystone/fetch', () => ({ fetch: jest.fn() }))
 
 const { EventEmitter } = require('events')
 const https = require('https')
 const { Readable } = require('stream')
 
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const {
     EmailAdapter,

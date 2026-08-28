@@ -3,9 +3,9 @@ const cloneDeep = require('lodash/cloneDeep')
 const get = require('lodash/get')
 const isEqual = require('lodash/isEqual')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const {
     BankAccount, BankAccountReportTask, BankAccountReport,

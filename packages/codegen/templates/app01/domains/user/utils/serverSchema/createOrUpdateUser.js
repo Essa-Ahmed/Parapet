@@ -1,6 +1,6 @@
 const isEqual = require('lodash/isEqual')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { User } = require('./index')
 

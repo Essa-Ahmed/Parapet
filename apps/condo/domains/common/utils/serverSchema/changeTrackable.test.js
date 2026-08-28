@@ -1,5 +1,5 @@
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const { catchErrorFrom } = require('@open-condo/keystone/test.utils')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const { catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 const { generateChangeTrackableFieldsFrom, ResolversValidationError } = require('./changeTrackable')
 

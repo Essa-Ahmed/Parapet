@@ -6,8 +6,8 @@ import {
     Button,
     Typography,
     Dropdown,
-} from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+} from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

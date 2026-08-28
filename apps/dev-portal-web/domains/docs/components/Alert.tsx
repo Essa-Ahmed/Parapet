@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { Alert as UIAlert } from '@open-condo/ui'
-import type { AlertProps as UIAlertProps } from '@open-condo/ui'
+import { Alert as UIAlert } from '@parapet/ui'
+import type { AlertProps as UIAlertProps } from '@parapet/ui'
 
 type AlertProps = UIAlertProps & {
     children: React.ReactNode

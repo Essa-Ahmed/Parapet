@@ -1,7 +1,7 @@
 const { get } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getByCondition, getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getByCondition, getById } = require('@parapet/keystone/schema')
 
 async function canAcceptOrRejectOrganizationInvite ({ authentication: { item: user }, args }) {
     if (!user) return throwAuthenticationError()

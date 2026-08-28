@@ -7,8 +7,8 @@ const has = require('lodash/has')
 const isEmpty = require('lodash/isEmpty')
 const isPlainObject = require('lodash/isPlainObject')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@address-service/domains/address/access/Address')
 const { OVERRIDING_ROOT } = require('@address-service/domains/address/constants')

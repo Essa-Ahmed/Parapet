@@ -5,8 +5,8 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { makeLoggedInAdminClient, makeLoggedInClient } = require('@open-condo/keystone/test.utils')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { makeLoggedInAdminClient, makeLoggedInClient } = require('@parapet/keystone/test.utils')
 
 const { STAFF_USER_TYPE, RESIDENT_USER_TYPE } = require('@miniapp/domains/user/constants')
 const { User: UserGQL } = require('@miniapp/domains/user/gql')

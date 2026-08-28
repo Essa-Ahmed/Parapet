@@ -16,8 +16,8 @@
  * 2. User wants to remove all his data from our system.
  */
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, FORBIDDEN } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getById, find } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, FORBIDDEN } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getById, find } = require('@parapet/keystone/schema')
 
 const { removeOrphansRecurrentPaymentContexts } = require('@condo/domains/acquiring/tasks')
 const { DV_VERSION_MISMATCH } = require('@condo/domains/common/constants/errors')

@@ -1,6 +1,6 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, find } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, find } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { SUBSCRIPTION_CONTEXT_STATUS } = require('@condo/domains/subscription/constants')
 const { activateSubscriptionContext } = require('@condo/domains/subscription/utils/serverSchema')

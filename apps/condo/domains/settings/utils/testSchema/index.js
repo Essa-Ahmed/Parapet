@@ -5,9 +5,9 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { MobileFeatureConfig: MobileFeatureConfigGQL } = require('@condo/domains/settings/gql')
 /* AUTOGENERATE MARKER <IMPORT> */

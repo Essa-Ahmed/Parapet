@@ -3,8 +3,8 @@ const isNull = require('lodash/isNull')
 const isObject = require('lodash/isObject')
 const z = require('zod')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { RedStoreNotificationSender } = require('@condo/domains/notification/adapters/redStore/redStoreNotificationSender')
 const {

@@ -1,10 +1,10 @@
-const { WebhookPayload, createTestWebhookPayload, softDeleteTestWebhookPayload } = require('@open-condo/webhooks/schema/utils/testSchema')
-const { getWebhookTasks } = require('@open-condo/webhooks/tasks')
+const { WebhookPayload, createTestWebhookPayload, softDeleteTestWebhookPayload } = require('@parapet/webhooks/schema/utils/testSchema')
+const { getWebhookTasks } = require('@parapet/webhooks/tasks')
 
 // Mock the constants module with a short retention period for testing
 const MOCK_RETENTION_IN_SEC = 3 // 3 seconds for fast tests
-jest.mock('@open-condo/webhooks/constants', () => ({
-    ...jest.requireActual('@open-condo/webhooks/constants'),
+jest.mock('@parapet/webhooks/constants', () => ({
+    ...jest.requireActual('@parapet/webhooks/constants'),
     WEBHOOK_PAYLOAD_RETENTION_IN_SEC: MOCK_RETENTION_IN_SEC,
 }))
 

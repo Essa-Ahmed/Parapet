@@ -7,7 +7,7 @@ const {
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { _internalSendHashedResidentPhonesByTestClient } = require('@condo/domains/notification/utils/testSchema')
 const { createTestUserRightsSet, updateTestUser, makeClientWithNewRegisteredAndLoggedInUser } = require('@condo/domains/user/utils/testSchema')

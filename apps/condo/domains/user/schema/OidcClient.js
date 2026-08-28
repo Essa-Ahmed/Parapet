@@ -4,8 +4,8 @@
 
 const Ajv = require('ajv')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, importable } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, importable } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { updateRelatedMiniappsFromOIDCClient } = require('@condo/domains/miniapp/tasks/updateRelatedMiniappsFromOIDCClient')
 const access = require('@condo/domains/user/access/OidcClient')

@@ -3,7 +3,7 @@ const util = require('util')
 const { printError } = require('graphql')
 const { pick, toArray, get, set, isArray, isEmpty, omitBy, isUndefined } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { GQLErrorCode: { INTERNAL_ERROR }, GQLInternalErrorTypes: { SUB_GQL_ERROR } } = require('./constants')
 

@@ -5,10 +5,10 @@
 const chunk = require('lodash/chunk')
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find } = require('@open-condo/keystone/schema')
-const { webHooked } = require('@open-condo/webhooks/plugins')
+const { getLogger } = require('@parapet/keystone/logging')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find } = require('@parapet/keystone/schema')
+const { webHooked } = require('@parapet/webhooks/plugins')
 
 const access = require('@condo/domains/miniapp/access/B2BAppContext')
 const { NO_CONTEXT_STATUS_ERROR, CONTEXT_FINISHED_STATUS, ACCESS_TOKEN_UPDATE_MANY_CHUNK_SIZE } = require('@condo/domains/miniapp/constants')

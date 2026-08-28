@@ -2,7 +2,7 @@ import { TableRowSelection } from 'antd/lib/table/interface'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { Checkbox, CheckboxProps } from '@open-condo/ui'
+import { Checkbox, CheckboxProps } from '@parapet/ui'
 
 import { getObjectValueFromQuery } from '@condo/domains/common/utils/query'
 

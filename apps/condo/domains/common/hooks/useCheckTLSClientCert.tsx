@@ -1,7 +1,7 @@
 import getConfig from 'next/config'
 import { useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { CHECK_TLS_CLIENT_CERT } from '@condo/domains/common/constants/featureflags'
 

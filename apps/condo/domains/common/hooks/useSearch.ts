@@ -4,7 +4,7 @@ import isEqual from 'lodash/isEqual'
 import { useRouter } from 'next/router'
 import { Dispatch, RefObject, SetStateAction, useCallback, useEffect, useMemo, useState } from 'react'
 
-import { TableRef } from '@open-condo/ui/src'
+import { TableRef } from '@parapet/ui/src'
 
 import { getFiltersQueryData } from '@condo/domains/common/utils/filters.utils'
 import { getFiltersFromQuery, updateQuery } from '@condo/domains/common/utils/helpers'

@@ -1,9 +1,9 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { getById, find, getByCondition } = require('@open-condo/keystone/schema')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { getById, find, getByCondition } = require('@parapet/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { WRONG_FORMAT, NOT_FOUND, WRONG_PHONE_FORMAT, DV_VERSION_MISMATCH, WRONG_EMAIL_VALUE } = require('@condo/domains/common/constants/errors')
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')

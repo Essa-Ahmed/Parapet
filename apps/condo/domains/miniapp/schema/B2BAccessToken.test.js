@@ -7,13 +7,13 @@ const dayjs = require('dayjs')
 const { gql } = require('graphql-tag')
 const pick = require('lodash/pick')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { getKVClient } = require('@parapet/keystone/kv')
 const {
     makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowGQLError, expectToThrowAccessDeniedErrorToObjects,
     makeLoggedInClient, expectToThrowAccessDeniedError, expectToThrowInternalError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { encryptionManager } = require('@condo/domains/common/utils/encryption')
 const {

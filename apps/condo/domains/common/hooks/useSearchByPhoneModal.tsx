@@ -5,8 +5,8 @@ import isEmpty from 'lodash/isEmpty'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Modal, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Modal, Button } from '@parapet/ui'
 
 import Select from '@condo/domains/common/components/antd/Select'
 import { GraphQlSearchInput, SearchComponentType } from '@condo/domains/common/components/GraphQlSearchInput'

@@ -10,7 +10,7 @@ const path = require('path')
 const { GraphQLApp } = require('@open-keystone/app-graphql')
 const { get, isNil } = require('lodash')
 
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const { BillingProperty } = require('@condo/domains/billing/utils/serverSchema')
 const { B2CAppProperty } = require('@condo/domains/miniapp/utils/serverSchema')

@@ -3,9 +3,9 @@ import get from 'lodash/get'
 import dynamic from 'next/dynamic'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { getChartOptions } from '@condo/domains/analytics/utils/helpers'
 

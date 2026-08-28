@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { Search, Edit, Eye, FileUp, Trash, Lock, Copy } from '@open-condo/icons'
-import { Button, Input as Component } from '@open-condo/ui/src'
+import { Search, Edit, Eye, FileUp, Trash, Lock, Copy } from '@parapet/icons'
+import { Button, Input as Component } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

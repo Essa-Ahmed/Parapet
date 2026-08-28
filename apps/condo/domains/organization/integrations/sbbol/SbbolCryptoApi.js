@@ -2,7 +2,7 @@ const fs = require('fs')
 
 const Ajv = require('ajv')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { SbbolRequestApi } = require('./SbbolRequestApi')
 const { buildBicryptId } = require('./utils/buildBicryptId')

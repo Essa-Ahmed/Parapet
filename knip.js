@@ -50,7 +50,7 @@ function isApp (packageJsonPath) {
 }
 
 function isKSApp (packageJsonPath) {
-    return isApp(packageJsonPath) && hasDependency(packageJsonPath, '@open-condo/keystone')
+    return isApp(packageJsonPath) && hasDependency(packageJsonPath, '@parapet/keystone')
 }
 
 function getPackageDir (packageJsonPath) {
@@ -214,7 +214,7 @@ async function config () {
 
         // apollo uses rollup + babel to build
         // TODO: think about migrating to zero-config tsup
-        if (hasName(packageJsonPath, '@open-condo/apollo') && hasPath(packageJsonPath, 'rollup.config.mjs')) {
+        if (hasName(packageJsonPath, '@parapet/apollo') && hasPath(packageJsonPath, 'rollup.config.mjs')) {
             for (const depName of ['@babel/preset-react', 'babel-core', 'babel-loader']) {
                 if (hasDependency(packageJsonPath, depName)) {
                     packageConfig.ignoreDependencies.push(depName)
@@ -224,7 +224,7 @@ async function config () {
 
         // icons / ui kit uses babel + webpack to build
         if (
-            (hasName(packageJsonPath, '@open-condo/icons') || hasName(packageJsonPath, '@open-condo/ui')) &&
+            (hasName(packageJsonPath, '@parapet/icons') || hasName(packageJsonPath, '@parapet/ui')) &&
             hasPath(packageJsonPath, '.babelrc')
         ) {
             if (hasDependency(packageJsonPath, 'babel')) {

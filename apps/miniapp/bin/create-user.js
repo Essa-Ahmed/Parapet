@@ -1,7 +1,7 @@
 const path = require('path')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
-const { getRandomString } = require('@open-condo/keystone/test.utils')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
+const { getRandomString } = require('@parapet/keystone/test.utils')
 
 const { User } = require('@miniapp/domains/user/utils/serverSchema')
 

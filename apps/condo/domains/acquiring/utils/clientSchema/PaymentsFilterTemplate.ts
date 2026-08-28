@@ -9,7 +9,7 @@ import {
     QueryAllPaymentsFilterTemplatesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { PaymentsFilterTemplate as PaymentsFilterTemplateGQL } from '@condo/domains/acquiring/gql'
 

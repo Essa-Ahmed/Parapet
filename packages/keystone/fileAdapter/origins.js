@@ -1,4 +1,4 @@
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 function getFileServicePublicOrigin () {
     return conf.CONDO_DOMAIN || conf.FILE_SERVICE_URL || conf.SERVER_URL

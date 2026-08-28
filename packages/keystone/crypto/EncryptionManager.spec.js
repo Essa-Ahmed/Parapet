@@ -3,8 +3,8 @@ const crypto = require('crypto')
 const { faker } = require('@faker-js/faker')
 const groupBy = require('lodash/groupBy')
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
-const { catchErrorFrom, getRandomString } = require('@open-condo/keystone/test.utils')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
+const { catchErrorFrom, getRandomString } = require('@parapet/keystone/test.utils')
 
 const SUPPORTED_MODES = ['cbc', 'ctr', 'gcm']
 const ENCRYPTION_PREFIX = ['\u{200B}', '\u{034F}', '\u{180C}', '\u{1D175}', '\u{E003B}', '\u{2800}'].join('')

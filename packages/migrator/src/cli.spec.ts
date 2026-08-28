@@ -94,7 +94,7 @@ describe('End to end CLI tests', () => {
                 repo = createTestMonoRepo()
                     .createApp({
                         env: { REDIS_URL: connectionString },
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
 
                 const result = await runMigrator([command, '--help'], { cwd: repo.rootDir.name })
@@ -138,12 +138,12 @@ describe('End to end CLI tests', () => {
                     .createApp({
                         name: firstAppName,
                         env: { REDIS_URL: firstAppConnection },
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
                     .createApp({
                         name: secondAppName,
                         env: { REDIS_URL: secondAppConnection },
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
                     .createApp({
                         name: noKSApp,
@@ -151,7 +151,7 @@ describe('End to end CLI tests', () => {
                     })
                     .createApp({
                         name: noEnvApp,
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
 
                 const result = await runMigrator([command, '-y'], { cwd: repo.rootDir.name })
@@ -207,12 +207,12 @@ describe('End to end CLI tests', () => {
                     .createApp({
                         name: firstAppName,
                         env: { REDIS_URL: firstAppConnection },
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
                     .createApp({
                         name: secondAppName,
                         env: { REDIS_URL: secondAppConnection },
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
 
                 const result = await runMigrator([command, '-y'], { cwd: path.dirname(repo.apps[0].location) })
@@ -258,11 +258,11 @@ describe('End to end CLI tests', () => {
                 repo = createTestMonoRepo()
                     .createApp({
                         name: firstAppName,
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
                     .createApp({
                         name: secondAppName,
-                        dependencies: { '@open-condo/keystone': 'workspace:^' },
+                        dependencies: { '@parapet/keystone': 'workspace:^' },
                     })
 
                 const failedResult = await runMigrator([command, '-y'], {

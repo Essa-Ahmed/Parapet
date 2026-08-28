@@ -2,7 +2,7 @@
 const { faker } = require('@faker-js/faker')
 const express = require('express')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeLoggedInClient,
@@ -10,7 +10,7 @@ const {
     expectToThrowGQLErrorToResult,
     initTestExpressApp,
     getTestExpressApp,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SEND_VOIP_CALL_CANCEL_MESSAGE_CANCEL_REASON_ANSWERED } = require('@condo/domains/miniapp/constants')
 const {

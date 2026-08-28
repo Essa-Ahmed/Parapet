@@ -5,7 +5,7 @@ import isNull from 'lodash/isNull'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useMutation } from '@open-condo/next/apollo'
+import { useMutation } from '@parapet/next/apollo'
 
 import { useBankCostItemContext } from '@condo/domains/banking/components/BankCostItemContext'
 import CategoryProgress from '@condo/domains/banking/components/CategoryProgress'

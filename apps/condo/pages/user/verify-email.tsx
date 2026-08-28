@@ -8,8 +8,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useCallback, useEffect, useState } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { useAuth } from '@open-condo/next/auth'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { useAuth } from '@parapet/next/auth'
 
 import { AuthRequired } from '@condo/domains/common/components/containers/AuthRequired'
 import { useHCaptcha } from '@condo/domains/common/components/HCaptcha'

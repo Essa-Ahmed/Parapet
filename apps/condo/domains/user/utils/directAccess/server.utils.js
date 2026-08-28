@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const {
     getListConfig,

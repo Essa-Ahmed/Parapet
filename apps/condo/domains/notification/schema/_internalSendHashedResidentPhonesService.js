@@ -4,7 +4,7 @@
 
 const { get } = require('lodash')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/notification/access/_internalSendHashedResidentPhonesService')
 const { sendHashedResidentPhonesTask } = require('@condo/domains/notification/tasks')

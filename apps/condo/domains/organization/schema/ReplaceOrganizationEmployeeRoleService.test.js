@@ -7,7 +7,7 @@ const omit = require('lodash/omit')
 
 const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError, expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/miniapp/constants')
 const { createTestB2BApp, createTestB2BAppContext, createTestB2BAppRole, B2BAppRole } = require('@condo/domains/miniapp/utils/testSchema')

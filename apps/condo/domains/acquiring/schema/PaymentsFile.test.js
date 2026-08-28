@@ -7,17 +7,17 @@ const path = require('path')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
     expectValuesOfCommonFields,
     expectToThrowUniqueConstraintViolationError, getUploadingFile, expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { PAYMENTS_FILE_NEW_STATUS, PAYMENTS_FILE_DOWNLOADED_STATUS } = require('@condo/domains/acquiring/constants/constants')
 const { PaymentsFile, createTestPaymentsFile, updateTestPaymentsFile, createTestAcquiringIntegration } = require('@condo/domains/acquiring/utils/testSchema')

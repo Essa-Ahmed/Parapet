@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { createInstance } = require('@open-condo/clients/pullenti-client')
+const { createInstance } = require('@parapet/clients/pullenti-client')
 
 const { DadataSuggestionProvider } = require('@address-service/domains/common/utils/services/suggest/providers/DadataSuggestionProvider')
 const { getXmlParser } = require('@address-service/domains/common/utils/services/utils/pullenti/normalizer')

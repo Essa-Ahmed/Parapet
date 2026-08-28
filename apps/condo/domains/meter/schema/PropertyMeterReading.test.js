@@ -4,13 +4,13 @@
 
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE, expectValuesOfCommonFields, expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE, expectValuesOfCommonFields, expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { COLD_WATER_METER_RESOURCE_ID, CALL_METER_READING_SOURCE_ID } = require('@condo/domains/meter/constants/constants')
 const { PropertyMeterReading, createTestPropertyMeterReading, updateTestPropertyMeterReading, createTestPropertyMeter } = require('@condo/domains/meter/utils/testSchema')

@@ -38,7 +38,7 @@ const {
     makeLoggedInAdminClient,
     waitFor,
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SEND_VOIP_CALL_CANCEL_MESSAGE_CANCEL_REASON_ANSWERED } = require('@condo/domains/miniapp/constants')
 const {

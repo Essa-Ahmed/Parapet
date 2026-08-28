@@ -1,7 +1,7 @@
 const isEmpty = require('lodash/isEmpty')
 
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { getAvailableLocales, getTranslations } = require('@open-condo/locales/loader')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { getAvailableLocales, getTranslations } = require('@parapet/locales/loader')
 
 const { TICKET_SOURCE_PREFIX } = require('@condo/domains/ticket/constants/common')
 const { TicketSource } = require('@condo/domains/ticket/utils/testSchema')

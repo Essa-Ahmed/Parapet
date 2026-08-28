@@ -4,10 +4,10 @@
 
 const { get, isNil } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getById, find, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getById, find, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/BillingReceiptFile')
 const { BILLING_RECEIPT_FILE_FOLDER_NAME } = require('@condo/domains/billing/constants/constants')

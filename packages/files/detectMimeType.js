@@ -1,6 +1,6 @@
 const { fromFile } = require('file-type')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger('detect-mime-type')
 

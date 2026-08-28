@@ -4,7 +4,7 @@ const dumbPasswords = require('dumb-passwords')
 const isEmpty = require('lodash/isEmpty')
 const isNil = require('lodash/isNil')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { compressors } = require('./compressors')
 const { EncryptionVersion } = require('./EncryptionVersion')

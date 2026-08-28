@@ -1,7 +1,7 @@
 const { get } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const {
     RECURRENT_PAYMENT_PROCESS_ERROR_UNKNOWN_CODE,

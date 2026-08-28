@@ -1,4 +1,4 @@
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const { ISO_CODES } = require('@condo/domains/common/constants/currencies')
 const {

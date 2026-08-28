@@ -1,4 +1,4 @@
-const access = require('@open-condo/keystone/access')
+const access = require('@parapet/keystone/access')
 /**
  * @typedef {Object} DirectAccessList
  * @property {string} schemaName

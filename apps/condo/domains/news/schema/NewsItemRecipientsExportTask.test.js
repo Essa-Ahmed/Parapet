@@ -3,19 +3,19 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
     UUID_RE,
     waitFor,
     expectToThrowGQLError, expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { PROCESSING, COMPLETED, CANCELLED } = require('@condo/domains/common/constants/export')
 const { downloadFile, readXlsx, expectDataFormat, getTmpFile } = require('@condo/domains/common/utils/testSchema/file')

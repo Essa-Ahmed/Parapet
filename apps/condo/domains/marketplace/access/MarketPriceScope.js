@@ -4,9 +4,9 @@
 
 const { get, uniq } = require('lodash')
 
-const { isSoftDelete } = require('@open-condo/keystone/access')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find, getById } = require('@open-condo/keystone/schema')
+const { isSoftDelete } = require('@parapet/keystone/access')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find, getById } = require('@parapet/keystone/schema')
 
 const {
     getEmployedOrRelatedOrganizationsByPermissions,

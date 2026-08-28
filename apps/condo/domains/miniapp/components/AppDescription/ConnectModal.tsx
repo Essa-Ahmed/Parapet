@@ -1,8 +1,8 @@
 import { B2BAppContextStatusType } from '@app/condo/schema'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Modal, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Modal, Typography } from '@parapet/ui'
 
 
 type ConnectModalProps = {

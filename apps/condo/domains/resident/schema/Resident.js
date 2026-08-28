@@ -6,9 +6,9 @@ const isNull = require('lodash/isNull')
 const omit = require('lodash/omit')
 const pick = require('lodash/pick')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { addressService } = require('@open-condo/keystone/plugins/addressService')
-const { GQLListSchema, getById, getByCondition } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { addressService } = require('@parapet/keystone/plugins/addressService')
+const { GQLListSchema, getById, getByCondition } = require('@parapet/keystone/schema')
 
 const { DEFAULT_ACQUIRING_INTEGRATION_NAME } = require('@condo/domains/acquiring/constants/integration')
 const { removeOrphansRecurrentPaymentContexts } = require('@condo/domains/acquiring/tasks')

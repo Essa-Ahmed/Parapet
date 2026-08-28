@@ -1,6 +1,6 @@
 const { Issuer } = require('openid-client')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 
 let OIDC_HELPER_INSTANCE

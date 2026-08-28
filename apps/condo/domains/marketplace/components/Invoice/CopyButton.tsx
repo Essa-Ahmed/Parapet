@@ -1,8 +1,8 @@
 import { Typography } from 'antd'
 import React, { useCallback, useState } from 'react'
 
-import { CheckCircle, Copy } from '@open-condo/icons'
-import { Button, Space } from '@open-condo/ui'
+import { CheckCircle, Copy } from '@parapet/icons'
+import { Button, Space } from '@parapet/ui'
 
 const REFRESH_COPY_BUTTON_INTERVAL_IN_MS = 3000
 

@@ -1,6 +1,6 @@
 const Ajv = require('ajv')
 
-const access = require('@open-condo/keystone/access')
+const access = require('@parapet/keystone/access')
 
 const { getValidator } = require('@condo/domains/common/schema/json.utils')
 const { ALL_FEATURES, ORGANIZATION_FEATURE_ENUM_NAME } = require('@condo/domains/organization/constants/features')

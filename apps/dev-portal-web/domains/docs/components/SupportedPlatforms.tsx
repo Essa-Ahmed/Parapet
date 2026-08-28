@@ -2,7 +2,7 @@ import { Table } from 'antd'
 import React, { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { CheckCircle, XCircle } from '@open-condo/icons'
+import { CheckCircle, XCircle } from '@parapet/icons'
 
 import styles from './SupportedPlatforms.module.css'
 

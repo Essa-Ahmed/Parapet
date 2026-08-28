@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
+import { useCachePersistor } from '@parapet/apollo'
 
 import { Spin } from '@/domains/common/components/Spin'
 

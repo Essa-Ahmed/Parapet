@@ -1,8 +1,8 @@
 import dynamic from 'next/dynamic'
 import React, { useMemo } from 'react'
 
-import type { IconProps } from '@open-condo/icons'
-import type * as Icons from '@open-condo/icons'
+import type { IconProps } from '@parapet/icons'
+import type * as Icons from '@parapet/icons'
 
 import type { ComponentType } from 'react'
 
@@ -17,7 +17,7 @@ const DEFAULT_FALLBACK_ICON: IconName = 'Download'
 
 const loadIcon = async (iconName: IconName) => {
     try {
-        const mod = await import(`@open-condo/icons/src/components/${iconName}`)
+        const mod = await import(`@parapet/icons/src/components/${iconName}`)
         return (mod as Record<string, ComponentType<IconProps>>)[iconName] ?? null
     } catch (error) {
         return null

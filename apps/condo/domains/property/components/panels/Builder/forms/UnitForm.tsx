@@ -2,9 +2,9 @@ import { BuildingUnitSubType } from '@app/condo/schema'
 import { Col, Row } from 'antd'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { Trash } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Input, Select, Space, Typography } from '@open-condo/ui'
+import { Trash } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Input, Select, Space, Typography } from '@parapet/ui'
 
 import { MapEditMode, MapViewMode } from '@condo/domains/property/components/panels/Builder/MapConstructor'
 

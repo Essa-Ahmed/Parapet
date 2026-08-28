@@ -1,4 +1,4 @@
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 const DEFAULT_NUMBER_OF_DECIMAL_PLACES = 2
 
 const logger = getLogger()

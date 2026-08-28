@@ -2,12 +2,12 @@ const jwt = require('jsonwebtoken')
 const get = require('lodash/get')
 const omit = require('lodash/omit')
 
-const conf = require('@open-condo/config')
-const { attachFileFromServer } = require('@open-condo/files/server')
-const { validateFileUploadSignature } = require('@open-condo/files/utils')
-const { GQLError, GQLErrorCode: { INTERNAL_ERROR, BAD_USER_INPUT, FORBIDDEN } } = require('@open-condo/keystone/errors')
-const { graphqlCtx } = require('@open-condo/keystone/KSv5v6/utils/graphqlCtx')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { attachFileFromServer } = require('@parapet/files/server')
+const { validateFileUploadSignature } = require('@parapet/files/utils')
+const { GQLError, GQLErrorCode: { INTERNAL_ERROR, BAD_USER_INPUT, FORBIDDEN } } = require('@parapet/keystone/errors')
+const { graphqlCtx } = require('@parapet/keystone/KSv5v6/utils/graphqlCtx')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const FileWithUTF8Name  = require('../FileWithUTF8Name/index')
 

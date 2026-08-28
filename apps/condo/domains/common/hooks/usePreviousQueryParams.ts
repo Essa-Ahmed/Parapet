@@ -8,7 +8,7 @@ import toPairs from 'lodash/toPairs'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
 
 import { updateQuery } from '@condo/domains/common/utils/helpers'
 

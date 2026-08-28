@@ -1,12 +1,12 @@
 import React from 'react'
 
-import { FileText } from '@open-condo/icons'
+import { FileText } from '@parapet/icons'
 import {
     RadioGroup as Component,
     Radio,
     Space,
     Typography,
-} from '@open-condo/ui/src'
+} from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

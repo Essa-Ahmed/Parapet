@@ -1,7 +1,7 @@
 const OneSignal = require('@onesignal/node-onesignal')
 const z = require('zod')
 
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils/helpers/uuid')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils/helpers/uuid')
 
 const { PUSH_TYPE_SILENT_DATA } = require('@condo/domains/notification/constants/constants')
 

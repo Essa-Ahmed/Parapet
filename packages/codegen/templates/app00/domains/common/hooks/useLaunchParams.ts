@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 
-import type { ResultResponseData, ErrorResponseData } from '@open-condo/bridge'
-import bridge from '@open-condo/bridge'
+import type { ResultResponseData, ErrorResponseData } from '@parapet/bridge'
+import bridge from '@parapet/bridge'
 
 type IUseLaunchParams = {
     loading: boolean

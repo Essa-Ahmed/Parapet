@@ -6,7 +6,7 @@ const index = require('@app/address-service/index')
 const { faker } = require('@faker-js/faker')
 const gql = require('graphql-tag')
 
-const { throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { throwIfError } = require('@parapet/codegen/generate.test.utils')
 const {
     makeClient,
     makeLoggedInAdminClient,
@@ -15,7 +15,7 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLErrorToResult,
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { Address, AddressHeuristic, createTestAddress, createTestAddressHeuristic, updateTestAddress } = require('@address-service/domains/address/utils/testSchema')
 const { HEURISTIC_TYPE_COORDINATES, HEURISTIC_TYPE_FIAS_ID } = require('@address-service/domains/common/constants/heuristicTypes')

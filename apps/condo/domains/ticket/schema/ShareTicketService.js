@@ -1,4 +1,4 @@
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { SHARE_TICKET_MESSAGE_TYPE } = require('@condo/domains/notification/constants/constants')
 const { sendMessage } = require('@condo/domains/notification/utils/serverSchema')

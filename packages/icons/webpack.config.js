@@ -11,7 +11,7 @@ module.exports = {
         clean: true,
         library: {
             type: 'umd',
-            name: '@open-condo/icons',
+            name: '@parapet/icons',
         },
         globalObject: 'this',
     },

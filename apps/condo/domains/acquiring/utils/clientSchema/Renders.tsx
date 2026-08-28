@@ -2,8 +2,8 @@ import { FilterValue } from 'antd/es/table/interface'
 import React from 'react'
 import { IntlShape } from 'react-intl/src/types'
 
-import { Tag } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Tag } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { PAYMENTS_FILE_NEW_STATUS } from '@condo/domains/acquiring/constants/constants'
 import { RenderReturnType } from '@condo/domains/common/components/Table/Renders'

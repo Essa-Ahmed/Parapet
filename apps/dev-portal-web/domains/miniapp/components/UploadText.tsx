@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { Download } from '@open-condo/icons'
-import { Typography, Space } from '@open-condo/ui'
+import { Download } from '@parapet/icons'
+import { Typography, Space } from '@parapet/ui'
 
 export const UploadText: React.FC<{ children: string }>  = ({ children }) => {
     return (

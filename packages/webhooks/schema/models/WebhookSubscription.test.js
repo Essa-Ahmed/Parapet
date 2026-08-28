@@ -6,9 +6,9 @@ const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
-const { DEFAULT_MAX_PACK_SIZE } = require('@open-condo/webhooks/constants')
-const { WebHookModelValidator } = require('@open-condo/webhooks/model-validator')
+} = require('@parapet/keystone/test.utils')
+const { DEFAULT_MAX_PACK_SIZE } = require('@parapet/webhooks/constants')
+const { WebHookModelValidator } = require('@parapet/webhooks/model-validator')
 const {
     createTestWebhook,
     softDeleteTestWebhook,
@@ -16,7 +16,7 @@ const {
     updateTestWebhookSubscription,
     softDeleteTestWebhookSubscription,
     WebhookSubscription,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
+} = require('@parapet/webhooks/schema/utils/testSchema')
 
 const WebhookSubscriptionBasicTests = (appName, actorsInitializer) => {
     describe(`WebhookSubscription tests for ${appName} app`, () => {

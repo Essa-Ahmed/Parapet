@@ -2,8 +2,8 @@ import { Col, Row } from 'antd'
 import Router from 'next/router'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Button } from '@parapet/ui'
 
 import { PageComponentType } from '@condo/domains/common/types'
 import { PosterLayout } from '@condo/domains/user/components/containers/PosterLayout'

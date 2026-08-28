@@ -2,8 +2,8 @@ import dayjs from 'dayjs'
 import { useRouter } from 'next/router'
 import { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button } from '@parapet/ui'
 
 import { DeleteButtonWithConfirmModal } from '@condo/domains/common/components/DeleteButtonWithConfirmModal'
 import { Meter, MeterPageTypes, METER_TAB_TYPES, METER_TYPES, PropertyMeter } from '@condo/domains/meter/utils/clientSchema'

@@ -5,7 +5,7 @@
 const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 
-const { setFakeClientMode, makeLoggedInAdminClient, DATETIME_RE } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient, DATETIME_RE } = require('@parapet/keystone/test.utils')
 
 const { OrganizationEmployee: OrganizationEmployeeApi, Organization: OrganizationApi } = require('@condo/domains/organization/utils/serverSchema')
 const { registerNewOrganization, generateTin } = require('@condo/domains/organization/utils/testSchema')

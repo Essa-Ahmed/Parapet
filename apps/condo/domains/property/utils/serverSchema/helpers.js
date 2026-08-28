@@ -2,7 +2,7 @@ const { get, omitBy, isNull, isArray } = require('lodash')
 
 const FLAT_WITHOUT_FLAT_TYPE_MESSAGE = 'Flat is specified, but flat type is not!'
 
-const { itemsQuery } = require('@open-condo/keystone/schema')
+const { itemsQuery } = require('@parapet/keystone/schema')
 
 const { MANAGING_COMPANY_TYPE } = require('@condo/domains/organization/constants/common')
 

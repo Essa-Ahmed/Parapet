@@ -4,9 +4,9 @@
 
 const isEmpty = require('lodash/isEmpty')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/onboarding/access/TourStep')
 const { ERRORS } = require('@condo/domains/onboarding/constants/errors')

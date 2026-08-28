@@ -1,6 +1,6 @@
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient,
     makeClient,
@@ -8,7 +8,7 @@ const {
     expectToThrowAuthenticationErrorToObj,
     catchErrorFrom,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     DIRTY_INVITE_NEW_EMPLOYEE_SMS_MESSAGE_TYPE,

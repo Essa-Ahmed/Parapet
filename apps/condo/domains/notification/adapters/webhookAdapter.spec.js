@@ -2,16 +2,16 @@ const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 const jwt = require('jsonwebtoken')
 
-jest.mock('@open-condo/keystone/fetch', () => ({ fetch: jest.fn() }))
-jest.mock('@open-condo/config',  () => {
-    const actual = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/keystone/fetch', () => ({ fetch: jest.fn() }))
+jest.mock('@parapet/config',  () => {
+    const actual = jest.requireActual('@parapet/config')
     return {
         ...actual,
         APPS_WITH_DISABLED_NOTIFICATIONS: '["condo.app.clients"]',
     }
 })
 
-const { fetch } = require('@open-condo/keystone/fetch')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const {
     PUSH_TYPE_DEFAULT,

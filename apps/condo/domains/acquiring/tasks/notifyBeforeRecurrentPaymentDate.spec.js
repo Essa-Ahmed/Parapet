@@ -6,12 +6,12 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     setFakeClientMode,
     makeLoggedInAdminClient,
     setFeatureFlag,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     PAYMENT_DONE_STATUS,

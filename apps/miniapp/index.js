@@ -1,10 +1,10 @@
 const { CondoOIDCMiddleware } = require('@app/miniapp/middlewares/oidc')
 const { NextApp } = require('@open-keystone/app-next')
 
-const conf = require('@open-condo/config')
-const { HealthCheck, getPostgresHealthCheck, getRedisHealthCheck } = require('@open-condo/keystone/healthCheck')
-const { prepareKeystone } = require('@open-condo/keystone/KSv5v6/v5/prepareKeystone')
-const { StitchSchemaMiddleware } = require('@open-condo/keystone/stitchSchema')
+const conf = require('@parapet/config')
+const { HealthCheck, getPostgresHealthCheck, getRedisHealthCheck } = require('@parapet/keystone/healthCheck')
+const { prepareKeystone } = require('@parapet/keystone/KSv5v6/v5/prepareKeystone')
+const { StitchSchemaMiddleware } = require('@parapet/keystone/stitchSchema')
 
 
 const lastApp = conf.DISABLE_NEXT_APP ? undefined : new NextApp({ dir: '.' })

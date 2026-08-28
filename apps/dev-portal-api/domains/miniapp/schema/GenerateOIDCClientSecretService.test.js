@@ -5,15 +5,15 @@
 const { faker } = require('@faker-js/faker')
 const omit = require('lodash/omit')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
-const { generateGQLTestUtils } = require('@open-condo/codegen/generate.test.utils')
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { makeClient } = require('@open-condo/keystone/test.utils')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
+const { generateGQLTestUtils } = require('@parapet/codegen/generate.test.utils')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { OIDC_CLIENT_CHANGED } = require('@dev-portal-api/domains/miniapp/constants/errors')
 const { OIDC_SECRET_LENGTH, OIDC_SECRET_CHAR_POOL } = require('@dev-portal-api/domains/miniapp/constants/oidc')

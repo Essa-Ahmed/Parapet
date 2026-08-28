@@ -2,7 +2,7 @@
  * The OidcModelClientAdapter based on official example
  * @link https://github.com/panva/node-oidc-provider/blob/f5c9a3f9d4bd83df24959e7bfc5d354a5015164a/example/my_adapter.js
  */
-const { getByCondition, getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getByCondition, getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { B2BApp, B2CApp } = require('@condo/domains/miniapp/utils/serverSchema')
 const { OidcClient } = require('@condo/domains/user/utils/serverSchema')

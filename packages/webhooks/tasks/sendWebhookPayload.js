@@ -2,20 +2,20 @@ const crypto = require('node:crypto')
 
 const dayjs = require('dayjs')
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
 const {
     WEBHOOK_PAYLOAD_STATUS_PENDING,
     WEBHOOK_PAYLOAD_STATUS_SENT,
     WEBHOOK_PAYLOAD_STATUS_ERROR,
-} = require('@open-condo/webhooks/constants')
-const { WebhookPayload } = require('@open-condo/webhooks/schema/utils/serverSchema')
+} = require('@parapet/webhooks/constants')
+const { WebhookPayload } = require('@parapet/webhooks/schema/utils/serverSchema')
 const {
     trySendWebhookPayload,
     calculateNextRetryAt,
-} = require('@open-condo/webhooks/utils/webhookPayload')
+} = require('@parapet/webhooks/utils/webhookPayload')
 
 
 const LOCK_DURATION_IN_SEC = 5 * 60 // 5 minutes - prevents multiple concurrent executions for the same payload to avoid duplicate sends

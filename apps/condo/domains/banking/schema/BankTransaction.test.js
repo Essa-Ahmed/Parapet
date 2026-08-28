@@ -15,7 +15,7 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowUniqueConstraintViolationError,
     expectValuesOfCommonFields,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 
 const {

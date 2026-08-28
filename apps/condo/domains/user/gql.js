@@ -6,7 +6,7 @@
 
 const { gql } = require('graphql-tag')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { generateFieldNames } = require('@condo/domains/user/utils/directAccess/common.utils')
 const { DIRECT_ACCESS_AVAILABLE_SCHEMAS } = require('@condo/domains/user/utils/directAccess/config')

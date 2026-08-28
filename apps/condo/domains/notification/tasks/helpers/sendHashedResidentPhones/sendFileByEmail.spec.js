@@ -1,11 +1,11 @@
-jest.mock('@open-condo/keystone/emailAdapter', () => ({
+jest.mock('@parapet/keystone/emailAdapter', () => ({
     EmailAdapter: jest.fn(),
     isEmailAdapterConfigured: jest.fn(),
 }))
 
 const { Readable } = require('stream')
 
-const { EmailAdapter, isEmailAdapterConfigured } = require('@open-condo/keystone/emailAdapter')
+const { EmailAdapter, isEmailAdapterConfigured } = require('@parapet/keystone/emailAdapter')
 
 const { sendFileByEmail } = require('./sendFileByEmail')
 

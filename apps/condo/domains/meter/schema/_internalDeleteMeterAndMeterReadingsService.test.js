@@ -9,7 +9,7 @@ const {
     makeClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     COLD_WATER_METER_RESOURCE_ID,

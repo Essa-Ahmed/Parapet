@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
-import { Card, Space, Typography } from '@open-condo/ui'
+import { Card, Space, Typography } from '@parapet/ui'
 
 import styles from './CardLink.module.css'
 

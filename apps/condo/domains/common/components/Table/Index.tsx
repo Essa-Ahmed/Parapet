@@ -7,7 +7,7 @@ import isEqual from 'lodash/isEqual'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { ChevronDown, ChevronUp } from '@open-condo/icons'
+import { ChevronDown, ChevronUp } from '@parapet/icons'
 
 import { getFiltersQueryData } from '@condo/domains/common/utils/filters.utils'
 import { updateQuery } from '@condo/domains/common/utils/helpers'

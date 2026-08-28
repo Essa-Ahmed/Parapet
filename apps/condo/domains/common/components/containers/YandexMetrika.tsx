@@ -6,8 +6,8 @@ import { useEffect } from 'react'
 import ym, { YMInitializer } from 'react-yandex-metrika'
 
 
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 const YandexMetrika = () => {

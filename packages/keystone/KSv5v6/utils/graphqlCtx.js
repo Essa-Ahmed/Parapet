@@ -1,4 +1,4 @@
-const { _internalGetAsyncLocalStorage } = require('@open-condo/keystone/executionContext')
+const { _internalGetAsyncLocalStorage } = require('@parapet/keystone/executionContext')
 
 // NOTE(SavelevMatthew): separate context is required because I don't want to mix its logic executionContext one:
 // 1. it has different entry points (it is hard to manage the merge process + dependency on executionContext's shape appears)

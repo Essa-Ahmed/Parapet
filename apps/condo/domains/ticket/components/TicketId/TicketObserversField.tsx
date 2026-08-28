@@ -6,12 +6,12 @@ import {
 import Link from 'next/link'
 import { FC, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
+import { useCachePersistor } from '@parapet/apollo'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
 import {
     Typography,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 import { TICKET_OBSERVERS } from '@condo/domains/common/constants/featureflags'

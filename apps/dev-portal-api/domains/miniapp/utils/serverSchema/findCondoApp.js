@@ -1,5 +1,5 @@
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { productionClient, developmentClient } = require('@dev-portal-api/domains/common/utils/serverClients')
 const { CondoB2BAppGql, CondoB2CAppGql } = require('@dev-portal-api/domains/condo/gql')

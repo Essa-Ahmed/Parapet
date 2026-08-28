@@ -87,8 +87,8 @@ type TranslationsContextType<
  * import getConfig from 'next/config'
  * import { IntlProvider as DefaultIntlProvider } from 'react-intl'
  *
- * import { TranslationsHelper } from '@open-condo/miniapp-utils/helpers/i18n'
- * import type { TranslationsProviderProps } from '@open-condo/miniapp-utils/helpers/i18n'
+ * import { TranslationsHelper } from '@parapet/miniapp-utils/helpers/i18n'
+ * import type { TranslationsProviderProps } from '@parapet/miniapp-utils/helpers/i18n'
  *
  * import { LOCALES, DEFAULT_LOCALE } from '@/domains/common/constants/locales'
  *
@@ -119,7 +119,7 @@ type TranslationsContextType<
  *     loadDefaultMessages,
  * })
  *
- * export type { PrefetchResult } from '@open-condo/miniapp-utils/helpers/i18n'
+ * export type { PrefetchResult } from '@parapet/miniapp-utils/helpers/i18n'
  *
  * export const prefetchTranslations = translationsHelper.prefetchTranslations
  * export const extractI18NInfo = translationsHelper.extractI18NInfo

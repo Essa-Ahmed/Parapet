@@ -1,6 +1,6 @@
 const { isEmpty } = require('lodash')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { STAFF } = require('@condo/domains/user/constants/common')
 const { User } = require('@condo/domains/user/utils/serverSchema')

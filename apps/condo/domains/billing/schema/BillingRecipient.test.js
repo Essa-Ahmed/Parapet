@@ -7,12 +7,12 @@ const dayjs = require('dayjs')
 
 const {
     expectToThrowGraphQLRequestError, expectToThrowUniqueConstraintViolationError,
-} = require('@open-condo/keystone/test.utils')
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestBankAccount,

@@ -11,9 +11,9 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import React, { useCallback, useState, useRef, useMemo, useEffect } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Input, Space, Radio, Modal, Button } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Input, Space, Radio, Modal, Button } from '@parapet/ui'
 
 import { FormItem } from '@condo/domains/common/components/Form/FormItem'
 import { useHCaptcha } from '@condo/domains/common/components/HCaptcha'

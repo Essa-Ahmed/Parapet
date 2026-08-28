@@ -4,11 +4,11 @@
 
 const get = require('lodash/get')
 
-const { writeOnlyServerSideFieldAccess } = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, dvAndSender, softDeleted, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, itemsQuery } = require('@open-condo/keystone/schema')
-const { getLocalized } = require('@open-condo/locales/loader')
+const { writeOnlyServerSideFieldAccess } = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, dvAndSender, softDeleted, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, itemsQuery } = require('@parapet/keystone/schema')
+const { getLocalized } = require('@parapet/locales/loader')
 
 const { LOCALES } = require('@condo/domains/common/constants/locale')
 const { normalizeText } = require('@condo/domains/common/utils/text')

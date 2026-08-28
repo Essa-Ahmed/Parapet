@@ -1,8 +1,8 @@
 import { Col, Layout, Row, Typography } from 'antd'
 import React, { CSSProperties, useCallback, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
 
 
 const { Content } = Layout

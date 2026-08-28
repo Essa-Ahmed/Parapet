@@ -1,7 +1,7 @@
 const express = require('express')
 
-const conf = require('@open-condo/config')
-const { expressErrorHandler } = require('@open-condo/keystone/utils/errors/expressErrorHandler')
+const conf = require('@parapet/config')
+const { expressErrorHandler } = require('@parapet/keystone/utils/errors/expressErrorHandler')
 
 const {
     RedisGuard,

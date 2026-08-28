@@ -1,9 +1,9 @@
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { getSchemaCtx, find } = require('@open-condo/keystone/schema')
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { configure, checkAccess, getAvailableChannels } = require('@open-condo/messaging')
+const conf = require('@parapet/config')
+const { getSchemaCtx, find } = require('@parapet/keystone/schema')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { configure, checkAccess, getAvailableChannels } = require('@parapet/messaging')
 
 const { createTestOrganization, createTestOrganizationEmployee, createTestOrganizationEmployeeRole, updateTestOrganizationEmployee } = require('@condo/domains/organization/utils/testSchema')
 const { makeClientWithProperty } = require('@condo/domains/property/utils/testSchema')

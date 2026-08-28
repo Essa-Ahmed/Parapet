@@ -2,7 +2,7 @@ import getConfig from 'next/config'
 import React, { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Tabs } from '@open-condo/ui'
+import { Tabs } from '@parapet/ui'
 
 import { PASSWORD_AUTH_METHOD } from '@/domains/common/constants/auth'
 

@@ -4,11 +4,11 @@
 const index = require('@app/condo/index')
 const AWS = require('aws-sdk')
 
-const { awsRouterHandler } = require('@open-condo/keystone/fileAdapter/awsFileAdapter')
+const { awsRouterHandler } = require('@parapet/keystone/fileAdapter/awsFileAdapter')
 const {
     setFakeClientMode,
     makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestBillingIntegration,

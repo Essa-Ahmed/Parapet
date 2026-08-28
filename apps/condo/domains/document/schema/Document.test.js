@@ -7,8 +7,8 @@ const path = require('path')
 const { faker } = require('@faker-js/faker')
 const { gql } = require('graphql-tag')
 
-const conf = require('@open-condo/config')
-const { FileRecord } = require('@open-condo/files/schema/utils/testSchema')
+const conf = require('@parapet/config')
+const { FileRecord } = require('@parapet/files/schema/utils/testSchema')
 const {
     makeLoggedInAdminClient,
     makeClient,
@@ -16,11 +16,11 @@ const {
     expectToThrowGQLError,
     catchErrorFrom,
     getUploadingFile,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 
 const TEST_FILE = path.resolve(conf.PROJECT_ROOT, 'apps/condo/domains/common/test-assets/dino.png')

@@ -1,6 +1,6 @@
 import React, { CSSProperties, useEffect, useState } from 'react'
 
-import { Card, Space, Typography } from '@open-condo/ui'
+import { Card, Space, Typography } from '@parapet/ui'
 
 import { Loader } from './Loader'
 

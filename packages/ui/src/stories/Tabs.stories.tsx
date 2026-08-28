@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { FileText } from '@open-condo/icons'
-import { Tabs, Typography, Radio, RadioGroup } from '@open-condo/ui/src'
-import type { TabItem } from '@open-condo/ui/src'
+import { FileText } from '@parapet/icons'
+import { Tabs, Typography, Radio, RadioGroup } from '@parapet/ui/src'
+import type { TabItem } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

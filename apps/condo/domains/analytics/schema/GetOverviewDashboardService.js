@@ -5,9 +5,9 @@
 const dayjs = require('dayjs')
 const { get, isEmpty } = require('lodash')
 
-const { GQLErrorCode: { FORBIDDEN } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
+const { GQLErrorCode: { FORBIDDEN } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
 
 const { PAYMENT_WITHDRAWN_STATUS, PAYMENT_DONE_STATUS } = require('@condo/domains/acquiring/constants/payment')
 const access = require('@condo/domains/analytics/access/GetOverviewDashboardService')

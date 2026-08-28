@@ -1,5 +1,5 @@
-const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { SHARED_ID_CONSTRAINT } = require('@dev-portal-api/domains/common/constants/errors')
 

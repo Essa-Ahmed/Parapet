@@ -2,7 +2,7 @@ import { Typography } from 'antd'
 import isEmpty from 'lodash/isEmpty'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { renderBlockedObject } from '@condo/domains/common/components/GraphQlSearchInput'
 

@@ -6,7 +6,7 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 const template = require('lodash/template')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const VARIABLE_REGEXP = /{([\s\S]+?)}/g
 

@@ -2,7 +2,7 @@ import { Col, Row, RowProps } from 'antd'
 import { EllipsisConfig } from 'antd/es/typography/Base'
 import React from 'react'
 
-import { Typography, TypographyTextProps } from '@open-condo/ui'
+import { Typography, TypographyTextProps } from '@parapet/ui'
 
 import { useLayoutContext } from './LayoutContext'
 

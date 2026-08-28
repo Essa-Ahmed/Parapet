@@ -2,8 +2,8 @@ import { BuildingUnitSubType } from '@app/condo/schema'
 import { Col, InputNumber, Row } from 'antd'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography, Select, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography, Select, Button } from '@parapet/ui'
 
 import {
     INPUT_STYLE,

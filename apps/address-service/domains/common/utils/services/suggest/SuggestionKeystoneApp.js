@@ -1,7 +1,7 @@
 const express = require('express')
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { INJECTIONS_PROVIDER } = require('@address-service/domains/common/constants/providers')
 const { appendDbAddressesToSuggestions } = require('@address-service/domains/common/utils/services/appendDbAddressesToSuggestions')

@@ -5,7 +5,7 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { TourStep: TourStepGQL } = require('@condo/domains/onboarding/gql')
 const { SYNC_TOUR_STEPS_MUTATION } = require('@condo/domains/onboarding/gql')

@@ -1,7 +1,7 @@
 import withLess from 'next-with-less'
 
-import conf from '@open-condo/config'
-import { nextCamelCaseCSSModulesTransform } from '@open-condo/miniapp-utils/helpers/webpack'
+import conf from '@parapet/config'
+import { nextCamelCaseCSSModulesTransform } from '@parapet/miniapp-utils/helpers/webpack'
 
 import { antGlobalVariables } from '@condo/domains/common/constants/style'
 import { getCurrentVersion } from '@condo/domains/common/utils/VersioningMiddleware'
@@ -80,9 +80,9 @@ const regionMessengerEmployeeBotLink = conf['REGION_MESSENGER_EMPLOYEE_BOT_LINK'
 
 const nextConfig: NextConfig = {
     transpilePackages: [
-        '@open-condo/codegen',
-        '@open-condo/next',
-        '@open-condo/featureflags',
+        '@parapet/codegen',
+        '@parapet/next',
+        '@parapet/featureflags',
         '@condo/domains',
     ],
     experimental: {},

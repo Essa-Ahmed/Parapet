@@ -8,7 +8,7 @@ const { faker } = require('@faker-js/faker')
 const archiver = require('archiver')
 const unzipper = require('unzipper')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { modifyZipStream } = require('./streams')
 

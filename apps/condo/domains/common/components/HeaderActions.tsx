@@ -1,8 +1,8 @@
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tabs } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Tabs } from '@parapet/ui'
 
 import { useAuthMethods } from '@condo/domains/user/hooks/useAuthMethods'
 

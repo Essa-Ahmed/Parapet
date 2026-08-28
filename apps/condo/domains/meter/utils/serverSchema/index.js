@@ -5,8 +5,8 @@
  */
 const uniq = require('lodash/uniq')
 
-const { generateServerUtils } = require('@open-condo/codegen/generate.server.utils')
-const { find } = require('@open-condo/keystone/schema')
+const { generateServerUtils } = require('@parapet/codegen/generate.server.utils')
+const { find } = require('@parapet/keystone/schema')
 
 const { GqlWithKnexLoadList } = require('@condo/domains/common/utils/serverSchema')
 const { REGISTER_METERS_READINGS_MUTATION, REGISTER_PROPERTY_METERS_READINGS_MUTATION } = require('@condo/domains/meter/gql')

@@ -1,6 +1,6 @@
-jest.mock('@open-condo/config', () => {
-    const actual = jest.requireActual('@open-condo/config')
-    const VOIP_CALL_STATUS_JWT_SECRET = jest.requireActual('@open-condo/miniapp-utils/helpers/uuid').generateUUIDv4()
+jest.mock('@parapet/config', () => {
+    const actual = jest.requireActual('@parapet/config')
+    const VOIP_CALL_STATUS_JWT_SECRET = jest.requireActual('@parapet/miniapp-utils/helpers/uuid').generateUUIDv4()
     return new Proxy(actual, {
         set: () => {},
         get: (target, p) => {
@@ -20,7 +20,7 @@ const {
     makeClient,
     expectToThrowGQLErrorToResult,
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CALL_NOT_FOUND_ERROR } = require('@condo/domains/miniapp/constants')
 const {

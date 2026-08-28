@@ -1,8 +1,8 @@
 const { isEmpty, get, chunk } = require('lodash')
 
-const { createInstance } = require('@open-condo/clients/address-service-client')
-const { AddressFromStringParser } = require('@open-condo/clients/address-service-client/utils/parseAddressesFromString')
-const { find } = require('@open-condo/keystone/schema')
+const { createInstance } = require('@parapet/clients/address-service-client')
+const { AddressFromStringParser } = require('@parapet/clients/address-service-client/utils/parseAddressesFromString')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     ERRORS,

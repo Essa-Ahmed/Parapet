@@ -4,7 +4,7 @@ const Knex = require('knex')
 const { hideBin } = require('yargs/helpers')
 const yargs = require('yargs/yargs')
 
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils')
 
 const { DEFAULT_FILE_ADAPTER } = require('@condo/domains/common/constants/uploads')
 

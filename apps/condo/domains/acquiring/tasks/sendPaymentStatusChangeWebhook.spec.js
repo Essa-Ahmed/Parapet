@@ -3,15 +3,15 @@
  */
 const { faker } = require('@faker-js/faker')
 
-jest.mock('@open-condo/keystone/schema', () => ({
+jest.mock('@parapet/keystone/schema', () => ({
     getSchemaCtx: jest.fn().mockReturnValue({ keystone: {} }),
     getById: jest.fn(),
 }))
-jest.mock('@open-condo/webhooks/utils/queueWebhookPayload')
+jest.mock('@parapet/webhooks/utils/queueWebhookPayload')
 jest.mock('@condo/domains/acquiring/utils/serverSchema/paymentWebhookHelpers')
 
-const { getById } = require('@open-condo/keystone/schema')
-const { queueWebhookPayload } = require('@open-condo/webhooks/utils/queueWebhookPayload')
+const { getById } = require('@parapet/keystone/schema')
+const { queueWebhookPayload } = require('@parapet/webhooks/utils/queueWebhookPayload')
 
 const {
     getWebhookConfig,

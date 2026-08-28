@@ -4,9 +4,9 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { CSSProperties, useCallback } from 'react'
 
-import { Star, List, House, SmartHome, Rocket, CircleEllipsis, CheckSquare, Ruble } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { Star, List, House, SmartHome, Rocket, CircleEllipsis, CheckSquare, Ruble } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'
 import { SideBlockTabs, TopRowTabs, Tab } from '@condo/domains/common/components/Tabs'

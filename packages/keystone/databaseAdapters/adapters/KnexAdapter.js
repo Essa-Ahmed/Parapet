@@ -1,7 +1,7 @@
 const { KnexAdapter: OriginalKnexAdapter } = require('@open-keystone/adapter-knex')
 const { knex } = require('knex')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 class KnexAdapter extends OriginalKnexAdapter {
     /**

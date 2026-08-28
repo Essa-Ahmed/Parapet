@@ -1,8 +1,8 @@
 import { Affix, Space } from 'antd'
 import React, { useCallback, useState } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { Alert, Button, AlertProps } from '@open-condo/ui'
+import { useAuth } from '@parapet/next/auth'
+import { Alert, Button, AlertProps } from '@parapet/ui'
 
 
 export interface ITopNotificationAction {

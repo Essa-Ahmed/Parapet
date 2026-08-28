@@ -1,11 +1,11 @@
 const dayjs = require('dayjs')
 const { get, isEmpty, find } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@open-condo/keystone/databaseAdapters/utils')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@parapet/keystone/databaseAdapters/utils')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
+const { i18n } = require('@parapet/locales/loader')
 
 const {
     sortStatusesByType,

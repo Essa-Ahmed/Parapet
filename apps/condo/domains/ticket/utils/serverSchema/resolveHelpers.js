@@ -1,9 +1,9 @@
 const dayjs = require('dayjs')
 const { isUndefined, isEmpty, get } = require('lodash')
 
-const { execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const { find } = require('@open-condo/keystone/schema')
-const { getById, getByCondition } = require('@open-condo/keystone/schema')
+const { execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const { find } = require('@parapet/keystone/schema')
+const { getById, getByCondition } = require('@parapet/keystone/schema')
 
 const { Contact } = require('@condo/domains/contact/utils/serverSchema')
 const { FLAT_UNIT_TYPE, SECTION_SECTION_TYPE, PARKING_UNIT_TYPE, PARKING_SECTION_TYPE } = require('@condo/domains/property/constants/common')

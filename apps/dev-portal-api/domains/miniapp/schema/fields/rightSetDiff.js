@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { B2B_APP_ACCESS_RIGHT_SET_APPROVED_STATUS } = require('@dev-portal-api/domains/miniapp/constants/b2bAppAccessRightSet')
 

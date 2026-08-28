@@ -5,7 +5,7 @@
 const { faker } = require('@faker-js/faker')
 const { cloneDeep } = require('lodash')
 
-const { makeLoggedInAdminClient, makeClient, expectToThrowAuthenticationErrorToResult } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, expectToThrowAuthenticationErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { DEVICE_PLATFORM_IOS } = require('@condo/domains/notification/constants/constants')
 const { _internalSendNotificationNewMobileAppVersionByTestClient, MessageBatch } = require('@condo/domains/notification/utils/testSchema')

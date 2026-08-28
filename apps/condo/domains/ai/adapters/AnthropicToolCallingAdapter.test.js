@@ -16,8 +16,8 @@ const createAdapter = async ({
     const getSchemaCtxMock = jest.fn().mockReturnValue({ keystone: keystoneMock })
     const getAssistantToolsMock = jest.fn().mockReturnValue([])
 
-    jest.doMock('@open-condo/config', () => config, { virtual: true })
-    jest.doMock('@open-condo/keystone/schema', () => ({
+    jest.doMock('@parapet/config', () => config, { virtual: true })
+    jest.doMock('@parapet/keystone/schema', () => ({
         getSchemaCtx: getSchemaCtxMock,
         getById: getByIdMock,
     }), { virtual: true })

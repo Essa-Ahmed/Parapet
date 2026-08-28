@@ -1,6 +1,6 @@
 const path = require('path')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { createOidcClient } = require('@condo/domains/user/oidc')
 

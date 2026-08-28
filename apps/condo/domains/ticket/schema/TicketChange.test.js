@@ -12,9 +12,9 @@ const {
     expectToThrowGraphQLRequestError,
     expectToThrowGraphQLRequestErrors,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
-const { makeLoggedInAdminClient, makeClient, DATETIME_RE } = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, DATETIME_RE } = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { createTestContact } = require('@condo/domains/contact/utils/testSchema')
 const { HOLDING_TYPE } = require('@condo/domains/organization/constants/common')

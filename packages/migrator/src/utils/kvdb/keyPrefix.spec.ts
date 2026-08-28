@@ -33,7 +33,7 @@ describe('Key prefixing utils', () => {
         })
         describe('Real scenarios test', () => {
             const cases = [
-                ['@open-condo/keystone', 'keystone'],
+                ['@parapet/keystone', 'keystone'],
                 ['@app/address-service', 'address_service'],
                 ['@app/condo', 'condo'],
                 ['@app/dev-portal-api', 'dev_portal_api'],

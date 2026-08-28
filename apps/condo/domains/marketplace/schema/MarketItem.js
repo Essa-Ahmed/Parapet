@@ -5,9 +5,9 @@ const chunk = require('lodash/chunk')
 const map = require('lodash/map')
 const pick = require('lodash/pick')
 
-const { isSoftDelete } = require('@open-condo/keystone/access')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find } = require('@open-condo/keystone/schema')
+const { isSoftDelete } = require('@parapet/keystone/access')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/marketplace/access/MarketItem')
 const { MarketItemPrice } = require('@condo/domains/marketplace/utils/serverSchema')

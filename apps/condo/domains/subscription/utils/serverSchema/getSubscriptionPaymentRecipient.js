@@ -1,5 +1,5 @@
-const conf = require('@open-condo/config')
-const { find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { find } = require('@parapet/keystone/schema')
 
 /**
  * Gets subscription payment recipient organization ID and acquiring integration.

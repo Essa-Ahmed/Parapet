@@ -3,7 +3,7 @@ const path = require('path')
 const { GraphQLApp } = require('@open-keystone/app-graphql')
 const isEmpty = require('lodash/isEmpty')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { Contact } = require('@condo/domains/contact/utils/serverSchema')
 

@@ -1,7 +1,7 @@
 const Anthropic = require('@anthropic-ai/sdk')
 
-const conf = require('@open-condo/config')
-const { getSchemaCtx, getById } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getSchemaCtx, getById } = require('@parapet/keystone/schema')
 
 const { AbstractAdapter } = require('./AbstractAdapter')
 

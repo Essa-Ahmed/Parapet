@@ -9,7 +9,7 @@ import {
     QueryAllMarketItemPricesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MarketItemPrice as MarketItemPriceGQL } from '@condo/domains/marketplace/gql'
 

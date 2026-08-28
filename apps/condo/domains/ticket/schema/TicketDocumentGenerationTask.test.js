@@ -9,7 +9,7 @@ const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedErrorToObjects, waitFor, expectToThrowGQLError,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { DEFAULT_ORGANIZATION_TIMEZONE } = require('@condo/domains/organization/constants/common')
 const { makeEmployeeUserClientWithAbilities, updateTestOrganization, createTestOrganizationEmployee } = require('@condo/domains/organization/utils/testSchema')

@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 const { get, map, cloneDeep, uniq, difference } = require('lodash')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { TicketChange } = require('./index')
 

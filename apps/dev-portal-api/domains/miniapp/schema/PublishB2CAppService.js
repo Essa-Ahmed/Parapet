@@ -8,10 +8,10 @@ const dayjs = require('dayjs')
 const got = require('got')
 
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { KVLocker } = require('@open-condo/keystone/locks')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { KVLocker } = require('@parapet/keystone/locks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')
 const { developmentClient, productionClient } = require('@dev-portal-api/domains/common/utils/serverClients')

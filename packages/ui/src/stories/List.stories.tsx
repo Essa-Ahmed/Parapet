@@ -1,4 +1,4 @@
-import { List as Component } from '@open-condo/ui/src'
+import { List as Component } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

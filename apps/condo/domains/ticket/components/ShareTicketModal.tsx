@@ -10,9 +10,9 @@ import getConfig from 'next/config'
 import Link from 'next/link'
 import React, { useCallback, useState } from 'react'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal, Typography } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal, Typography } from '@parapet/ui'
 
 import { GraphQlSearchInput } from '@condo/domains/common/components/GraphQlSearchInput'
 import { EN_LOCALE } from '@condo/domains/common/constants/locale'

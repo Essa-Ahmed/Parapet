@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { z } from 'zod'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { CUSTOM_TOUR_STEPS } from '@condo/domains/common/constants/featureflags'
 

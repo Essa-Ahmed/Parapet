@@ -1,7 +1,7 @@
 import isEmpty from 'lodash/isEmpty'
 import pickBy from 'lodash/pickBy'
 
-import { FilterState, FullTableState, RowSelectionState, SortState } from '@open-condo/ui/src'
+import { FilterState, FullTableState, RowSelectionState, SortState } from '@parapet/ui/src'
 
 type ParsedUrlQuery = Record<string, string | string[]>
 

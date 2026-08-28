@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/migrator",
+  "name": "@parapet/migrator",
   "version": "0.0.0-development",
   "description": "CLI util to run code and infrastructure migrations for condo-based applications",
   "repository": {
@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^7.6.0",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@types/ioredis": "^4.28.5",
     "@types/jest": "^29.5.14",
     "@types/node": "^24",

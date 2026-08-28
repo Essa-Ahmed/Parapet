@@ -1,4 +1,4 @@
-const { getById, GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { getById, GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { createTourStepsForOrganization } = require('@condo/domains/onboarding/utils/serverSchema')
 const access = require('@condo/domains/organization/access/RegisterNewOrganizationService')

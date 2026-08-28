@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Button, ButtonProps } from '@open-condo/ui'
+import { Button, ButtonProps } from '@parapet/ui'
 
 import styles from './AuthButton.module.css'
 

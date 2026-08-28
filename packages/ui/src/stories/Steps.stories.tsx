@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { Steps as Component, Button, Space } from '@open-condo/ui/src'
+import { Steps as Component, Button, Space } from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

@@ -5,7 +5,7 @@ const nextCookie = require('next-cookies')
 const { parseAcceptLanguageHeader } = require('./headers')
 
 
-// TODO: Take it from @open-condo/config (right now it's not working and all apps implements only 2 locales, so maybe it's overhead)
+// TODO: Take it from @parapet/config (right now it's not working and all apps implements only 2 locales, so maybe it's overhead)
 const ACCEPT_LOCALES = ['ru', 'en', 'es']
 
 /**

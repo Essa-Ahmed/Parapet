@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Modal, Typography } from '@open-condo/ui'
+import { Modal, Typography } from '@parapet/ui'
 
 import { AuthForm } from '@/domains/common/components/auth/AuthForm'
 

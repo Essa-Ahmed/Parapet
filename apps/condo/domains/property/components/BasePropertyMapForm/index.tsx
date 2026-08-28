@@ -4,7 +4,7 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { FormWithAction, IFormWithActionChildren } from '@condo/domains/common/components/containers/FormList'

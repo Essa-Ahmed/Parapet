@@ -7,11 +7,11 @@ const {
     makeClient,
     UUID_RE,
     expectValuesOfCommonFields,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CSV, COMPLETED, CANCELLED } = require('@condo/domains/common/constants/import')
 const {

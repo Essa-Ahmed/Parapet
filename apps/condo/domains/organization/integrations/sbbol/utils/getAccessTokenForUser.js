@@ -1,4 +1,4 @@
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { SbbolOauth2Api } = require('@condo/domains/organization/integrations/sbbol/oauth2')
 const { getSbbolSecretStorage } = require('@condo/domains/organization/integrations/sbbol/utils/getSbbolSecretStorage')

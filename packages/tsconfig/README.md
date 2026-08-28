@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/tsconfig?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/tsconfig
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/tsconfig?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/tsconfig
 
-# `@open-condo/tsconfig` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/tsconfig` [![NPM][npm-badge-link]][npm-pkg-link]
 
 > A set of frequently used tsconfig.json for various typescript applications within the Parapet ecosystem.
 
@@ -12,11 +12,11 @@
 ## Installation
 To install package simply run the following command if you're using npm as your package manager:
 ```bash
-npm i @open-condo/tsconfig
+npm i @parapet/tsconfig
 ```
 or it's yarn alternative
 ```bash
-yarn add @open-condo/tsconfig
+yarn add @parapet/tsconfig
 ```
 
 ## Usage
@@ -28,7 +28,7 @@ To use a config, simply add it to the `extends` field of your `tsconfig.json`.
 ```json
 {
   "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@open-condo/tsconfig/react-lib.json",
+  "extends": "@parapet/tsconfig/react-lib.json",
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "dist"
@@ -43,7 +43,7 @@ To use a config, simply add it to the `extends` field of your `tsconfig.json`.
 ```json
 {
   "schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@open-condo/tsconfig/next-app.json",
+  "extends": "@parapet/tsconfig/next-app.json",
   "compilerOptions": {
     "baseUrl": "."
   },

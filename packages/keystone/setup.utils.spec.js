@@ -2,7 +2,7 @@ const { KnexAdapter } = require('@open-keystone/adapter-knex')
 const { MongooseAdapter } = require('@open-keystone/adapter-mongoose')
 const { PrismaAdapter: OriginalPrismaAdapter } = require('@open-keystone/adapter-prisma')
 
-const { BalancingReplicaKnexAdapter, BalancingReplicaPrismaAdapter, PrismaAdapter } = require('@open-condo/keystone/databaseAdapters/index')
+const { BalancingReplicaKnexAdapter, BalancingReplicaPrismaAdapter, PrismaAdapter } = require('@parapet/keystone/databaseAdapters/index')
 
 const { getAdapter, getCookieSecret } = require('./setup.utils')
 

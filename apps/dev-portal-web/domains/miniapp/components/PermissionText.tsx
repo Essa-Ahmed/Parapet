@@ -1,8 +1,8 @@
 import React, { useMemo } from 'react'
 import { useIntl, FormattedMessage } from 'react-intl'
 
-import { QuestionCircle } from '@open-condo/icons'
-import { Typography, Space, Tooltip } from '@open-condo/ui'
+import { QuestionCircle } from '@parapet/icons'
+import { Typography, Space, Tooltip } from '@parapet/ui'
 
 import styles from './PermissionText.module.css'
 

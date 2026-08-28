@@ -15,7 +15,7 @@ const {
     expectToThrowAccessDeniedErrorToObjects,
     expectToThrowUniqueConstraintViolationError,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { UNIQUE_CONSTRAINT_ERROR } = require('@condo/domains/common/constants/errors')
 const { DIRTY_INVITE_NEW_EMPLOYEE_SMS_MESSAGE_TYPE, DIRTY_INVITE_NEW_EMPLOYEE_EMAIL_MESSAGE_TYPE, MESSAGE_BLACKLISTED_STATUS } = require('@condo/domains/notification/constants/constants')

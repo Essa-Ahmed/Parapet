@@ -11,19 +11,19 @@ Condo UI – это библиотека адаптивных React-компон
 Чтобы установить библиотеку, просто выполните следующую команду в соответствии с вашим пакетным менеджером:
 <Tabs labels={['npm', 'yarn', 'pnpm']}>
     ```bash
-    npm i @open-condo/ui
+    npm i @parapet/ui
     ```
     ```bash
-    yarn add @open-condo/ui
+    yarn add @parapet/ui
     ```
     ```bash
-    pnpm i @open-condo/ui
+    pnpm i @parapet/ui
     ```
 </Tabs>
 
 После чего добавьте CSS-стили Condo UI в свое приложение и все компоненты Condo UI станут доступны для использования:
 ```typescript
-import '@open-condo/ui/dist/styles.min.css'
+import '@parapet/ui/dist/styles.min.css'
 ```
 
 
@@ -32,18 +32,18 @@ import '@open-condo/ui/dist/styles.min.css'
 Вы можете импортировать необходимый компонент следующим образом:
 
 ```typescript jsx
-import { Button } from '@open-condo/ui'
-import type { ButtonProps } from '@open-condo/ui'
+import { Button } from '@parapet/ui'
+import type { ButtonProps } from '@parapet/ui'
 ```
 
 Помимо компонентов в библиотеке так же доступна и вся цветовая палитра Condo UI. Получить её можно либо в формате JS-объекта,
 либо в формате CSS-переменных вместе с другими CSS-токенами:
 <Tabs labels={['JS-object', 'CSS-vars']}>
     ```typescript
-    import { colors } from '@open-condo/ui/colors'
+    import { colors } from '@parapet/ui/colors'
     ```
     ```typescript
-    import '@open-condo/ui/style-vars/css'
+    import '@parapet/ui/style-vars/css'
     ```
 </Tabs>
 

@@ -2,9 +2,9 @@ const Big = require('big.js')
 const dayjs = require('dayjs')
 const { get, isNil, isUndefined } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const {
     PAYMENT_DONE_STATUS,

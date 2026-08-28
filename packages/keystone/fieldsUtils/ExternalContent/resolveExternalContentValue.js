@@ -1,4 +1,4 @@
-const { getObjectStream, readFileFromStream } = require('@open-condo/keystone/file/utils')
+const { getObjectStream, readFileFromStream } = require('@parapet/keystone/file/utils')
 
 const { DEFAULT_PROCESSORS } = require('./defaultProcessors')
 const { getOrCreateLoader } = require('./getOrCreateLoader')

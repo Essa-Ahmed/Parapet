@@ -7,9 +7,9 @@ import throttle from 'lodash/throttle'
 import uniqBy from 'lodash/uniqBy'
 import React, { Dispatch, SetStateAction, useCallback, useEffect, useMemo, useState } from 'react'
 
-import { Close } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { colors } from '@open-condo/ui/colors'
+import { Close } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { colors } from '@parapet/ui/colors'
 
 import Select, { CustomSelectProps } from '@condo/domains/common/components/antd/Select'
 import { Loader } from '@condo/domains/common/components/Loader'

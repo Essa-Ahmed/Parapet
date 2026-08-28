@@ -19,9 +19,9 @@ const { flattenDeep, fromPairs, toPairs, get, isFunction, isEmpty, template, pic
 const fetch = require('node-fetch')
 const { CookieJar, Cookie } = require('tough-cookie')
 
-const { throwIfError } = require('@open-condo/codegen/generate.test.utils')
-const conf = require('@open-condo/config')
-const { getTranslations } = require('@open-condo/locales/loader')
+const { throwIfError } = require('@parapet/codegen/generate.test.utils')
+const conf = require('@parapet/config')
+const { getTranslations } = require('@parapet/locales/loader')
 
 const { GQLErrorCode, GQLInternalErrorTypes } = require('./errors')
 const { prepareKeystoneExpressApp } = require('./prepareKeystoneApp')

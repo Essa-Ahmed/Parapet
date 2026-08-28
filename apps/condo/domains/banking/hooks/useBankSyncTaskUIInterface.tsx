@@ -8,8 +8,8 @@ import { notification } from 'antd'
 import { useRouter } from 'next/router'
 import { useCallback } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button } from '@parapet/ui'
 
 import { SBBOL } from '@condo/domains/banking/constants'
 import { ITask, TASK_REMOVE_STRATEGY } from '@condo/domains/common/components/tasks'

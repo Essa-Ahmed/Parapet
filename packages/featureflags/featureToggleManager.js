@@ -1,11 +1,11 @@
 const { GrowthBook } = require('@growthbook/growthbook')
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getFeatureFlag } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getFeatureFlag } = require('@parapet/keystone/test.utils')
 
 const logger = getLogger('feature-toggle-manager')
 

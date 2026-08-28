@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { CONFIRM_PHONE_SMS_MAX_RETRIES } = require('@condo/domains/user/constants/common')
 const {

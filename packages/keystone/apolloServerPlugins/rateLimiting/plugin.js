@@ -1,7 +1,7 @@
 const ms = require('ms')
 
-const { GQLError, GQLErrorCode: { TOO_MANY_REQUESTS } } = require('@open-condo/keystone/errors')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { GQLError, GQLErrorCode: { TOO_MANY_REQUESTS } } = require('@parapet/keystone/errors')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { validatePluginOptions } = require('./config.utils')
 const {

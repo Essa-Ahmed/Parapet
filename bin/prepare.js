@@ -14,7 +14,7 @@ const {
     safeExec,
     fillGlobalEnvWithDefaultValues,
     fillAppEnvWithDefaultValues,
-} = require('@open-condo/cli')
+} = require('@parapet/cli')
 
 const DEFAULT_DB_NAME_PREFIX = 'local'
 const DEFAULT_APP_HTTPS_SUBDOMAIN = 'app.localhost'

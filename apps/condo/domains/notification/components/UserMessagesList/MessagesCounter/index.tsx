@@ -2,8 +2,8 @@ import { Badge } from 'antd'
 import classnames from 'classnames'
 import React, { useEffect, useMemo, useState } from 'react'
 
-import { Bell } from '@open-condo/icons'
-import { colors } from '@open-condo/ui/colors'
+import { Bell } from '@parapet/icons'
+import { colors } from '@parapet/ui/colors'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 

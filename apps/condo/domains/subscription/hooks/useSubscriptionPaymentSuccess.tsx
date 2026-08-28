@@ -4,8 +4,8 @@ import dayjs from 'dayjs'
 import { useRouter } from 'next/router'
 import React, { useCallback, useEffect, useRef } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 
 type UseSubscriptionPaymentSuccessParams = {

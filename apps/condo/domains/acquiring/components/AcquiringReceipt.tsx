@@ -8,7 +8,7 @@ import get from 'lodash/get'
 import pick from 'lodash/pick'
 import React, { useEffect, useRef } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { colors } from '@condo/domains/common/constants/style'
 import { createWrappedPdf } from '@condo/domains/common/utils/pdf'

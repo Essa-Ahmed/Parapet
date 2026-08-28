@@ -1,4 +1,4 @@
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { NatsAuthCalloutService } = require('./NatsAuthCalloutService')
 const { NatsClient } = require('./NatsClient')

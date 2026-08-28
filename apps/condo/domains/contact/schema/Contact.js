@@ -4,10 +4,10 @@
 
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, find, getByCondition } = require('@open-condo/keystone/schema')
-const { webHooked } = require('@open-condo/webhooks/plugins')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, find, getByCondition } = require('@parapet/keystone/schema')
+const { webHooked } = require('@parapet/webhooks/plugins')
 
 const { PHONE_WRONG_FORMAT_ERROR, EMAIL_WRONG_FORMAT_ERROR, PROPERTY_REQUIRED_ERROR } = require('@condo/domains/common/constants/errors')
 const { UNIT_TYPE_FIELD, META_FIELD } = require('@condo/domains/common/schema/fields')

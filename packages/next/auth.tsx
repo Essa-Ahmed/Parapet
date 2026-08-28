@@ -4,7 +4,7 @@ import get from 'lodash/get'
 import { NextPage } from 'next'
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react'
 
-import { isSSR } from '@open-condo/miniapp-utils'
+import { isSSR } from '@parapet/miniapp-utils'
 
 import { DEBUG_RERENDERS, DEBUG_RERENDERS_BY_WHY_DID_YOU_RENDER, preventInfinityLoop, getContextIndependentWrappedInitialProps } from './_utils'
 import { useApolloClient, useMutation, useQuery } from './apollo'

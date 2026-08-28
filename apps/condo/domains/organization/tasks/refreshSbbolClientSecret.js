@@ -1,9 +1,9 @@
 const passwordGenerator = require('generate-password')
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const conf = require('@parapet/config')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const { getSbbolSecretStorage, changeClientSecret } = require('@condo/domains/organization/integrations/sbbol/utils')
 const { getAccessTokenForUser } = require('@condo/domains/organization/integrations/sbbol/utils/getAccessTokenForUser')

@@ -5,10 +5,10 @@
  */
 const { faker } = require('@faker-js/faker')
 const path = require('path')
-const conf = require('@open-condo/config')
-const { getUploadingFile } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { getUploadingFile } = require('@parapet/keystone/test.utils')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { Invoice: InvoiceGQL } = require('@condo/domains/marketplace/gql')
 const { MarketCategory: MarketCategoryGQL } = require('@condo/domains/marketplace/gql')

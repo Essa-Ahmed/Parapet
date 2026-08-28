@@ -4,10 +4,10 @@
 
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { getByCondition } = require('@open-condo/keystone/schema')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { getByCondition } = require('@parapet/keystone/schema')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/miniapp/access/B2BAppAccessRight')
 const { ACCESS_RIGHT_SET_NOT_FOR_CONNECTED_B2B_APP, ACCESS_RIGHT_SET_GLOBAL_RIGHT_SET_REQUIRED, ACCESS_RIGHT_SET_GLOBAL_TYPE } = require('@condo/domains/miniapp/constants')

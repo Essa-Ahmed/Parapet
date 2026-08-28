@@ -4,8 +4,8 @@
 
 const dayjs = require('dayjs')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { makeClient } = require('@open-condo/keystone/test.utils')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
@@ -13,7 +13,7 @@ const {
     expectToThrowUniqueConstraintViolationError,
     expectToThrowGQLError,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { B2B_APP_PUBLISH_REQUEST_UNIQUE_CONSTRAINT } = require('@dev-portal-api/domains/miniapp/constants/constraints')
 const { APPROVE_NOT_ALLOWED } = require('@dev-portal-api/domains/miniapp/constants/errors')

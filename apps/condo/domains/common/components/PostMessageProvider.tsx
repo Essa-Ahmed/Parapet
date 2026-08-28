@@ -2,10 +2,10 @@ import { notification } from 'antd'
 import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
-import { IFRAME_METADATA_SCHEMA } from '@open-condo/miniapp-utils/helpers/iframe'
-import { PostMessageProvider as DefaultProvider } from '@open-condo/miniapp-utils/helpers/messaging'
-import type { NotificationsApi, ModalsApi } from '@open-condo/miniapp-utils/helpers/messaging'
-import { Modal } from '@open-condo/ui'
+import { IFRAME_METADATA_SCHEMA } from '@parapet/miniapp-utils/helpers/iframe'
+import { PostMessageProvider as DefaultProvider } from '@parapet/miniapp-utils/helpers/messaging'
+import type { NotificationsApi, ModalsApi } from '@parapet/miniapp-utils/helpers/messaging'
+import { Modal } from '@parapet/ui'
 
 import { B2BAppFrame } from '@condo/domains/miniapp/components/B2BAppFrame'
 

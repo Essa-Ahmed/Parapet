@@ -3,9 +3,9 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { useOrganization } from '@parapet/next/organization'
 
 import { INTEGRATION_TYPE_B2B_APP, INTEGRATION_TYPE_BILLING } from '@condo/domains/billing/constants/constants'
 import { PromoAppConfig } from '@condo/domains/billing/hooks/useSelectBillingPromoBanner'

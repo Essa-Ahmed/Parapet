@@ -9,7 +9,7 @@ import {
     QueryAllTicketStatusesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { TicketStatus as TicketStatusGQL } from '@condo/domains/ticket/gql'
 

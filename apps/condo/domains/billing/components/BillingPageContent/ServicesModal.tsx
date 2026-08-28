@@ -5,9 +5,9 @@ import { Typography, Space, Table, Row, Col } from 'antd'
 import get from 'lodash/get'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { ChevronDown, ChevronUp } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal } from '@open-condo/ui'
+import { ChevronDown, ChevronUp } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal } from '@parapet/ui'
 
 import { useServicesTableColumns } from '@condo/domains/billing/hooks/useServicesTableColumns'
 import { TableRecord } from '@condo/domains/common/components/Table/Index'

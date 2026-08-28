@@ -1,4 +1,4 @@
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const { normalizePhone } = require('@condo/domains/common/utils/phone')
 

@@ -6,8 +6,8 @@ import dynamic from 'next/dynamic'
 import React, { useRef, useEffect, useState, useCallback } from 'react'
 import InfiniteScroll from 'react-infinite-scroll-component'
 
-import { ChevronDown } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
+import { ChevronDown } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
 
 import TicketChart, {
     ChartConfigResult,

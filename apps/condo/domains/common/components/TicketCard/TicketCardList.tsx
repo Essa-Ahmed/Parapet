@@ -8,9 +8,9 @@ import pickBy from 'lodash/pickBy'
 import qs, { IStringifyOptions } from 'qs'
 import React from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Card, Space } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Card, Space } from '@parapet/ui'
 
 import { Loader } from '@condo/domains/common/components/Loader'
 

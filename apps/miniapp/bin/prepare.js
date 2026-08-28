@@ -1,4 +1,4 @@
-const { prepareCondoAppOidcConfig, prepareCondoAppB2BAppConfig, updateAppEnvFile, prepareAppEnvLocalAdminUsers, getAppEnvValue } = require('@open-condo/cli')
+const { prepareCondoAppOidcConfig, prepareCondoAppB2BAppConfig, updateAppEnvFile, prepareAppEnvLocalAdminUsers, getAppEnvValue } = require('@parapet/cli')
 
 const main = async ([B2BAppName = 'miniapp']) => {
     // 1) register oidc url in condo

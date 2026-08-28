@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/apollo-server-client",
+  "name": "@parapet/apollo-server-client",
   "version": "1.0.0",
   "description": "Graphql apollo client to use on server side",
   "main": "index.js",

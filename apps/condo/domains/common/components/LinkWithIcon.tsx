@@ -1,8 +1,8 @@
 import Link from 'next/link'
 import React, { useMemo } from 'react'
 
-import { IconProps } from '@open-condo/icons'
-import { Typography, TypographyLinkProps } from '@open-condo/ui'
+import { IconProps } from '@parapet/icons'
+import { Typography, TypographyLinkProps } from '@parapet/ui'
 
 
 type LinkWithIconPropsType = {

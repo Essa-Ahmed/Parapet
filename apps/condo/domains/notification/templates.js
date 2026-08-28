@@ -9,8 +9,8 @@ const unescape = require('lodash/unescape')
 const mjml2html = require('mjml')
 const Nunjucks = require('nunjucks')
 
-const conf = require('@open-condo/config')
-const { i18n, getLocalized, renderTranslation } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { i18n, getLocalized, renderTranslation } = require('@parapet/locales/loader')
 
 const { LOCALES } = require('@condo/domains/common/constants/locale')
 

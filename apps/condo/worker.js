@@ -1,10 +1,10 @@
 // eslint-disable-next-line
-const conf = require('@open-condo/config')  // Note: we need to prepare process.env first
+const conf = require('@parapet/config')  // Note: we need to prepare process.env first
 // eslint-disable-next-line
 const tracer = require('dd-trace')  // Note: required for monkey patching
 
-const { createWorker } = require('@open-condo/keystone/tasks')
-const { getAppName, getXRemoteApp, getXRemoteClient, getXRemoteVersion } = require('@open-condo/keystone/tracingUtils')
+const { createWorker } = require('@parapet/keystone/tasks')
+const { getAppName, getXRemoteApp, getXRemoteClient, getXRemoteVersion } = require('@parapet/keystone/tracingUtils')
 
 const index = require('./index')
 

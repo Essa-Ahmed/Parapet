@@ -3,10 +3,10 @@ import isFunction from 'lodash/isFunction'
 import isNil from 'lodash/isNil'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Button } from '@open-condo/ui'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Button } from '@parapet/ui'
 
 import { ActiveModalType, BaseImportWrapper } from '@condo/domains/common/components/Import/BaseImportWrapper'
 import {

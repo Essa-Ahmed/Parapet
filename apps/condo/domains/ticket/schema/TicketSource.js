@@ -1,6 +1,6 @@
-const { readOnlyFieldAccess } = require('@open-condo/keystone/access')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { readOnlyFieldAccess } = require('@parapet/keystone/access')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { COMMON_AND_ORGANIZATION_OWNED_FIELD } = require('@condo/domains/organization/schema/fields')
 const { TICKET_SOURCE_TYPES } = require('@condo/domains/ticket/constants/common')

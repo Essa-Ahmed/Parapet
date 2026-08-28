@@ -13,8 +13,8 @@ const graphqlUploadExpress = require('graphql-upload/graphqlUploadExpress.js')
 const { isObject, get } = require('lodash')
 const nextCookie = require('next-cookies')
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
 
 
 const CONDO_ACCESS_TOKEN_KEY = 'condoAccessToken'

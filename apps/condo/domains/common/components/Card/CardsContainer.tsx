@@ -2,7 +2,7 @@ import { Col, Row } from 'antd'
 import { Gutter } from 'antd/es/grid/row'
 import React, { useEffect, useState } from 'react'
 
-import { ScreenMap } from '@open-condo/ui/dist/hooks'
+import { ScreenMap } from '@parapet/ui/dist/hooks'
 
 import { useLayoutContext } from '../LayoutContext'
 

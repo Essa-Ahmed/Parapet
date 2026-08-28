@@ -18,7 +18,7 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import isUndefined from 'lodash/isUndefined'
 
-import { generateReactHooks, IUseCreateManyActionType } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks, IUseCreateManyActionType } from '@parapet/codegen/generate.hooks'
 
 import { UploadFileType } from '@condo/domains/common/components/ImagesUploadList'
 import { MarketItem as MarketItemGQL } from '@condo/domains/marketplace/gql'

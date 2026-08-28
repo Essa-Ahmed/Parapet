@@ -4,7 +4,7 @@ import isObject from 'lodash/isObject'
 import isString from 'lodash/isString'
 import React from 'react'
 
-import { version } from '@open-condo/ui/package.json'
+import { version } from '@parapet/ui/package.json'
 
 type AnalyticsEvent = 'click' | 'check' | 'change'
 

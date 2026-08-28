@@ -7,8 +7,8 @@ import isEmpty from 'lodash/isEmpty'
 import pickBy from 'lodash/pickBy'
 import { CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tooltip, Tour, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Tooltip, Tour, Typography } from '@parapet/ui'
 
 import DatePicker from '@condo/domains/common/components/Pickers/DatePicker'
 import { getTextRender } from '@condo/domains/common/components/Table/Renders'

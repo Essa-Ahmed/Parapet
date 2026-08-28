@@ -4,9 +4,9 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { omitRecursively } from '@open-condo/keystone/fields/Json/utils/cleaner'
-import { useIntl } from '@open-condo/next/intl'
-import { Tour, Input, Typography, Alert } from '@open-condo/ui'
+import { omitRecursively } from '@parapet/keystone/fields/Json/utils/cleaner'
+import { useIntl } from '@parapet/next/intl'
+import { Tour, Input, Typography, Alert } from '@parapet/ui'
 
 import { useAddressApi } from '@condo/domains/common/components/AddressApi'
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'

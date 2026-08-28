@@ -1,4 +1,4 @@
-const { createTask } = require('@open-condo/keystone/tasks')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const deleteReadingsOfDeletedMeter = require('./deleteReadingsOfDeletedMeter')
 const { importMeters } = require('./importMeters')

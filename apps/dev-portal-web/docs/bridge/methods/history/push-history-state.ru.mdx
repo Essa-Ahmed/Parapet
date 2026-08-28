@@ -25,7 +25,7 @@
 Если вам достаточно обновить отображаемый заголовок при навигации внутри мини-приложения, то можно передать только `title`:
 
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 await bridge.send('CondoWebAppPushHistoryState', {
     title: 'Настройки профиля',
@@ -38,7 +38,7 @@ await bridge.send('CondoWebAppPushHistoryState', {
 При нажатии «Назад» придёт событие `CondoWebAppHistoryPopStateEvent`, из которого можно восстановить любые нужные данные:
 
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 bridge.subscribe((event) => {
     if (event.type === 'CondoWebAppHistoryPopStateEvent') {

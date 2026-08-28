@@ -1,9 +1,9 @@
 const dayjs = require('dayjs')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { WEBHOOK_PAYLOAD_TTL_IN_SEC } = require('@open-condo/webhooks/constants')
-const { WebhookPayload } = require('@open-condo/webhooks/schema/utils/serverSchema')
-const { getWebhookTasks } = require('@open-condo/webhooks/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { WEBHOOK_PAYLOAD_TTL_IN_SEC } = require('@parapet/webhooks/constants')
+const { WebhookPayload } = require('@parapet/webhooks/schema/utils/serverSchema')
+const { getWebhookTasks } = require('@parapet/webhooks/tasks')
 
 const logger = getLogger('sendWebhookPayload')
 

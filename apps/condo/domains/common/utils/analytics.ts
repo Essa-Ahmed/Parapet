@@ -1,8 +1,8 @@
 import postHog from '@metro-fs/analytics-plugin-posthog'
 import getConfig from 'next/config'
 
-import { Analytics, isSSR, isDebug } from '@open-condo/miniapp-utils'
-import type { AnalyticsPlugin } from '@open-condo/miniapp-utils'
+import { Analytics, isSSR, isDebug } from '@parapet/miniapp-utils'
+import type { AnalyticsPlugin } from '@parapet/miniapp-utils'
 
 const nextConfig = getConfig()
 
@@ -11,7 +11,7 @@ const currentVersion = nextConfig?.publicRuntimeConfig?.currentVersion
 const posthogApiHost = nextConfig?.publicRuntimeConfig?.posthogApiHost
 const posthogApiKey = nextConfig?.publicRuntimeConfig?.posthogApiKey
 
-// TODO: Remove the types after components replaces with ones from @open-condo/ui
+// TODO: Remove the types after components replaces with ones from @parapet/ui
 
 type CommonLegacyComponentProps = {
     location: string

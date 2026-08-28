@@ -9,7 +9,7 @@ import {
     QueryAllMeterReadingsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MeterReadingForOrganization as MeterReadingForOrganizationGQL } from '@condo/domains/meter/gql'
 

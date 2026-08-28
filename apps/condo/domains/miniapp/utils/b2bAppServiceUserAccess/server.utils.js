@@ -6,9 +6,9 @@ const isString = require('lodash/isString')
 const upperFirst = require('lodash/upperFirst')
 const pluralize = require('pluralize')
 
-const { execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find, getById, getSchemaCtx } = require('@open-condo/keystone/schema')
+const { execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find, getById, getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { parseSession } = require('@condo/domains/common/utils/session')
 const { B2B_APP_SERVICE_USER_ACCESS_AVAILABLE_SCHEMAS } = require('@condo/domains/miniapp/utils/b2bAppServiceUserAccess/config')

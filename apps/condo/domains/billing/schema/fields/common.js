@@ -1,4 +1,4 @@
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 
 const { validatePeriod } = require('@condo/domains/billing/utils/validation.utils')
 

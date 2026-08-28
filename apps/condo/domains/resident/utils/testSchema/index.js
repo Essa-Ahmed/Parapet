@@ -7,14 +7,14 @@ const { faker } = require('@faker-js/faker')
 const { get } = require('lodash')
 
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 
 const { FIND_UNITS_BY_ADDRESS_QUERY } = require('@condo/domains/resident/gql')
 /* AUTOGENERATE MARKER <IMPORT> */
 
 
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { INVOICE_PAYMENT_TYPE_ONLINE } = require('@condo/domains/marketplace/constants')
 const { FLAT_UNIT_TYPE } = require('@condo/domains/property/constants/common')

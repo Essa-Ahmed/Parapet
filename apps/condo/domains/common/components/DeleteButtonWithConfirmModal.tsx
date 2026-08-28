@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
 
-import { Trash } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, ButtonProps, Modal, Typography, TypographyTextProps } from '@open-condo/ui'
+import { Trash } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, ButtonProps, Modal, Typography, TypographyTextProps } from '@parapet/ui'
 
 import { runMutation } from '@condo/domains/common/utils/mutations.utils'
 

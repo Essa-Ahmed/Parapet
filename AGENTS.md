@@ -27,10 +27,10 @@ Independent applications that cannot use code from each other. Each app is a sta
 
 ### Packages (`/packages/*`)
 Internal libraries shared across apps:
-- `@open-condo/ui` - **UI Kit** (recommended for all GUI elements)
-- `@open-condo/icons` - Icon library
-- `@open-condo/*` packages - Core utilities and shared functionality
-- `@open-condo/webhooks` - Webhook functionality
+- `@parapet/ui` - **UI Kit** (recommended for all GUI elements)
+- `@parapet/icons` - Icon library
+- `@parapet/*` packages - Core utilities and shared functionality
+- `@parapet/webhooks` - Webhook functionality
 - `apollo` - Apollo client utilities
 - `billing` - Billing utilities
 - And more specialized packages
@@ -60,7 +60,7 @@ docker compose --profile dbs up -d
 # 2. Install Node.js dependencies
 yarn install
 
-# 3. Build @open-condo packages (required before running apps)
+# 3. Build @parapet packages (required before running apps)
 yarn workspace @app/condo build:deps
 
 # 4. Prepare local environment (creates .env, databases, test users)
@@ -101,7 +101,7 @@ yarn workspace @app/condo migrate:unlock
 
 ### Build Commands
 ```bash
-# Build @open-condo dependencies (required before running apps)
+# Build @parapet dependencies (required before running apps)
 yarn workspace @app/condo build:deps
 
 # Build all packages
@@ -143,7 +143,7 @@ yarn upgrade-interactive --latest
 - **Object spacing:** Always use spaces inside curly braces: `{ foo }`
 - **Trailing commas:** Always for multiline arrays/objects/imports
 - **Space before function paren:** Always required
-- **Import order:** Enforced with groups (builtin → external → @open-condo → internal → sibling → parent)
+- **Import order:** Enforced with groups (builtin → external → @parapet → internal → sibling → parent)
 - **Newlines between imports:** Always required between groups
 - **Alphabetize imports:** Case-insensitive ascending order
 
@@ -173,13 +173,13 @@ import { get } from 'lodash'
 // ✅ Correct import order
 import fs from 'fs'                          // builtin
 import React from 'react'                    // external
-import { getById } from '@open-condo/keystone/schema'  // @open-condo
+import { getById } from '@parapet/keystone/schema'  // @parapet
 import { MyComponent } from './components'   // internal
 ```
 
 **Restricted Imports:**
 - Don't use `jspdf` - use `pdfmake` instead
-- Don't import from `@open-keystone/fields*` or `@open-condo/keystone/fields`
+- Don't import from `@open-keystone/fields*` or `@parapet/keystone/fields`
 
 ### CSS/LESS
 
@@ -429,9 +429,9 @@ fix(pos-integration): DOMA-5678 fix receipt generation error
 hotfix(global): fix critical security vulnerability
 ```
 
-## UI Kit (`@open-condo/ui`)
+## UI Kit (`@parapet/ui`)
 
-**The `@open-condo/ui` package is the recommended way to add GUI elements to pages.** It provides a comprehensive set of React UI components designed specifically for the condo ecosystem.
+**The `@parapet/ui` package is the recommended way to add GUI elements to pages.** It provides a comprehensive set of React UI components designed specifically for the condo ecosystem.
 
 ### Installation & Setup
 
@@ -439,21 +439,21 @@ The UI kit is already included in the monorepo. To use it in your app:
 
 ```typescript
 // Import components
-import { Button, Space, Typography, Modal, Table } from '@open-condo/ui'
-import type { ButtonProps, TableProps } from '@open-condo/ui'
+import { Button, Space, Typography, Modal, Table } from '@parapet/ui'
+import type { ButtonProps, TableProps } from '@parapet/ui'
 
 // Import styles (in root component)
-import '@open-condo/ui/dist/styles.min.css'
+import '@parapet/ui/dist/styles.min.css'
 
 // Import icons
-import { MoreVertical, Plus, Edit } from '@open-condo/icons'
+import { MoreVertical, Plus, Edit } from '@parapet/icons'
 
 // Import colors
-import { colors } from '@open-condo/ui/colors'
-import type { ColorPalette } from '@open-condo/ui/colors'
+import { colors } from '@parapet/ui/colors'
+import type { ColorPalette } from '@parapet/ui/colors'
 
 // Import hooks
-import { useBreakpoints, useContainerSize } from '@open-condo/ui/hooks'
+import { useBreakpoints, useContainerSize } from '@parapet/ui/hooks'
 ```
 
 ### Finding Available Components
@@ -463,7 +463,7 @@ To discover available components and their APIs:
 1. **Check the main export file:** `/packages/ui/src/index.ts` - Lists all exported components with their types
 2. **Browse component directories:** `/packages/ui/src/components/` - Each component has its own folder
 3. **View Storybook examples:** `/packages/ui/src/stories/*.stories.tsx` - Interactive examples with usage patterns
-4. **Search the codebase:** Use grep to find real-world usage: `grep -r "from '@open-condo/ui'" apps/condo/`
+4. **Search the codebase:** Use grep to find real-world usage: `grep -r "from '@parapet/ui'" apps/condo/`
 5. **Check the package README:** `/packages/ui/README.md` - Installation and basic usage guide
 
 Common component categories include: Layout, Forms & Inputs, Data Display, Feedback, Typography, Navigation, and Utilities.
@@ -472,8 +472,8 @@ Common component categories include: Layout, Forms & Inputs, Data Display, Feedb
 
 **Basic Button and Space:**
 ```typescript
-import { Button, Space } from '@open-condo/ui'
-import { Plus } from '@open-condo/icons'
+import { Button, Space } from '@parapet/ui'
+import { Plus } from '@parapet/icons'
 
 <Space size={16}>
     <Button type='primary' icon={<Plus />}>
@@ -487,7 +487,7 @@ import { Plus } from '@open-condo/icons'
 
 **Typography:**
 ```typescript
-import { Typography, Space } from '@open-condo/ui'
+import { Typography, Space } from '@parapet/ui'
 
 <Space direction='vertical' size={8}>
     <Typography.Title level={1}>Page Title</Typography.Title>
@@ -497,8 +497,8 @@ import { Typography, Space } from '@open-condo/ui'
 
 **Table with Data:**
 ```typescript
-import { Table } from '@open-condo/ui'
-import type { TableColumn } from '@open-condo/ui'
+import { Table } from '@parapet/ui'
+import type { TableColumn } from '@parapet/ui'
 
 const columns: TableColumn[] = [
     { key: 'name', title: 'Name', dataIndex: 'name' },
@@ -515,7 +515,7 @@ const columns: TableColumn[] = [
 
 **Modal:**
 ```typescript
-import { Modal, Button } from '@open-condo/ui'
+import { Modal, Button } from '@parapet/ui'
 
 const [isOpen, setIsOpen] = useState(false)
 
@@ -535,7 +535,7 @@ const [isOpen, setIsOpen] = useState(false)
 
 **`useBreakpoints`** - Responsive breakpoint detection:
 ```typescript
-import { useBreakpoints } from '@open-condo/ui/hooks'
+import { useBreakpoints } from '@parapet/ui/hooks'
 
 const breakpoints = useBreakpoints()
 const isMobile = !breakpoints.TABLET_SMALL
@@ -553,7 +553,7 @@ Breakpoints:
 
 **`useContainerSize`** - Container dimensions:
 ```typescript
-import { useContainerSize } from '@open-condo/ui/hooks'
+import { useContainerSize } from '@parapet/ui/hooks'
 
 const [{ width, height }, setRef] = useContainerSize()
 
@@ -565,8 +565,8 @@ return <div ref={setRef}>Width: {width}px</div>
 **Access theme colors in JavaScript/TypeScript:**
 
 ```typescript
-import { colors } from '@open-condo/ui/colors'
-import type { ColorPalette } from '@open-condo/ui/colors'
+import { colors } from '@parapet/ui/colors'
+import type { ColorPalette } from '@parapet/ui/colors'
 
 // Use colors in your components
 const myStyle = {
@@ -587,7 +587,7 @@ const myStyle = {
 
 **Real-world example:**
 ```typescript
-import { colors } from '@open-condo/ui/colors'
+import { colors } from '@parapet/ui/colors'
 
 // Using colors in styled components
 const StyledDiv = styled.div`
@@ -609,7 +609,7 @@ const StyledDiv = styled.div`
 
 ```less
 // Import LESS variables
-@import (reference) "@open-condo/ui/src/tokens/variables.less";
+@import (reference) "@parapet/ui/src/tokens/variables.less";
 
 .my-component {
     background-color: @condo-global-color-white;
@@ -621,7 +621,7 @@ const StyledDiv = styled.div`
 **Finding available colors:**
 - Check `/packages/ui/src/colors/index.ts` for color exports
 - Browse component styles: `/packages/ui/src/components/*/style.less` for LESS variable usage
-- Search codebase: `grep -r "colors.*from.*@open-condo/ui" apps/condo/`
+- Search codebase: `grep -r "colors.*from.*@parapet/ui" apps/condo/`
 
 ### Style Variables
 
@@ -629,26 +629,26 @@ Import CSS or LESS variables for consistent theming:
 
 ```typescript
 // CSS Variables
-import '@open-condo/ui/style-vars/css'
+import '@parapet/ui/style-vars/css'
 ```
 
 ```less
 // LESS Variables
-@import (reference) "@open-condo/ui/style-vars/less";
+@import (reference) "@parapet/ui/style-vars/less";
 ```
 
 ### Finding Usage Examples
 
 Look for real-world usage patterns in the codebase:
-- Search for imports: `grep -r "from '@open-condo/ui'" apps/condo/`
+- Search for imports: `grep -r "from '@parapet/ui'" apps/condo/`
 - Component examples: `/apps/condo/domains/*/components/*.tsx`
 - Page-level usage: `/apps/condo/pages/**/*.tsx`
 - Storybook examples: `/packages/ui/src/stories/*.stories.tsx`
 
 ### Best Practices
 
-1. **Always use `@open-condo/ui` components** instead of creating custom UI elements
-2. **Import icons from `@open-condo/icons`** for consistency
+1. **Always use `@parapet/ui` components** instead of creating custom UI elements
+2. **Import icons from `@parapet/icons`** for consistency
 3. **Use `Space` component** for layout spacing instead of custom margins
 4. **Use `Typography` components** for all text rendering
 5. **Follow existing patterns** - search codebase for similar components before implementing
@@ -658,7 +658,7 @@ Look for real-world usage patterns in the codebase:
 
 ### Component Styling
 
-**Recommended approach:** Use CSS Modules for custom component styles, but keep styles minimal. Only add styles that cannot be achieved using `@open-condo/ui` components.
+**Recommended approach:** Use CSS Modules for custom component styles, but keep styles minimal. Only add styles that cannot be achieved using `@parapet/ui` components.
 
 ```css
 /* MyComponent.module.css */
@@ -677,8 +677,8 @@ Look for real-world usage patterns in the codebase:
 
 ```typescript
 // MyComponent.tsx
-import { Space, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { Space, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import styles from './MyComponent.module.css'
 
@@ -718,8 +718,8 @@ export const MyComponent = () => {
 ### Key Technologies
 - **Backend:** KeystoneJS 5 (GraphQL API)
 - **Frontend:** Next.js (React framework)
-- **UI Components:** @open-condo/ui (custom UI kit)
-- **Icons:** @open-condo/icons
+- **UI Components:** @parapet/ui (custom UI kit)
+- **Icons:** @parapet/icons
 - **GraphQL Client:** Apollo Client
 - **Task Queue:** Bull (Redis-based)
 - **Testing:** Jest with Jasmine2
@@ -779,7 +779,7 @@ The project uses **Pino** for structured logging with custom serializers and aut
 ### Basic Usage
 
 ```javascript
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const logger = getLogger()
 

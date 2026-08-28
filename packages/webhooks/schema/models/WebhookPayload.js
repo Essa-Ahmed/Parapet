@@ -1,17 +1,17 @@
 const dayjs = require('dayjs')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 const {
     WEBHOOK_PAYLOAD_STATUSES,
     WEBHOOK_PAYLOAD_STATUS_PENDING,
     WEBHOOK_PAYLOAD_TTL_IN_SEC,
     WEBHOOK_PAYLOAD_MAX_RESPONSE_LENGTH,
-} = require('@open-condo/webhooks/constants')
-const { getModelValidator } = require('@open-condo/webhooks/model-validator')
-const access = require('@open-condo/webhooks/schema/access/WebhookPayload')
-const { encryptionManager } = require('@open-condo/webhooks/utils/encryption')
+} = require('@parapet/webhooks/constants')
+const { getModelValidator } = require('@parapet/webhooks/model-validator')
+const access = require('@parapet/webhooks/schema/access/WebhookPayload')
+const { encryptionManager } = require('@parapet/webhooks/utils/encryption')
 
 
 const ERRORS = {

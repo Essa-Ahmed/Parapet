@@ -4,12 +4,12 @@
 
 const get = require('lodash/get')
 
-const userAccess = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const { webHooked } = require('@open-condo/webhooks/plugins')
+const userAccess = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const { webHooked } = require('@parapet/webhooks/plugins')
 
 const { COUNTRIES } = require('@condo/domains/common/constants/countries')
 const { EMAIL_REGEX, URL_WITH_CYRILLIC_REGEX } = require('@condo/domains/common/constants/regexps')

@@ -13,7 +13,7 @@ React Context for working with PostHog surveys. Provides centralized access to P
 ## Installation
 
 ```bash
-yarn workspace @app/your-app add @open-condo/surveys
+yarn workspace @app/your-app add @parapet/surveys
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ yarn workspace @app/your-app add @open-condo/surveys
 Wrap your application in `PostHogSurveysProvider`:
 
 ```tsx
-import { PostHogSurveysProvider } from '@open-condo/surveys'
+import { PostHogSurveysProvider } from '@parapet/surveys'
 
 function App () {
     return (
@@ -37,7 +37,7 @@ function App () {
 ### 2. Using the usePostHogSurveys Hook
 
 ```tsx
-import { usePostHogSurveys } from '@open-condo/surveys'
+import { usePostHogSurveys } from '@parapet/surveys'
 
 function MyComponent () {
     const {
@@ -54,7 +54,7 @@ function MyComponent () {
 ### 3. Getting Active Matching Surveys
 
 ```tsx
-import { usePostHogSurveys } from '@open-condo/surveys'
+import { usePostHogSurveys } from '@parapet/surveys'
 import { useEffect, useState } from 'react'
 
 function ActiveSurveys () {
@@ -82,8 +82,8 @@ function ActiveSurveys () {
 ### 4. Working with Feature Flags
 
 ```tsx
-import { usePostHogSurveys } from '@open-condo/surveys'
-import type { SurveyFeatureFlagPayload } from '@open-condo/surveys'
+import { usePostHogSurveys } from '@parapet/surveys'
+import type { SurveyFeatureFlagPayload } from '@parapet/surveys'
 
 function SurveyWithFlags ({ survey }) {
     const { getSurveysLinkedValue } = usePostHogSurveys()

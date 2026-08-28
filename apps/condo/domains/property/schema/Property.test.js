@@ -10,8 +10,8 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
-const { makeClient, UUID_RE, DATETIME_RE, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { makeClient, UUID_RE, DATETIME_RE, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { SERVICE_PROVIDER_TYPE } = require('@condo/domains/organization/constants/common')
 const {

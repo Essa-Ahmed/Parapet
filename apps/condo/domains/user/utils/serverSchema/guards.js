@@ -2,8 +2,8 @@ const dayjs = require('dayjs')
 const utc = require('dayjs/plugin/utc')
 const cloneDeep = require('lodash/cloneDeep')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const { GQL_ERRORS } = require('@condo/domains/user/constants/errors')
 

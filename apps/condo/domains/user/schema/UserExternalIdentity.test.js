@@ -6,11 +6,11 @@ const { faker } = require('@faker-js/faker')
 
 const {
     makeLoggedInAdminClient, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowInternalError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { STAFF, RESIDENT, SERVICE, USER_TYPES } = require('@condo/domains/user/constants/common')
 const { SBER_ID_IDP_TYPE } = require('@condo/domains/user/constants/identityProviders')

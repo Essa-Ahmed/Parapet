@@ -6,5 +6,5 @@ To import icons from Figma, create a .env file and populate the following variab
 
 After that run the following script:
 ```bash
-yarn workspace @open-condo/icons import:figma
+yarn workspace @parapet/icons import:figma
 ```

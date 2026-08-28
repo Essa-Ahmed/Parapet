@@ -3,8 +3,8 @@ import pickBy from 'lodash/pickBy'
 import { useRouter } from 'next/router'
 import { useEffect, useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useOrganization } from '@parapet/next/organization'
 
 import { PageComponentType } from '@condo/domains/common/types'
 

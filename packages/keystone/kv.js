@@ -4,7 +4,7 @@ const { fileURLToPath } = require('url')
 
 const IORedis = require('ioredis')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { getLogger } = require('./logging')
 
@@ -47,7 +47,7 @@ const PREFIX = getKVPrefix()
  *
  * @param {string} name -- name of key-value storage client or the task purpose (we can use a different KV_URL for each name)
  * @param {string} purpose -- regular / subscriber key-value storage client mode (read details: https://github.com/luin/ioredis#pubsub); you can also use it if you need a two kv client with different settings; For example, the Bull is required three different kv clients
- * @param {Object} opts -- client config such as internal API for storages and custom @open-condo specific ones
+ * @param {Object} opts -- client config such as internal API for storages and custom @parapet specific ones
  * @param {Object} opts.kvOptions -- key-value storage config to customize some client options; But please don't use it!
  * @param {boolean} opts.ignorePrefix -- special option for disable prepending app specific prefix to all key operations. Using this flag in the enabled state should only be done if you understand how the cluster works, as well as eliminating incompatibility with third-party libraries by setting your own prefix
  * @return {import('ioredis').Cluster}

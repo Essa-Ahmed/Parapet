@@ -2,7 +2,7 @@ const dayjs = require('dayjs')
 const chunk = require('lodash/chunk')
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { Organization } = require('@condo/domains/organization/utils/serverSchema')
 

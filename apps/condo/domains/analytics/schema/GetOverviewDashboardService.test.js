@@ -10,8 +10,8 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGraphQLRequestError,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const {
     PAYMENT_DONE_STATUS,

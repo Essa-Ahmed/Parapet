@@ -1,10 +1,10 @@
 import { Router } from 'next/router'
 import { useEffect } from 'react'
 
-import { usePostMessageContext, typeCheckerToValidator } from '@open-condo/miniapp-utils/helpers/messaging'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
-import { isValidAnalyticsParams } from '@open-condo/ui/events'
+import { usePostMessageContext, typeCheckerToValidator } from '@parapet/miniapp-utils/helpers/messaging'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
+import { isValidAnalyticsParams } from '@parapet/ui/events'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 import { flattenObject } from '@condo/domains/common/utils/flattenObject'

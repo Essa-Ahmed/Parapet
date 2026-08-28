@@ -1,8 +1,8 @@
 const express = require('express')
 const { z } = require('zod')
 
-const { GQLError, GQLInternalErrorTypes: { SUB_GQL_ERROR }, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { expressErrorHandler } = require('@open-condo/keystone/utils/errors/expressErrorHandler')
+const { GQLError, GQLInternalErrorTypes: { SUB_GQL_ERROR }, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { expressErrorHandler } = require('@parapet/keystone/utils/errors/expressErrorHandler')
 
 const { getVoIPCallStatus, sendDTMFToB2CApp } = require('@condo/domains/miniapp/utils/serverSchema') 
 

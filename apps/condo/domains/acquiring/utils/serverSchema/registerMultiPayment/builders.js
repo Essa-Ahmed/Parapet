@@ -1,7 +1,7 @@
 const Big = require('big.js')
 const dayjs = require('dayjs')
 
-const { GQLError } = require('@open-condo/keystone/errors')
+const { GQLError } = require('@parapet/keystone/errors')
 
 const {
     FEE_CALCULATION_PATH,

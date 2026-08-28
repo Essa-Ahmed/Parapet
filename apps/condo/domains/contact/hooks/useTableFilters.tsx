@@ -2,9 +2,9 @@ import { useGetCommonOrOrganizationContactRolesQuery } from '@app/condo/gql'
 import { ContactWhereInput, ContactUnitTypeType } from '@app/condo/schema'
 import { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { ComponentType, convertToOptions, TableFiltersMeta } from '@condo/domains/common/utils/filters.utils'
 import {

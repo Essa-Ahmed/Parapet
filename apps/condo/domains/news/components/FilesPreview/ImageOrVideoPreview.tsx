@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
 
 import styles from './ImageOrVideoPreview.module.css'
 

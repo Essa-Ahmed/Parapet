@@ -4,8 +4,8 @@
 
 const get = require('lodash/get')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getByCondition, getById } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getByCondition, getById } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/meter/access/PropertyMeter')
 const { PROPERTY_METER_READING_MAX_VALUES_COUNT } = require('@condo/domains/meter/constants/constants')

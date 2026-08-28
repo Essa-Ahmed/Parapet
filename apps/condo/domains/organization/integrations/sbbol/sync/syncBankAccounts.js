@@ -1,7 +1,7 @@
 const { get, isEmpty } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { BANK_INTEGRATION_IDS } = require('@condo/domains/banking/constants')
 const { BankAccount } = require('@condo/domains/banking/utils/serverSchema')

@@ -4,7 +4,7 @@ Feature flags
 If you need to hide some functionality or give access to it to a certain group of users, 
 then you need to use feature flags.
 
-Add `const { FeaturesMiddleware } = require('@open-condo/featureflags/FeaturesMiddleware')` to your `index.js`
+Add `const { FeaturesMiddleware } = require('@parapet/featureflags/FeaturesMiddleware')` to your `index.js`
 
 ## How to use feature flags in backend:
 To manage features on the server, use `featureToggleManager` as follows:  

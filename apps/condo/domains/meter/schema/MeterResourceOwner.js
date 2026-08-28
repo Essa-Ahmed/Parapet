@@ -3,11 +3,11 @@
  */
 const { omit } = require('lodash')
 
-const userAccess = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { addressService } = require('@open-condo/keystone/plugins/addressService')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const userAccess = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { addressService } = require('@parapet/keystone/plugins/addressService')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const { OPERATION_FORBIDDEN } = require('@condo/domains/common/constants/errors')
 const access = require('@condo/domains/meter/access/MeterResourceOwner')

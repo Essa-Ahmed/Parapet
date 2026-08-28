@@ -8,11 +8,11 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useEffect, useMemo } from 'react'
 
-import { PlusCircle, Trash } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Radio, RadioGroup, Space, Typography } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { PlusCircle, Trash } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Radio, RadioGroup, Space, Typography } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { FormWithAction, IFormWithActionChildren } from '@condo/domains/common/components/containers/FormList'
 import {

@@ -1,10 +1,10 @@
 const dayjs = require('dayjs')
 const { get } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getByCondition, getSchemaCtx, getById } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getByCondition, getSchemaCtx, getById } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
 
 const { COUNTRIES } = require('@condo/domains/common/constants/countries')
 const { setLocaleForKeystoneContext } = require('@condo/domains/common/utils/serverSchema/setLocaleForKeystoneContext')

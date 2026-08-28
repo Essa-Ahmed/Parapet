@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Input, Button, Typography } from '@open-condo/ui'
+import { Input, Button, Typography } from '@parapet/ui'
 
 import { CONDO_AUTH_METHOD, PASSWORD_AUTH_METHOD } from '@/domains/common/constants/auth'
 import { useMutationErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'

@@ -1,9 +1,9 @@
 const get = require('lodash/get')
 const omit = require('lodash/omit')
 
-const conf = require('@open-condo/config')
-const { graphqlCtx } = require('@open-condo/keystone/KSv5v6/utils/graphqlCtx')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { graphqlCtx } = require('@parapet/keystone/KSv5v6/utils/graphqlCtx')
+const { getLogger } = require('@parapet/keystone/logging')
 
 
 const { PrismaPool } = require('./pool')

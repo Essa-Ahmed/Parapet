@@ -1,4 +1,4 @@
-import { getRandomString } from '@open-condo/keystone/test.utils'
+import { getRandomString } from '@parapet/keystone/test.utils'
 
 import { packShareData, unpackShareData } from './shareDataPacker'
 

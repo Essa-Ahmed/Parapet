@@ -5,8 +5,8 @@ import set from 'lodash/set'
 import getConfig from 'next/config'
 import React, { useEffect, useMemo, useState } from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 const { publicRuntimeConfig:{ UseDeskWidgetId } } = getConfig()

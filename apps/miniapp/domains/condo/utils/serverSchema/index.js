@@ -1,4 +1,4 @@
-const { generateCondoServerUtils } = require('@open-condo/codegen/generate.condo.server.utils')
+const { generateCondoServerUtils } = require('@parapet/codegen/generate.condo.server.utils')
 
 const {
     serverGql: {

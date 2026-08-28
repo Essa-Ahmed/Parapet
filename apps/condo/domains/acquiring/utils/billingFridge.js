@@ -1,4 +1,4 @@
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const {
     BillingRecipient,
@@ -14,7 +14,7 @@ const BILLING_RECIPIENT_FIELDS = 'id dv sender { dv fingerprint } v deletedAt ne
  * This will allow support to resolve some customers conflicts
  *
  * @param {Object} context keystone context
- * @param {Object} flatReceipt BillingReceipt received by "find" from "@open-condo/keystone/schema"
+ * @param {Object} flatReceipt BillingReceipt received by "find" from "@parapet/keystone/schema"
  */
 async function freezeBillingReceipt (context, flatReceipt) {
     const account = await getById('BillingAccount', flatReceipt.account)

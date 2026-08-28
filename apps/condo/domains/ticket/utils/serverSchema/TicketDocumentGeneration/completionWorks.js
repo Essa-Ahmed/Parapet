@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 const { get } = require('lodash')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
+const { getByCondition } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
 
 const { buildExportFile, DOCX_FILE_META } = require('@condo/domains/common/utils/createExportFile')
 const { uploadExportFile } = require('@condo/domains/common/utils/serverSchema/export')

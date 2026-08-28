@@ -3,7 +3,7 @@
  */
 const get = require('lodash/get')
 
-const { GQLCustomSchema, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/notification/access/SetMessageStatusService')
 const {

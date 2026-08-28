@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Select as Component, Space, SelectProps } from '@open-condo/ui/src'
+import { Select as Component, Space, SelectProps } from '@parapet/ui/src'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

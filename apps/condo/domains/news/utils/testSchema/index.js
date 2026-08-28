@@ -8,7 +8,7 @@ const path = require('path')
 const { faker } = require('@faker-js/faker')
 const { get, map } = require('lodash')
 
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const {
     EXPORT_NEWS_RECIPIENTS_MUTATION,
@@ -27,8 +27,8 @@ const { NewsItemSharing: NewsItemSharingGQL } = require('@condo/domains/news/gql
 const { GET_NEWS_SHARING_RECIPIENTS_COUNTERS_QUERY } = require('@condo/domains/news/gql')
 const { buildPropertyMap } = require('@condo/domains/property/utils/testSchema/factories')
 const { NewsItemFile: NewsItemFileGQL } = require('@condo/domains/news/gql')
-const { getUploadingFile } = require('@open-condo/keystone/test.utils')
-const conf = require('@open-condo/config')
+const { getUploadingFile } = require('@parapet/keystone/test.utils')
+const conf = require('@parapet/config')
 /* AUTOGENERATE MARKER <IMPORT> */
 
 const NewsItem = generateGQLTestUtils(NewsItemGQL)

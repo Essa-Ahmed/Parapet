@@ -1,7 +1,7 @@
 const { isEmpty, get } = require('lodash')
 
-const { getOrganizationInfo, getBankInfo } = require('@open-condo/clients/finance-info-client')
-const { find } = require('@open-condo/keystone/schema')
+const { getOrganizationInfo, getBankInfo } = require('@parapet/clients/finance-info-client')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     ERRORS,

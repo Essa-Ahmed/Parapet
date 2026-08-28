@@ -28,9 +28,9 @@
 
 const Ajv = require('ajv')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { GQLCustomSchema, getById } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT, INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { fetch } = require('@parapet/keystone/fetch')
+const { GQLCustomSchema, getById } = require('@parapet/keystone/schema')
 
 const { WRONG_VALUE, NETWORK_ERROR } = require('@condo/domains/common/constants/errors')
 const access = require('@condo/domains/news/access/GetNewsSharingRecipientsService')

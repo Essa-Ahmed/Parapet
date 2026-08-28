@@ -6,7 +6,7 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 const isString = require('lodash/isString')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { B2BAppRole } = require('@condo/domains/miniapp/utils/serverSchema')
 

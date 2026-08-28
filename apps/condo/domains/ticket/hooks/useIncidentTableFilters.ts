@@ -3,7 +3,7 @@ import { RangePickerProps } from 'antd/lib/date-picker/generatePicker'
 import { Dayjs } from 'dayjs'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { ComponentType, FiltersMeta } from '@condo/domains/common/utils/filters.utils'
 import {

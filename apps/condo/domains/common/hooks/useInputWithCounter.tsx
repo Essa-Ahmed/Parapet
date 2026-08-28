@@ -4,7 +4,7 @@ import get from 'lodash/get'
 import isFunction from 'lodash/isFunction'
 import React, { useCallback, useState } from 'react'
 
-import { Typography } from '@open-condo/ui'
+import { Typography } from '@parapet/ui'
 
 type AntdInputProps = InputProps | TextAreaProps
 

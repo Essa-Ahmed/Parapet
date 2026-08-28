@@ -1,6 +1,6 @@
-const { userIsAdmin } = require('@open-condo/keystone/access')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { userIsAdmin } = require('@parapet/keystone/access')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
+const { GQLListSchema, GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const FILE_RECORD_USER_META = '{ dv sender { dv fingerprint } user { id } fileClientId modelNames sourceFileClientId }'
 const FILE_RECORD_META_FIELDS = `{ id fileAdapter recordId path filename originalFilename mimetype encoding meta ${FILE_RECORD_USER_META} }`

@@ -13,7 +13,7 @@ making it an ideal platform for property management companies and those servicin
     1. [Databases setup](#1-databases-setup)
     2. [Environment setup](#2-environment-setup)
     3. [Installing dependencies](#3-installing-dependencies)
-    4. [Building `@open-condo` dependencies](#4-building-open-condo-dependencies) 
+    4. [Building `@parapet` dependencies](#4-building-open-condo-dependencies) 
     5. [Preparing the local app environment](#5-preparing-the-local-app-environment)
     6. [Starting app in dev / prod mode](#6-start-app-locally-in-dev--prod-mode)
     7. [Starting the worker](#7-start-the-worker)
@@ -81,7 +81,7 @@ To install python packages type the command:
 pip install Django psycopg2-binary
 ```
 
-### 4. Building `@open-condo` dependencies
+### 4. Building `@parapet` dependencies
 
 Parapet depends on several packages located in `./packages` directory, 
 so it is required to build them before launching the main application. 

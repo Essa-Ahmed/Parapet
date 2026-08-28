@@ -170,7 +170,7 @@ module.exports = {
         'no-restricted-modules': [
             'error',
             {
-                patterns: ['@open-keystone/fields*', '@open-condo/keystone/fields'],
+                patterns: ['@open-keystone/fields*', '@parapet/keystone/fields'],
             },
         ],
         'no-restricted-syntax': [
@@ -212,13 +212,13 @@ module.exports = {
                     },
                     // packages
                     {
-                        pattern: '@open-condo/**',
+                        pattern: '@parapet/**',
                         group: 'external',
                         position: 'after',
                     },
                 ],
                 'newlines-between': 'always',
-                pathGroupsExcludedImportTypes: ['@open-condo'],
+                pathGroupsExcludedImportTypes: ['@parapet'],
                 distinctGroup: true,
                 alphabetize: {
                     order: 'asc',

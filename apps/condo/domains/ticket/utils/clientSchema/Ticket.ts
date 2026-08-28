@@ -14,7 +14,7 @@ import get from 'lodash/get'
 import isNull from 'lodash/isNull'
 import isUndefined from 'lodash/isUndefined'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { Ticket as TicketGQL } from '@condo/domains/ticket/gql'
 

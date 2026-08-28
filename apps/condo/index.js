@@ -5,24 +5,24 @@ const isBetween = require('dayjs/plugin/isBetween')
 const timezone = require('dayjs/plugin/timezone')
 const utc = require('dayjs/plugin/utc')
 
-const conf = require('@open-condo/config')
-const { FeaturesMiddleware } = require('@open-condo/featureflags/FeaturesMiddleware')
-const { FileMiddleware } = require('@open-condo/files/fileMiddleware')
-const { AdapterCache } = require('@open-condo/keystone/adapterCache')
-const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@open-condo/keystone/errors')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const conf = require('@parapet/config')
+const { FeaturesMiddleware } = require('@parapet/featureflags/FeaturesMiddleware')
+const { FileMiddleware } = require('@parapet/files/fileMiddleware')
+const { AdapterCache } = require('@parapet/keystone/adapterCache')
+const { GQLError, GQLErrorCode: { FORBIDDEN } } = require('@parapet/keystone/errors')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 const {
     HealthCheck,
     getRedisHealthCheck,
     getPostgresHealthCheck,
     getPfxCertificateHealthCheck,
-} = require('@open-condo/keystone/healthCheck')
-const { prepareKeystone } = require('@open-condo/keystone/KSv5v6/v5/prepareKeystone')
-const { RequestCache } = require('@open-condo/keystone/requestCache')
-const { find } = require('@open-condo/keystone/schema')
-const { MessagingMiddleware, setupMessaging } = require('@open-condo/messaging')
-const { getWebhookModels } = require('@open-condo/webhooks/schema')
-const { getWebhookTasks } = require('@open-condo/webhooks/tasks')
+} = require('@parapet/keystone/healthCheck')
+const { prepareKeystone } = require('@parapet/keystone/KSv5v6/v5/prepareKeystone')
+const { RequestCache } = require('@parapet/keystone/requestCache')
+const { find } = require('@parapet/keystone/schema')
+const { MessagingMiddleware, setupMessaging } = require('@parapet/messaging')
+const { getWebhookModels } = require('@parapet/webhooks/schema')
+const { getWebhookTasks } = require('@parapet/webhooks/tasks')
 
 const { PaymentLinkMiddleware } = require('@condo/domains/acquiring/PaymentLinkMiddleware')
 const { WEBHOOK_EVENTS } = require('@condo/domains/common/constants/webhooks')
@@ -69,7 +69,7 @@ const schemas = () => [
     require('@condo/domains/document/schema'),
     require('@condo/domains/ai/schema'),
     getWebhookModels('@app/condo/schema.graphql', WEBHOOK_EVENTS),
-    require('@open-condo/files/schema'),
+    require('@parapet/files/schema'),
 ]
 
 const tasks = () => [

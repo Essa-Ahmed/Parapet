@@ -71,7 +71,7 @@ NOTIFICATION__SEND_ALL_MESSAGES_TO_CONSOLE=true
 
 # email providers
 
-Email delivery goes through shared `EmailAdapter` (`@open-condo/keystone/emailAdapter`).
+Email delivery goes through shared `EmailAdapter` (`@parapet/keystone/emailAdapter`).
 Provider is selected by `type` inside `EMAIL_API_CONFIG`:
 - omitted / `mailgun` — Mailgun (backward compatible with existing configs)
 - `sendsay` — Sendsay

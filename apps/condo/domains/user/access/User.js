@@ -3,9 +3,9 @@
  */
 const get = require('lodash/get')
 
-const access = require('@open-condo/keystone/access')
-const { isFilteringBy, isDirectListQuery } = require('@open-condo/keystone/access')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const access = require('@parapet/keystone/access')
+const { isFilteringBy, isDirectListQuery } = require('@parapet/keystone/access')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 const { SERVICE, RESIDENT } = require('@condo/domains/user/constants/common')
 const {

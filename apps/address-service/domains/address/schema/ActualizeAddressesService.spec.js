@@ -15,7 +15,7 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowAccessDeniedErrorToResult,
     setFakeClientMode,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { Address, AddressSource, buildAddressModelData } = require('@address-service/domains/address/utils/testSchema')
 const { actualizeAddressesByTestClient } = require('@address-service/domains/address/utils/testSchema')

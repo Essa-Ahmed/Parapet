@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@open-condo/keystone/databaseAdapters/utils')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@parapet/keystone/databaseAdapters/utils')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { FLAT_UNIT_TYPE, PARKING_UNIT_TYPE } = require('@condo/domains/property/constants/common')
 

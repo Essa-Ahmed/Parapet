@@ -5,7 +5,7 @@
 const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 
-const { setFakeClientMode, makeLoggedInAdminClient, setFeatureFlag } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient, setFeatureFlag } = require('@parapet/keystone/test.utils')
 
 const { SUBSCRIPTIONS } = require('@condo/domains/common/constants/featureflags')
 const { sendSubmitMeterReadingsPushNotifications } = require('@condo/domains/meter/tasks/sendSubmitMeterReadingsPushNotifications')

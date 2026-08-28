@@ -4,7 +4,7 @@
 
 const { z } = require('zod')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')
 const { productionClient, developmentClient } = require('@dev-portal-api/domains/common/utils/serverClients')

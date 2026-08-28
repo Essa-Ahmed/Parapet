@@ -4,19 +4,19 @@ const { faker } = require('@faker-js/faker')
 const FormData = require('form-data')
 const jwt = require('jsonwebtoken')
 
-const conf = require('@open-condo/config')
-const { FileRecord } = require('@open-condo/files/schema/utils/testSchema')
+const conf = require('@parapet/config')
+const { FileRecord } = require('@parapet/files/schema/utils/testSchema')
 const {
     uploadFilesFromServer,
     attachFileFromServer,
     verifyUploadSignature,
     verifyPublicSignature,
-} = require('@open-condo/files/server')
-const { parseAndValidateFileMetaSignature, validateFileUploadSignature } = require('@open-condo/files/utils')
-const { HTTPStatusByGQLErrorCode } = require('@open-condo/keystone/errors')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/files/server')
+const { parseAndValidateFileMetaSignature, validateFileUploadSignature } = require('@parapet/files/utils')
+const { HTTPStatusByGQLErrorCode } = require('@parapet/keystone/errors')
+const { fetch } = require('@parapet/keystone/fetch')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 const DV_AND_SENDER = { dv: 1, sender: { dv: 1, fingerprint: 'test-runner' } }
 
 async function expectGQLErrorResponse (response, errorFields) {

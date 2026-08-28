@@ -5,10 +5,10 @@ import { Col, List, notification, Progress, Row, RowProps } from 'antd'
 import isFunction from 'lodash/isFunction'
 import React, { useCallback, useEffect, useState } from 'react'
 
-import { ChevronDown, ChevronUp, Check, Close } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Space } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { ChevronDown, ChevronUp, Check, Close } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Space } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 import {

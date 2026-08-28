@@ -6,7 +6,7 @@ import debounce from 'lodash/debounce'
 import get from 'lodash/get'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { PhoneInput } from '@condo/domains/common/components/PhoneInput'
 import { SPECIAL_CHAR_REGEXP } from '@condo/domains/common/constants/regexps'

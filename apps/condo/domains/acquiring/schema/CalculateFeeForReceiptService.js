@@ -3,8 +3,8 @@
  */
 const Big = require('big.js')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getById, find } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getById, find } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/CalculateFeeForReceiptService')
 const {

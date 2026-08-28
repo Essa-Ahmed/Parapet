@@ -3,7 +3,7 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     makeLoggedInAdminClient, makeLoggedInClient,
     makeClient, UUID_RE,
@@ -12,7 +12,7 @@ const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGraphQLRequestError, 
     waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestB2CApp,

@@ -4,8 +4,8 @@ const got = require('got')
 const { z } = require('zod')
 
 
-const conf = require('@open-condo/config')
-const { fetch } = require('@open-condo/keystone/fetch')
+const conf = require('@parapet/config')
+const { fetch } = require('@parapet/keystone/fetch')
 
 const { modifyZipStream } = require('@dev-portal-api/domains/common/utils/streams')
 const { injectScriptTags } = require('@dev-portal-api/domains/miniapp/utils/serverSchema/html')

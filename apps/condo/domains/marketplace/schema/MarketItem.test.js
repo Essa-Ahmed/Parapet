@@ -4,12 +4,12 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient, UUID_RE, expectValuesOfCommonFields, expectToThrowUniqueConstraintViolationError, expectToThrowAccessDeniedErrorToObjects } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, UUID_RE, expectValuesOfCommonFields, expectToThrowUniqueConstraintViolationError, expectToThrowAccessDeniedErrorToObjects } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { MarketItem, createTestMarketItem, updateTestMarketItem, createTestMarketCategory, createTestMarketItems, updateTestMarketItems } = require('@condo/domains/marketplace/utils/testSchema')
 const { createTestMarketItemPrice, createTestMarketPriceScope, MarketItemPrice, MarketPriceScope } = require('@condo/domains/marketplace/utils/testSchema')

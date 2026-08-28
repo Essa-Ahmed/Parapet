@@ -1,7 +1,7 @@
 const { HttpsProxyAgent } = require('https-proxy-agent')
 const { SocksProxyAgent } = require('socks-proxy-agent')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const TELEGRAM_SOCKS_PROXY = conf.TELEGRAM_SOCKS_PROXY
 const TELEGRAM_HTTP_PROXY = conf.TELEGRAM_HTTP_PROXY

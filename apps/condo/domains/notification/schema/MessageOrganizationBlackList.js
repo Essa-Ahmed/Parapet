@@ -3,8 +3,8 @@
  */
 
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/notification/access/MessageOrganizationBlackList')
 const { getMessageTypeField } = require('@condo/domains/notification/schema/fields/MessageType')

@@ -1,7 +1,7 @@
 const index = require('@app/miniapp/index')
 
-const conf = require('@open-condo/config')
-const { setFakeClientMode } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { setFakeClientMode } = require('@parapet/keystone/test.utils')
 
 const EXTRA_LOGGING = process.env.DISABLE_LOGGING !== 'true'
 

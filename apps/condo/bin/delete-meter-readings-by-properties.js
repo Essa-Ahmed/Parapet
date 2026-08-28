@@ -6,7 +6,7 @@ const { isEmpty, get } = require('lodash')
 const { hideBin } = require('yargs/helpers')
 const yargs = require('yargs/yargs')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { MeterReading } = require('@condo/domains/meter/utils/serverSchema')
 

@@ -11,7 +11,7 @@ import isEmpty from 'lodash/isEmpty'
 import isFunction from 'lodash/isFunction'
 import React, { CSSProperties, useCallback, useEffect, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 import {
     Select,
     Input,
@@ -20,7 +20,7 @@ import {
     CheckboxProps,
     FilterComponent,
     FilterComponentProps,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import Checkbox from '@condo/domains/common/components/antd/Checkbox'
 import AntInput, { InputProps as AntInputProps } from '@condo/domains/common/components/antd/Input'

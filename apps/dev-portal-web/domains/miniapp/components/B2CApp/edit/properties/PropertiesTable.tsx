@@ -3,11 +3,11 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { PlusCircle, Trash } from '@open-condo/icons'
-import { nonNull } from '@open-condo/miniapp-utils/helpers/collections'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Button, Tooltip } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { PlusCircle, Trash } from '@parapet/icons'
+import { nonNull } from '@parapet/miniapp-utils/helpers/collections'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Button, Tooltip } from '@parapet/ui'
 
 
 import { EmptyTableFiller } from '@/domains/common/components/EmptyTableFiller'

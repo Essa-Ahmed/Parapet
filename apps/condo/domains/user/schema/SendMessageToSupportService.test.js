@@ -6,8 +6,8 @@ const path = require('path')
 
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, UploadingFile, expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, UploadingFile, expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
 
 const { RU_LOCALE } = require('@condo/domains/common/constants/locale')
 const { MESSAGE_SENDING_STATUS } = require('@condo/domains/notification/constants/constants')

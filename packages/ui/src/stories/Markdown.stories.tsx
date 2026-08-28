@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-import { Markdown as Component } from '@open-condo/ui/src'
+import { Markdown as Component } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 
@@ -77,8 +77,8 @@ You can use them inline with formatting: **Done ✅**, *in progress 🛠️*, ~~
 
 ## Links
 
-You can specify some [inline links](https://www.npmjs.com/package/@open-condo/ui) without title 
-or [with title](https://www.npmjs.com/package/@open-condo/ui "Wow, that title is really awesome!"),
+You can specify some [inline links](https://www.npmjs.com/package/@parapet/ui) without title 
+or [with title](https://www.npmjs.com/package/@parapet/ui "Wow, that title is really awesome!"),
 
 Automatic link detection is enabled, so you can pass them directly like this: https://github.com/open-condo-software/condo
 

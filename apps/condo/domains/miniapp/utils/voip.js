@@ -3,10 +3,10 @@ const { timingSafeEqual } = require('crypto')
 const jwt = require('jsonwebtoken')
 const { z } = require('zod')
 
-const conf = require('@open-condo/config')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils/helpers/uuid')
+const conf = require('@parapet/config')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils/helpers/uuid')
 
 const { CALL_STATUSES, CALL_STATUS_TTL_IN_SECONDS } = require('@condo/domains/miniapp/constants')
 const KEY_PREFIX = 'voipCallStatus'

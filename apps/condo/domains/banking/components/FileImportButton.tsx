@@ -1,8 +1,8 @@
 import { Upload } from 'antd'
 import React from 'react'
 
-import { Button } from '@open-condo/ui'
-import type { ButtonProps } from '@open-condo/ui'
+import { Button } from '@parapet/ui'
+import type { ButtonProps } from '@parapet/ui'
 
 import type { UploadProps } from 'antd'
 

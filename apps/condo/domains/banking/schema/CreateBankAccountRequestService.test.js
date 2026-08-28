@@ -3,9 +3,9 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError, expectToThrowAccessDeniedErrorToResult } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToResult, waitFor } = require('@open-condo/keystone/test.utils')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError, expectToThrowAccessDeniedErrorToResult } = require('@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToResult, waitFor } = require('@parapet/keystone/test.utils')
 
 const { INCORRECT_PROPERTY_ID } = require('@condo/domains/banking/constants')
 const { createBankAccountRequestByTestClient } = require('@condo/domains/banking/utils/testSchema')

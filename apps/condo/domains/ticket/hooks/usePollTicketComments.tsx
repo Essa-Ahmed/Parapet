@@ -4,8 +4,8 @@ import isEmpty from 'lodash/isEmpty'
 import uniq from 'lodash/uniq'
 import { useCallback, useEffect, useRef } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { isSSR } from '@open-condo/miniapp-utils'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { isSSR } from '@parapet/miniapp-utils'
 
 import { POLL_TICKET_COMMENTS } from '@condo/domains/common/constants/featureflags'
 import { useBroadcastChannel } from '@condo/domains/common/hooks/useBroadcastChannel'

@@ -6,7 +6,7 @@ const { faker } = require('@faker-js/faker')
 
 const { makeLoggedInAdminClient, makeClient, expectValuesOfCommonFields, expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj, expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS, CONTEXT_IN_PROGRESS_STATUS } = require('@condo/domains/miniapp/constants')
 const { CustomValue, createTestCustomField, createTestB2BApp,

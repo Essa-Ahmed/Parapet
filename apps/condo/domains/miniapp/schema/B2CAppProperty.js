@@ -4,11 +4,11 @@
 
 const get = require('lodash/get')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { addressService } = require('@open-condo/keystone/plugins/addressService')
-const { getById } = require('@open-condo/keystone/schema')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { addressService } = require('@parapet/keystone/plugins/addressService')
+const { getById } = require('@parapet/keystone/schema')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 
 const { WRONG_VALUE } = require('@condo/domains/common/constants/errors')

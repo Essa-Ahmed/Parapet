@@ -8,7 +8,7 @@ const { gql } = require('graphql-tag')
 const upperFirst = require('lodash/upperFirst')
 const pluralize = require('pluralize')
 
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 const { B2B_APP_DEVICE_PERMISSIONS } = require('@condo/domains/miniapp/constants')
 const { getDevicePermissionFieldName } = require('@condo/domains/miniapp/schema/fields/devicePermissions')

@@ -2,8 +2,8 @@ import get from 'lodash/get'
 import groupBy from 'lodash/groupBy'
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import type { ItemGroupProps } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import type { ItemGroupProps } from '@parapet/ui'
 
 import { BankCostItem } from '@condo/domains/banking/utils/clientSchema'
 

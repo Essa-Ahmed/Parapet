@@ -1,8 +1,8 @@
 const { faker } = require('@faker-js/faker')
 const express = require('express')
 
-const { fetch } = require('@open-condo/keystone/fetch')
-const { initTestExpressApp, getTestExpressApp, catchErrorFrom } = require('@open-condo/keystone/test.utils')
+const { fetch } = require('@parapet/keystone/fetch')
+const { initTestExpressApp, getTestExpressApp, catchErrorFrom } = require('@parapet/keystone/test.utils')
 
 describe('Fetch with retries', () => {
 

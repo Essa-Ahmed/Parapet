@@ -1,4 +1,4 @@
-import { Switch as Component } from '@open-condo/ui/src'
+import { Switch as Component } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

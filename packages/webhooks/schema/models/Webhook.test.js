@@ -4,13 +4,13 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     Webhook,
     createTestWebhook,
     updateTestWebhook,
     softDeleteTestWebhook,
-} = require('@open-condo/webhooks/schema/utils/testSchema')
+} = require('@parapet/webhooks/schema/utils/testSchema')
 
 const WebhookTests = (appName, actorsInitializer) => {
     describe(`Webhook tests for ${appName} app`, () => {

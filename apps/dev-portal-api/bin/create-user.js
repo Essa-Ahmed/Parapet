@@ -2,7 +2,7 @@ const path = require('path')
 
 const { faker } = require('@faker-js/faker')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { User } = require('@dev-portal-api/domains/user/utils/serverSchema')
 

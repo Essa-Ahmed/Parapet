@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/apollo",
+  "name": "@parapet/apollo",
   "version": "0.0.0-development",
   "description": "A wrapper over @apollo/client that allows you to use persistent cache from local storage, configure TTL, invalidate cache, and use a single configuration for getServerSideProps, SSR, and CSR",
   "keywords": [
@@ -27,7 +27,7 @@
   },
   "license": "MIT",
   "scripts": {
-    "build:deps": "turbo build --filter=@open-condo/apollo^...",
+    "build:deps": "turbo build --filter=@parapet/apollo^...",
     "build:code": "NODE_ENV=production rollup -c",
     "build:types": "tsc --declaration --emitDeclarationOnly",
     "build": "rimraf dist && yarn build:code && yarn build:types",
@@ -58,7 +58,7 @@
     "@apollo/client": "^3.11.8",
     "@babel/core": "^7.23.2",
     "@babel/preset-react": "^7.24.7",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@rollup/plugin-babel": "^6.0.4",
     "@rollup/plugin-commonjs": "^26.0.1",
     "@rollup/plugin-node-resolve": "^15.2.3",
@@ -77,7 +77,7 @@
   },
   "dependencies": {
     "@nerdwallet/apollo-cache-policies": "^3.3.3",
-    "@open-condo/miniapp-utils": "workspace:^",
+    "@parapet/miniapp-utils": "workspace:^",
     "apollo-upload-client": "^17.0.0",
     "apollo3-cache-persist": "^0.15.0",
     "deepmerge": "^4.3.1",

@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Typography, TooltipProps, Tooltip, TypographyTextProps } from '@open-condo/ui/src'
+import { Typography, TooltipProps, Tooltip, TypographyTextProps } from '@parapet/ui/src'
 
 const ELLIPSIS_SETTINGS = { rows: 3, expandable: false }
 

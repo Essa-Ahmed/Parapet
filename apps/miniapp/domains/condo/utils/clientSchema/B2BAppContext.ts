@@ -1,6 +1,6 @@
 import { B2BAppContext, QueryAllB2BAppContextsArgs } from '@app/miniapp/condoSchema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { clientGql } from '@miniapp/domains/condo/gql'
 

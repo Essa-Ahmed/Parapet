@@ -6,10 +6,10 @@ const get = require('lodash/get')
 const isNil = require('lodash/isNil')
 const set = require('lodash/set')
 
-const { ENCRYPTION_PREFIX } = require('@open-condo/keystone/crypto/EncryptionManager')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
-const { getAppName } = require('@open-condo/keystone/tracingUtils')
+const { ENCRYPTION_PREFIX } = require('@parapet/keystone/crypto/EncryptionManager')
+const { getLogger } = require('@parapet/keystone/logging')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
+const { getAppName } = require('@parapet/keystone/tracingUtils')
 
 const logger = getLogger()
 

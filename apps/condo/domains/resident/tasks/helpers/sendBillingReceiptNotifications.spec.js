@@ -5,8 +5,8 @@
 const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { setFakeClientMode, setAllFeatureFlags } = require('@open-condo/keystone/test.utils')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { setFakeClientMode, setAllFeatureFlags } = require('@parapet/keystone/test.utils')
 
 const { LAST_SEND_BILLING_RECEIPT_NOTIFICATION_DATE } = require('@condo/domains/resident/constants')
 

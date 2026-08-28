@@ -1,11 +1,11 @@
 require('@condo/domains/common/utils/testSchema/env').mockEnv({
-    VOIP_CALL_STATUS_JWT_SECRET: jest.requireActual('@open-condo/miniapp-utils/helpers/uuid').generateUUIDv4(),
+    VOIP_CALL_STATUS_JWT_SECRET: jest.requireActual('@parapet/miniapp-utils/helpers/uuid').generateUUIDv4(),
 })
 
 const index = require('@app/condo')
 const { faker } = require('@faker-js/faker')
 
-const { setFakeClientMode, expectToThrowGQLErrorToResult, makeClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, expectToThrowGQLErrorToResult, makeClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { sendDTMFToB2CAppByTestClient, createTestB2CApp, makeStartCallRequest, createTestB2CAppProperty, createTestB2CAppAccessRightSet, createTestB2CAppAccessRight, createTestAppMessageSetting, prepareVoIPUser } = require('@condo/domains/miniapp/utils/testSchema')
 const { MAX_CALL_ID_LENGTH, buildCallStatusJWTToken, parseCallStatusJWTToken } = require('@condo/domains/miniapp/utils/voip')

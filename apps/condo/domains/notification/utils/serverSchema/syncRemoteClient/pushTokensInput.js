@@ -1,4 +1,4 @@
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+const { GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 
 const { groupBy } = require('@condo/domains/common/utils/collections')
 const {

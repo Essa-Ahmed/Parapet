@@ -6,7 +6,7 @@ const { isNumber, isString } = require('lodash')
 const pdfLib = require('pdf-lib')
 const PDFMake = require('pdfmake')
 
-const { i18n } = require('@open-condo/locales/loader')
+const { i18n } = require('@parapet/locales/loader')
 
 const { COMPLETED } = require('@condo/domains/common/constants/export')
 const { uploadExportFile } = require('@condo/domains/common/utils/serverSchema/export')

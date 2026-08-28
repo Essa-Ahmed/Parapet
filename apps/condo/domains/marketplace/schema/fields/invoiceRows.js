@@ -1,7 +1,7 @@
 const Ajv = require('ajv')
 const { get, map, has } = require('lodash')
 
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { ACQUIRING_INTEGRATION_ONLINE_PROCESSING_TYPE } = require('@condo/domains/acquiring/constants/integration')

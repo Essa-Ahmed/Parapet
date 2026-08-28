@@ -3,8 +3,8 @@ import dayjs from 'dayjs'
 import getConfig from 'next/config'
 import { useMemo, useCallback, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { LocalStorageManager } from '@condo/domains/common/utils/localStorageManager'
 import {

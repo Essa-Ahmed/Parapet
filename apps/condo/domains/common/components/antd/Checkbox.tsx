@@ -3,7 +3,7 @@ import React, { useCallback } from 'react'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 
-/** @deprecated use Checkbox from @open-condo/ui */
+/** @deprecated use Checkbox from @parapet/ui */
 const Checkbox = (props: CheckboxProps) => {
     const { onChange, id, children, ...restProps } = props
 

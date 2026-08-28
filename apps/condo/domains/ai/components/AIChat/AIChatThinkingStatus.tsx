@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import styles from './AIChatThinkingStatus.module.css'
 

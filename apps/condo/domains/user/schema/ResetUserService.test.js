@@ -4,10 +4,10 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { makeClient, waitFor } = require('@open-condo/keystone/test.utils')
-const { expectToThrowGQLErrorToResult } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { makeClient, waitFor } = require('@parapet/keystone/test.utils')
+const { expectToThrowGQLErrorToResult } = require('@parapet/keystone/test.utils')
+const { expectToThrowAccessDeniedErrorToResult, expectToThrowAuthenticationErrorToResult } = require('@parapet/keystone/test.utils')
 
 const {
     RecurrentPaymentContext,

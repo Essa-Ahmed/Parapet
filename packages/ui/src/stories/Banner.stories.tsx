@@ -1,5 +1,5 @@
-import { Banner as Component } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+import { Banner as Component } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

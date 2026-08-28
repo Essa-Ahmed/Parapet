@@ -3,12 +3,12 @@ const { format } = require('util')
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
-const { safeFormatError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const conf = require('@parapet/config')
+const { safeFormatError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const {
     SMS_TRANSPORT,

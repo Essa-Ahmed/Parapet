@@ -3,7 +3,7 @@ const IS_ELS_REGEXP = /^\d{2}[А-Я]{2}\d{6}$/i
 
 const { isEmpty, isNil, get } = require('lodash')
 
-const { find, getById } = require('@open-condo/keystone/schema')
+const { find, getById } = require('@parapet/keystone/schema')
 
 const { BILLING_ACCOUNT_OWNER_TYPE_COMPANY, BILLING_ACCOUNT_OWNER_TYPE_PERSON } = require('@condo/domains/billing/constants/constants')
 const {

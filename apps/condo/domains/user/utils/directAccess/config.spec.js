@@ -4,7 +4,7 @@
 
 require('@app/condo/index')
 
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { DIRECT_ACCESS_AVAILABLE_SCHEMAS } = require('./config')
 

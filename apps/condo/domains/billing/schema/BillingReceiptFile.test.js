@@ -8,7 +8,7 @@ const { makeClient, UUID_RE, DATETIME_RE, expectValuesOfCommonFields,
     expectToThrowValidationFailureError, catchErrorFrom, expectToThrowGQLError,
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { BillingReceipt, BillingReceiptFile, createTestBillingReceiptFile, updateTestBillingReceiptFile, PUBLIC_FILE, PRIVATE_FILE } = require('@condo/domains/billing/utils/testSchema')
 const {

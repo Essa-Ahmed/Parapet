@@ -3,9 +3,9 @@ import React, { useCallback, useMemo, useState } from 'react'
 import { useIntl } from 'react-intl'
 import { useCountdown } from 'usehooks-ts'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { Modal, Button } from '@open-condo/ui'
-import type { ModalProps } from '@open-condo/ui'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { Modal, Button } from '@parapet/ui'
+import type { ModalProps } from '@parapet/ui'
 
 import { useMutationErrorHandler, ErrorHandler } from '@/domains/common/hooks/useMutationErrorHandler'
 import { CONFIRM_EMAIL_ACTION_TTL_IN_SEC } from '@dev-portal-api/domains/user/constants'

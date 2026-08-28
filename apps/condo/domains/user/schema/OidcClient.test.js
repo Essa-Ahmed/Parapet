@@ -4,7 +4,7 @@
 
 const { faker } = require('@faker-js/faker')
 
-const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
@@ -13,7 +13,7 @@ const {
     expectToThrowValidationFailureError,
     expectToThrowUniqueConstraintViolationError,
     waitFor,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { createTestB2BApp, createTestB2CApp, B2BApp, B2CApp } = require('@condo/domains/miniapp/utils/testSchema')
 const {

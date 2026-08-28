@@ -1,9 +1,9 @@
-const debug = require('debug')('@open-condo/keystone/prepareKeystoneApp')
+const debug = require('debug')('@parapet/keystone/prepareKeystoneApp')
 const express = require('express')
 const proxyaddr = require('proxy-addr')
 
-const conf = require('@open-condo/config')
-const { getRequestIp } = require('@open-condo/miniapp-utils/helpers/proxying')
+const conf = require('@parapet/config')
+const { getRequestIp } = require('@parapet/miniapp-utils/helpers/proxying')
 
 async function prepareKeystoneExpressApp (entryPoint, { excludeApps } = {}) {
     debug('prepareKeystoneExpressApp(%s) excludeApps=%j cwd=%s', entryPoint, excludeApps, process.cwd())

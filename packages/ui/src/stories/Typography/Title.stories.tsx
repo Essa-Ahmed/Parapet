@@ -2,9 +2,9 @@ import get from 'lodash/get'
 import React from 'react'
 import { styled } from 'storybook/theming'
 
-import { Space, Typography } from '@open-condo/ui/src'
-import type { TypographyTitleProps } from '@open-condo/ui/src'
-import { colors } from '@open-condo/ui/src/colors'
+import { Space, Typography } from '@parapet/ui/src'
+import type { TypographyTitleProps } from '@parapet/ui/src'
+import { colors } from '@parapet/ui/src/colors'
 
 import type { StoryFn, Meta, StoryObj } from '@storybook/react-webpack5'
 

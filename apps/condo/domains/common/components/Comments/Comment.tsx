@@ -6,10 +6,10 @@ import isEmpty from 'lodash/isEmpty'
 import React, { useCallback, useMemo, useState } from 'react'
 
 
-import { Edit, Trash } from '@open-condo/icons'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Tooltip, Typography } from '@open-condo/ui'
+import { Edit, Trash } from '@parapet/icons'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Tooltip, Typography } from '@parapet/ui'
 
 import { URL_REGEX } from '@condo/domains/common/constants/regexps'
 import { getIconByMimetype } from '@condo/domains/common/utils/clientSchema/files'

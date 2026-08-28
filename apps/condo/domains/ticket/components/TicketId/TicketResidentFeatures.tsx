@@ -4,9 +4,9 @@ import { Gutter } from 'antd/es/grid/row'
 import dayjs from 'dayjs'
 import React, { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Tooltip } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Tooltip } from '@parapet/ui'
 
 import { BankCardIcon } from '@condo/domains/common/components/icons/BankCardIcon'
 import { MobileIcon } from '@condo/domains/common/components/icons/MobileIcon'

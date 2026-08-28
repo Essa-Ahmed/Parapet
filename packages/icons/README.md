@@ -1,7 +1,7 @@
-[npm-badge-link]: https://img.shields.io/npm/v/@open-condo/icons?style=flat-square
-[npm-pkg-link]: https://www.npmjs.com/package/@open-condo/icons
+[npm-badge-link]: https://img.shields.io/npm/v/@parapet/icons?style=flat-square
+[npm-pkg-link]: https://www.npmjs.com/package/@parapet/icons
 
-# `@open-condo/icons` [![NPM][npm-badge-link]][npm-pkg-link]
+# `@parapet/icons` [![NPM][npm-badge-link]][npm-pkg-link]
 > A set of SVG icons presented as React components
 
  
@@ -21,17 +21,17 @@ See [Import](./docs/IMPORT.md)
 
 To install package simply run the following command if you're using npm as your package manager:
 ```bash
-npm i @open-condo/icons
+npm i @parapet/icons
 ```
 or it's yarn alternative
 ```bash
-yarn add @open-condo/icons
+yarn add @parapet/icons
 ```
 
 ## Usage
 You can import needed component with its props directly from package entry point like this:
 ```typescript
-import { Car } from '@open-condo/icons'
+import { Car } from '@parapet/icons'
 ```
 
 By default, all icons are in `large` size and inherit color from a `color` style of current container.

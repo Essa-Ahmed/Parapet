@@ -4,7 +4,7 @@
 const Ajv = require('ajv')
 const { get } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 const { CANCELLED } = require('@condo/domains/common/constants/import')
 

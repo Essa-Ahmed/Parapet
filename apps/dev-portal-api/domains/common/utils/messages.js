@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { extractReqLocale: defaultExtractReqLocale } = require('@open-condo/locales/extractReqLocale')
+const { extractReqLocale: defaultExtractReqLocale } = require('@parapet/locales/extractReqLocale')
 
 const { DEFAULT_LOCALE, SUPPORTED_LOCALES } = require('@dev-portal-api/domains/common/constants/locales')
 

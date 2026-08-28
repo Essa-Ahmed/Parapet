@@ -6,12 +6,12 @@ const crypto = require('crypto')
 const Ajv = require('ajv')
 const cloneDeep = require('lodash/cloneDeep')
 
-const conf = require('@open-condo/config')
-const { canOnlyServerSideWithoutUserRequest, userIsAdminOrIsSupport } = require('@open-condo/keystone/access')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema, getSchemaCtx } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
+const conf = require('@parapet/config')
+const { canOnlyServerSideWithoutUserRequest, userIsAdminOrIsSupport } = require('@parapet/keystone/access')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema, getSchemaCtx } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
 
 
 const access = require('@condo/domains/ai/access/ExecutionAIFlowTask')

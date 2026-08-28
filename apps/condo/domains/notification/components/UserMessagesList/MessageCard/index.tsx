@@ -4,8 +4,8 @@ import localizedFormat from 'dayjs/plugin/localizedFormat'
 import Link from 'next/link'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Typography } from '@parapet/ui'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 import { useUserMessagesList } from '@condo/domains/notification/contexts/UserMessagesListContext'

@@ -9,7 +9,7 @@ import {
     QueryAllB2BAppAccessRightsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { B2BAppAccessRight as B2BAppAccessRightGQL } from '@condo/domains/miniapp/gql'
 

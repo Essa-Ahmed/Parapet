@@ -1,13 +1,13 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     GQLErrorCode: {
         INTERNAL_ERROR,
     },
     HTTPStatusByGQLErrorCode,
-} = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
+} = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { safeFormatError } = require('./safeFormatError')
 const { wrapWithGQLError } = require('./wrapWithGQLError')

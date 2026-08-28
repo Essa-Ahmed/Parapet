@@ -3,7 +3,7 @@ import React from 'react'
 
 export type { InputProps } from 'antd'
 
-/** @deprecated use Input from "@open-condo/ui" */
+/** @deprecated use Input from "@parapet/ui" */
 const Input = (props: InputProps) => {
     return <BaseInput {...props} />
 }

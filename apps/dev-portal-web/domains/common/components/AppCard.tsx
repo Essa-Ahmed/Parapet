@@ -1,7 +1,7 @@
 import classnames from 'classnames'
 import React from 'react'
 
-import { Card, Checkbox, Typography } from '@open-condo/ui'
+import { Card, Checkbox, Typography } from '@parapet/ui'
 
 import styles from './AppCard.module.css'
 

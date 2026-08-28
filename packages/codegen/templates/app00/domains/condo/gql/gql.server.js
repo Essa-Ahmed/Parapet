@@ -1,4 +1,4 @@
-const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
+const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 
 const B2B_APP_ROLE_FIELDS = '{ id permissions role { id } app { id } }'

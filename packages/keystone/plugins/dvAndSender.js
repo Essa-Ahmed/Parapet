@@ -3,9 +3,9 @@ const nextCookies = require('next-cookies')
 const pluralize = require('pluralize')
 const validate = require('validate.js')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { composeNonResolveInputHook, composeResolveInputHook } = require('@open-condo/keystone/plugins/utils')
-const { plugin } = require('@open-condo/keystone/plugins/utils/typing')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { composeNonResolveInputHook, composeResolveInputHook } = require('@parapet/keystone/plugins/utils')
+const { plugin } = require('@parapet/keystone/plugins/utils/typing')
 
 const DV_VERSION_MISMATCH_ERROR = {
     variable: ['data', 'dv'],

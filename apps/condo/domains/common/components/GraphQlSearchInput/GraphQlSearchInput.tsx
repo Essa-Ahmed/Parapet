@@ -8,8 +8,8 @@ import throttle from 'lodash/throttle'
 import uniqBy from 'lodash/uniqBy'
 import React, { useEffect, useState, useCallback, useMemo } from 'react'
 
-import { useApolloClient } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
+import { useApolloClient } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
 
 import { analytics } from '@condo/domains/common/utils/analytics'
 

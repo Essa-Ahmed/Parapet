@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router'
 import { useCallback, useMemo } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
 
 import { ViewTypes } from '@condo/domains/acquiring/utils/clientSchema'
 import { ACCRUALS_TAB_KEY, PAYMENTS_TAB_KEY, EXTENSION_TAB_KEY, VIEW_TYPE_LIST, VIEW_TYPE_REGISTRY } from '@condo/domains/billing/constants/constants'

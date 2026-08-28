@@ -1,4 +1,4 @@
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const CRON_TASKS_CACHE = new Map()
 
@@ -11,7 +11,7 @@ function getWebhookCronTasks (cronSchedules = {}) {
     if (!CRON_TASKS_CACHE.has('retryFailedWebhookPayloads')) {
         // Lazy import allows tests to get task references in beforeAll() and spy on their methods with jest.spyOn()
         // If tasks were created at module load time, tests couldn't properly spy on them
-        const { retryFailedWebhookPayloads } = require('@open-condo/webhooks/tasks/retryFailedWebhookPayloads')
+        const { retryFailedWebhookPayloads } = require('@parapet/webhooks/tasks/retryFailedWebhookPayloads')
         CRON_TASKS_CACHE.set('retryFailedWebhookPayloads', createCronTask(
             'retryFailedWebhookPayloads',
             retrySchedule,
@@ -21,7 +21,7 @@ function getWebhookCronTasks (cronSchedules = {}) {
     if (!CRON_TASKS_CACHE.has('deleteOldWebhookPayloads')) {
         // Lazy import allows tests to get task references in beforeAll() and spy on their methods with jest.spyOn()
         // If tasks were created at module load time, tests couldn't properly spy on them
-        const { deleteOldWebhookPayloads } = require('@open-condo/webhooks/tasks/deleteOldWebhookPayloads')
+        const { deleteOldWebhookPayloads } = require('@parapet/webhooks/tasks/deleteOldWebhookPayloads')
         CRON_TASKS_CACHE.set('deleteOldWebhookPayloads', createCronTask(
             'deleteOldWebhookPayloads',
             deleteSchedule,

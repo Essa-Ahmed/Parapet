@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const {
     PUSH_FAKE_TOKEN_SUCCESS,
@@ -24,8 +24,8 @@ const adapter = new FirebaseAdapter()
 const FAKE_SUCCESS_MESSAGE_PREFIX_REGEXP = new RegExp(`^${FAKE_SUCCESS_MESSAGE_PREFIX}`)
 const FIREBASE_TEST_PUSHTOKEN = conf[FIREBASE_CONFIG_TEST_PUSHTOKEN_ENV] || null
 
-jest.mock('@open-condo/config',  () => {
-    const actual = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config',  () => {
+    const actual = jest.requireActual('@parapet/config')
     return {
         ...actual,
         APPS_WITH_DISABLED_NOTIFICATIONS: '["condo.app.clients"]',

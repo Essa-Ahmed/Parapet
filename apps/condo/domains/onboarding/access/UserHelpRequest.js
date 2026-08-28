@@ -6,8 +6,8 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 const omit = require('lodash/omit')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById } = require('@parapet/keystone/schema')
 
 const { ACTIVATE_SUBSCRIPTION_TYPE, ACTIVATE_BANKING_TYPE, INTEGRATION_SETUP_TYPE } = require('@condo/domains/onboarding/constants/userHelpRequest')
 const { checkUserEmploymentInOrganizations, getEmployedOrganizationsByPermissions } = require('@condo/domains/organization/utils/accessSchema')

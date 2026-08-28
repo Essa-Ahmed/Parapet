@@ -30,7 +30,7 @@ declare global {
         }
     }
 
-    // NOTE: Override global interface allows us to use autocomplete in useOrganization/useAuth from '@open-condo/next'
+    // NOTE: Override global interface allows us to use autocomplete in useOrganization/useAuth from '@parapet/next'
     namespace OpenCondoNext {
         interface GetActiveOrganizationEmployeeQueryType extends GetActiveOrganizationEmployeeQuery {}
         interface LinkType extends LinkExtendsType {}

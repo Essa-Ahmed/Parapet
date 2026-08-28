@@ -8,7 +8,7 @@ const dotenv = require('dotenv')
 const { Client, Pool } = require('pg')
 const lockfile = require('proper-lockfile')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const exec = util.promisify(cp.exec)
 const readFile = util.promisify(fs.readFile)
@@ -22,7 +22,7 @@ const TRACE = conf['TRACE']
 const getRandomString = (size = 10) => crypto.randomBytes(size).hexSlice()
 
 /**
- * If use '@open-condo/config' package probably you want to exec some command without current process.env!
+ * If use '@parapet/config' package probably you want to exec some command without current process.env!
  * @param command {string}
  * @param envNames {List<string>} you can throw some process.env id you need it, for example ['DOCKER_PROJECT_NAME']
  * @return {Promise<{stdout: string, stderr: string}>}

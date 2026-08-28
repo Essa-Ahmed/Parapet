@@ -1,8 +1,8 @@
 const Big = require('big.js')
 const { get, pick, isEmpty } = require('lodash')
 
-const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@open-condo/keystone/databaseAdapters/utils')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@parapet/keystone/databaseAdapters/utils')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { PAYMENT_DONE_STATUS, PAYMENT_WITHDRAWN_STATUS } = require('@condo/domains/acquiring/constants/payment')
 const { AbstractDataLoader } = require('@condo/domains/analytics/utils/services/dataLoaders/AbstractDataLoader')

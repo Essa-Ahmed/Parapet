@@ -1,9 +1,9 @@
 import { Row, Col } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert, Typography } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
+import { Alert, Typography } from '@parapet/ui'
 
 import { CustomChartView, CHART_CONTAINER_HEIGHT } from '@condo/domains/analytics/components/CustomChartView'
 import { UI_HIDE_PAID_FEATURES } from '@condo/domains/common/constants/featureflags'

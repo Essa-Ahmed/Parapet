@@ -1,7 +1,7 @@
 import { Alert, Typography } from 'antd'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 type IAutoSourceAlertProps = {
     sourceAppName: string

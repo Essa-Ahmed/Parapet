@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 const customParseFormat = require('dayjs/plugin/customParseFormat')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 dayjs.extend(customParseFormat)
 
 const DATE_FORMAT = 'DD.MM.YYYY'

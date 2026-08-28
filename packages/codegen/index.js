@@ -12,7 +12,7 @@ const nunjucks = require('nunjucks')
 const pluralize = require('pluralize')
 const yargs = require('yargs/yargs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const DEFAULT_APPLICATION_TEMPLATE = 'app00'
 const DEFAULT_SCHEMA_TEMPLATE = 'schema00'

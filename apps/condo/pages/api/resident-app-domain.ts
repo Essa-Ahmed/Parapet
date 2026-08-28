@@ -1,4 +1,4 @@
-import conf from '@open-condo/config'
+import conf from '@parapet/config'
 
 import type { NextApiRequest, NextApiResponse } from 'next'
 

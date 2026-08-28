@@ -1,7 +1,7 @@
 import { NextPageContext } from 'next'
 import Router from 'next/router'
 
-import { isSSR } from '@open-condo/miniapp-utils'
+import { isSSR } from '@parapet/miniapp-utils'
 
 
 type NextRedirectParams = { destination: string, permanent?: boolean, as?: string }

@@ -3,8 +3,8 @@ import get from 'lodash/get'
 import isEmpty from 'lodash/isEmpty'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Tour } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Tour } from '@parapet/ui'
 
 import { ButtonWithDisabledTooltip } from '@condo/domains/common/components/ButtonWithDisabledTooltip'
 import { MeterPageTypes, METER_TAB_TYPES } from '@condo/domains/meter/utils/clientSchema'

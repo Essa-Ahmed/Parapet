@@ -6,9 +6,9 @@ import { useRouter } from 'next/router'
 import qs from 'qs'
 import React, { CSSProperties, useCallback, useMemo, useState } from 'react'
 
-import { useApolloClient } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Input } from '@open-condo/ui'
+import { useApolloClient } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Input } from '@parapet/ui'
 
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'
 import { GraphQlSearchInput } from '@condo/domains/common/components/GraphQlSearchInput'

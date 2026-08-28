@@ -5,9 +5,9 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { setFakeClientMode, setFeatureFlag, makeLoggedInAdminClient, waitFor } = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { setFakeClientMode, setFeatureFlag, makeLoggedInAdminClient, waitFor } = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { RETENTION_LOOPS_ENABLED, SEND_DAILY_STATISTICS_TASK } = require('@condo/domains/common/constants/featureflags')
 const { SEND_DAILY_STATISTICS_MESSAGE_TYPE } = require('@condo/domains/notification/constants/constants')

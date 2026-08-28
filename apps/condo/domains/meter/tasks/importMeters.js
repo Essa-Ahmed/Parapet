@@ -3,13 +3,13 @@ const { Readable } = require('stream')
 const Upload = require('graphql-upload/Upload.js')
 const { get, isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { uploadFilesFromServer } = require('@open-condo/files/server')
-const { ConvertFileToTable, getObjectStream, readFileFromStream } = require('@open-condo/keystone/file')
-const { ROWS_COUNT_LIMIT, ROWS_COUNT_LIMIT_EXCEEDED } = require('@open-condo/keystone/file/constants')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { uploadFilesFromServer } = require('@parapet/files/server')
+const { ConvertFileToTable, getObjectStream, readFileFromStream } = require('@parapet/keystone/file')
+const { ROWS_COUNT_LIMIT, ROWS_COUNT_LIMIT_EXCEEDED } = require('@parapet/keystone/file/constants')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
 
 const FILE_CLIENT_ID = conf['FILE_CLIENT_ID']
 

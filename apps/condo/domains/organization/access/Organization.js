@@ -3,9 +3,9 @@
  */
 const { get, uniq, compact } = require('lodash')
 
-const access = require('@open-condo/keystone/access')
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find } = require('@open-condo/keystone/schema')
+const access = require('@parapet/keystone/access')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find } = require('@parapet/keystone/schema')
 
 const { canReadObjectsAsB2BAppServiceUser } = require('@condo/domains/miniapp/utils/b2bAppServiceUserAccess')
 const {

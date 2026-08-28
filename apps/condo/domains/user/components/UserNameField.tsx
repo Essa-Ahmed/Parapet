@@ -1,8 +1,8 @@
 import get from 'lodash/get'
 import React from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
 
 
 // TODO(Dimitreee):move to global defs

@@ -6,8 +6,8 @@ const compact = require('lodash/compact')
 const get = require('lodash/get')
 const uniq = require('lodash/uniq')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { getById, find } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { getById, find } = require('@parapet/keystone/schema')
 
 const { checkB2BAppAccessRight } = require('@condo/domains/miniapp/utils/accessSchema')
 const { getEmployedOrganizationsByPermissions } = require('@condo/domains/organization/utils/accessSchema')

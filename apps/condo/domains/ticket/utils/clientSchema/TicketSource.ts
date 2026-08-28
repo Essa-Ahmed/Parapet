@@ -5,7 +5,7 @@ import {
     QueryAllTicketSourcesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { TicketSource as TicketSourceGQL } from '@condo/domains/ticket/gql'
 

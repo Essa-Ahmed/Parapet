@@ -1,7 +1,7 @@
 const get = require('lodash/get')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, allItemsQueryByChunks } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, allItemsQueryByChunks } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { sendBillingReceiptsAddedNotificationForOrganizationContextTask } = require('@condo/domains/resident/tasks/sendBillingReceiptsAddedNotificationForOrganizationContextTask')

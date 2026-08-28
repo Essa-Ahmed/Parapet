@@ -2,7 +2,7 @@ import { BuildingUnitSubType } from '@app/condo/schema'
 import classNames from 'classnames'
 import React, { useMemo } from 'react'
 
-import { Button, ButtonProps, Tooltip } from '@open-condo/ui'
+import { Button, ButtonProps, Tooltip } from '@parapet/ui'
 
 
 type CustomButtonProps = Omit<ButtonProps, 'type'> & {

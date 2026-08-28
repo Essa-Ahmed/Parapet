@@ -1,9 +1,9 @@
-jest.mock('@open-condo/keystone/schema')
+jest.mock('@parapet/keystone/schema')
 jest.mock('@condo/domains/user/utils/serverSchema')
 jest.mock('@condo/domains/user/integration/xma/sync/syncUser')
 jest.mock('@condo/domains/user/integration/xma/utils/validations')
-jest.mock('@open-condo/config', () => {
-    const conf = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const conf = jest.requireActual('@parapet/config')
     const mockConfig = jest.fn().mockImplementation((_, name) => {
         if (name === 'XMA_CONFIG') {
             return JSON.stringify([
@@ -28,8 +28,8 @@ jest.mock('@open-condo/config', () => {
 
 const { faker } = require('@faker-js/faker')
 
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { expectToThrowRawGQLError } = require('@open-condo/keystone/test.utils')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { expectToThrowRawGQLError } = require('@parapet/keystone/test.utils')
 
 const { RESIDENT, STAFF } = require('@condo/domains/user/constants/common')
 const { XmaRoutes } = require('@condo/domains/user/integration/xma/routes')

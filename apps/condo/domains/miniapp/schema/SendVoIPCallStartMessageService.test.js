@@ -6,7 +6,7 @@ const {
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { createTestContact } = require('@condo/domains/contact/utils/testSchema')
 const { NATIVE_VOIP_TYPE, B2C_APP_VOIP_TYPE, CALL_STATUS_STARTED } = require('@condo/domains/miniapp/constants')

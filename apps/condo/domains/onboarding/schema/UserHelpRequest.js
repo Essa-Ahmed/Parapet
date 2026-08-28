@@ -5,10 +5,10 @@ const get = require('lodash/get')
 const isEmpty = require('lodash/isEmpty')
 
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
-const { webHooked } = require('@open-condo/webhooks/plugins')
+const { GQLError } = require('@parapet/keystone/errors')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
+const { webHooked } = require('@parapet/webhooks/plugins')
 
 const { COMMON_ERRORS } = require('@condo/domains/common/constants/errors')
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')

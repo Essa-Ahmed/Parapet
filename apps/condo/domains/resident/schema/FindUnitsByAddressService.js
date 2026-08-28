@@ -5,7 +5,7 @@
 const get = require('lodash/get')
 const slice = require('lodash/slice')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { PARKING_UNIT_TYPE, UNIT_TYPES, FLAT_UNIT_TYPE } = require('@condo/domains/property/constants/common')
 const { PROPERTY_MAP_JSON_FIELDS } = require('@condo/domains/property/gql')

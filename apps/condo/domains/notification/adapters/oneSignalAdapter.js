@@ -3,9 +3,9 @@ const isEmpty = require('lodash/isEmpty')
 const isObject = require('lodash/isObject')
 const z = require('zod')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { generateUUIDv4 } = require('@open-condo/miniapp-utils/helpers/uuid')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { generateUUIDv4 } = require('@parapet/miniapp-utils/helpers/uuid')
 
 const {
     PUSH_FAKE_TOKEN_SUCCESS,

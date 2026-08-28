@@ -1,7 +1,7 @@
 import { Row, Col } from 'antd'
 import React from 'react'
 
-import { useContainerSize } from '@open-condo/ui/dist/hooks'
+import { useContainerSize } from '@parapet/ui/dist/hooks'
 
 import type { RowProps } from 'antd'
 

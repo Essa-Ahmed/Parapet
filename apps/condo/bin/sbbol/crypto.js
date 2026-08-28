@@ -32,8 +32,8 @@ const path = require('path')
 const { GraphQLApp } = require('@open-keystone/app-graphql')
 const { values } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { SbbolCryptoApi } = require('@condo/domains/organization/integrations/sbbol/SbbolCryptoApi')
 const { getAccessTokenForUser } = require('@condo/domains/organization/integrations/sbbol/utils')

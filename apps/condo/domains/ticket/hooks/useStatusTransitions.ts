@@ -1,7 +1,7 @@
 import { useGetTicketStatusesQuery } from '@app/condo/gql'
 import { Organization, OrganizationEmployee } from '@app/condo/schema'
 
-import { useCachePersistor } from '@open-condo/apollo'
+import { useCachePersistor } from '@parapet/apollo'
 
 import { getPossibleStatuses } from '../utils/status'
 

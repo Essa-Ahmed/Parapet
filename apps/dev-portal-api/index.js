@@ -1,7 +1,7 @@
-const { prepareKeystone } = require('@open-condo/keystone/KSv5v6/v5/prepareKeystone')
-const { nonNull } = require('@open-condo/miniapp-utils/helpers/collections')
-const { getWebhookModels } = require('@open-condo/webhooks/schema')
-const { getWebhookTasks } = require('@open-condo/webhooks/tasks')
+const { prepareKeystone } = require('@parapet/keystone/KSv5v6/v5/prepareKeystone')
+const { nonNull } = require('@parapet/miniapp-utils/helpers/collections')
+const { getWebhookModels } = require('@parapet/webhooks/schema')
+const { getWebhookTasks } = require('@parapet/webhooks/tasks')
 
 const { FileUploadMiddleware } = require('@dev-portal-api/domains/common/middlewares/FileUploadMiddleware')
 const { OIDCMiddleware } = require('@dev-portal-api/domains/common/middlewares/OIDCMiddleware')

@@ -1,7 +1,7 @@
 const { get, isEmpty } = require('lodash')
 
-const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@open-condo/keystone/databaseAdapters/utils')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getDatabaseAdapter, isPrismaAdapter, castUuidParams, convertPrismaBigInts } = require('@parapet/keystone/databaseAdapters/utils')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { AbstractDataLoader } = require('@condo/domains/analytics/utils/services/dataLoaders/AbstractDataLoader')
 const { GqlToKnexBaseAdapter } = require('@condo/domains/common/utils/serverSchema/GqlToKnexBaseAdapter')

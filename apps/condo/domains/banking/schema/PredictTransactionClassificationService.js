@@ -3,10 +3,10 @@
  */
 
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@open-condo/keystone/errors')
-const { fetch } = require('@open-condo/keystone/fetch')
-const { GQLCustomSchema, getById } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { INTERNAL_ERROR } } = require('@parapet/keystone/errors')
+const { fetch } = require('@parapet/keystone/fetch')
+const { GQLCustomSchema, getById } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/banking/access/PredictTransactionClassificationService')
 const { NOT_FOUND } = require('@condo/domains/common/constants/errors')

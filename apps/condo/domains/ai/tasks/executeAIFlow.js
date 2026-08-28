@@ -1,13 +1,13 @@
 const Ajv = require('ajv')
 
-const conf = require('@open-condo/config')
-const { FileRecord } = require('@open-condo/files/schema/utils/serverSchema')
-const { safeFormatError } = require('@open-condo/keystone/apolloErrorFormatter')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
-const { buildUserTopic, publish } = require('@open-condo/messaging')
+const conf = require('@parapet/config')
+const { FileRecord } = require('@parapet/files/schema/utils/serverSchema')
+const { safeFormatError } = require('@parapet/keystone/apolloErrorFormatter')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
+const { buildUserTopic, publish } = require('@parapet/messaging')
 
 const { FlowiseAdapter, N8NAdapter, AnthropicToolCallingAdapter } = require('@condo/domains/ai/adapters')
 const {

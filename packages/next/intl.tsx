@@ -5,7 +5,7 @@ import nextCookie from 'next-cookies'
 import React, { useContext, useEffect, useState } from 'react'
 import { IntlProvider, useIntl, FormattedMessage } from 'react-intl'
 
-import { isSSR } from '@open-condo/miniapp-utils'
+import { isSSR } from '@parapet/miniapp-utils'
 
 import { DEBUG_RERENDERS, DEBUG_RERENDERS_BY_WHY_DID_YOU_RENDER, preventInfinityLoop, getContextIndependentWrappedInitialProps } from './_utils'
 import { useAuth } from './auth'

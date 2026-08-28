@@ -7,8 +7,8 @@ const { faker } = require('@faker-js/faker')
 const {
     makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE, expectToThrowUniqueConstraintViolationError,
     expectToThrowGQLError, expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj,
-} = require('@open-condo/keystone/test.utils')
-const { getTranslations, getAvailableLocales } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { getTranslations, getAvailableLocales } = require('@parapet/locales/loader')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/miniapp/constants')
 const { B2BAppRole, createTestB2BApp, createTestB2BAppContext, createTestB2BAppRole } = require('@condo/domains/miniapp/utils/testSchema')

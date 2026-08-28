@@ -5,8 +5,8 @@ import pick from 'lodash/pick'
 import { useRouter } from 'next/router'
 import React, { useEffect, useState, useRef } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Modal, Button } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Modal, Button } from '@parapet/ui'
 
 
 interface IPromptProps {

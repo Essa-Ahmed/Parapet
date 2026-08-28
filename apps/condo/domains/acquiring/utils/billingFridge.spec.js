@@ -5,8 +5,8 @@
 const index = require('@app/condo/index')
 const dayjs = require('dayjs')
 
-const { getById } = require('@open-condo/keystone/schema')
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { getById } = require('@parapet/keystone/schema')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { makePayer } = require('@condo/domains/acquiring/utils/testSchema')

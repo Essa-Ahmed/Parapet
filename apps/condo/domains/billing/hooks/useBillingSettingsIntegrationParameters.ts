@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import type { ListProps } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import type { ListProps } from '@parapet/ui'
 
 import { useBillingPartnerContexts } from '@condo/domains/billing/hooks/useBillingPartnerContexts'
 

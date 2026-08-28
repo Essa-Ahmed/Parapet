@@ -3,8 +3,8 @@ import { B2BAppNewsSharingConfig } from '@app/condo/schema'
 import { Col } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Space } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Space } from '@parapet/ui'
 
 import { HiddenBlock } from '@condo/domains/news/components/NewsForm/BaseNewsForm'
 import { Counter, MemoizedNewsSharingRecipientCounter, MemoizedRecipientCounter } from '@condo/domains/news/components/RecipientCounter'

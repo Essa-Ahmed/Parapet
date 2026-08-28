@@ -1,9 +1,9 @@
 import { Upload } from 'antd'
 import React, { useMemo } from 'react'
 
-import { Paperclip } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Input, Space, Tooltip } from '@open-condo/ui'
+import { Paperclip } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Input, Space, Tooltip } from '@parapet/ui'
 
 import { AIChatDocument } from '@condo/domains/ai/components/AIChatFile'
 

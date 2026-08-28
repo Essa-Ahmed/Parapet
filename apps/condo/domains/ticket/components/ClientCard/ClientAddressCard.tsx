@@ -7,9 +7,9 @@ import { Row } from 'antd'
 import { EllipsisConfig } from 'antd/lib/typography/Base'
 import { useLayoutEffect, useRef, useState } from 'react'
 
-import { Search } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Space, Typography } from '@open-condo/ui'
+import { Search } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Space, Typography } from '@parapet/ui'
 
 import { getPropertyAddressParts } from '@condo/domains/property/utils/helpers'
 

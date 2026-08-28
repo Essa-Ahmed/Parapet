@@ -5,10 +5,10 @@
 const { faker } = require('@faker-js/faker')
 
 const { expectToThrowAuthenticationErrorToObjects } = require(
-    '@open-condo/keystone/test.utils')
-const { expectToThrowAuthenticationErrorToObj } = require('@open-condo/keystone/test.utils')
-const { makeLoggedInAdminClient, makeLoggedInClient, makeClient, getRandomString } = require('@open-condo/keystone/test.utils')
-const { expectToThrowAccessDeniedErrorToObj } = require('@open-condo/keystone/test.utils')
+    '@parapet/keystone/test.utils')
+const { expectToThrowAuthenticationErrorToObj } = require('@parapet/keystone/test.utils')
+const { makeLoggedInAdminClient, makeLoggedInClient, makeClient, getRandomString } = require('@parapet/keystone/test.utils')
+const { expectToThrowAccessDeniedErrorToObj } = require('@parapet/keystone/test.utils')
 
 const { BillingCategory, createTestBillingCategory, updateTestBillingCategory } = require('@condo/domains/billing/utils/testSchema')
 const { makeClientWithSupportUser } = require('@condo/domains/user/utils/testSchema')

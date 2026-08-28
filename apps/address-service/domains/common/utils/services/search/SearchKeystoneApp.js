@@ -1,7 +1,7 @@
 const express = require('express')
 const { get, set } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { getSearchProvider } = require('@address-service/domains/common/utils/services/providerDetectors')
 const { SEARCH_ERROR_NOT_FOUND } = require('@address-service/domains/common/utils/services/search/strategies/constants')

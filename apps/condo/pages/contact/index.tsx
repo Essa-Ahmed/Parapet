@@ -21,13 +21,13 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import React, { RefObject, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { QuestionCircle, AlertCircle, Download } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { useCachePersistor } from '@parapet/apollo'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { QuestionCircle, AlertCircle, Download } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 import {
     ActionBar,
     ActionBarProps,
@@ -46,8 +46,8 @@ import {
     TableColumn,
     Table,
     FullTableState,
-} from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+} from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { PageHeader, PageWrapper, useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'
 import { TablePageContent } from '@condo/domains/common/components/containers/BaseLayout/BaseLayout'

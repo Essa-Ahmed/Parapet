@@ -1,7 +1,7 @@
 const { isEmpty, isNil, xorWith, isEqual } = require('lodash')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const isArrayEqual = (x, y) => isEmpty(xorWith(x, y, isEqual))
 

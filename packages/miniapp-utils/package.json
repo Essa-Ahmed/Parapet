@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/miniapp-utils",
+  "name": "@parapet/miniapp-utils",
   "version": "0.0.0-development",
   "description": "A set of helper functions / components / hooks used to build new condo apps fast",
   "keywords": [
@@ -25,7 +25,7 @@
   },
   "license": "MIT",
   "scripts": {
-    "build:deps": "turbo build --filter=@open-condo/miniapp-utils^...",
+    "build:deps": "turbo build --filter=@parapet/miniapp-utils^...",
     "build:code": "NODE_ENV=production rollup -c",
     "build:types": "tsc --declaration --emitDeclarationOnly",
     "build": "tsup",
@@ -231,15 +231,15 @@
   },
   "peerDependencies": {
     "@apollo/client": ">=3.0.0",
-    "@open-condo/bridge": ">=2.0.0",
+    "@parapet/bridge": ">=2.0.0",
     "analytics": "^0.8.16",
     "react": ">=16.0.0",
     "react-dom": ">=16.0.0"
   },
   "devDependencies": {
     "@apollo/client": "^3.11.8",
-    "@open-condo/bridge": "workspace:^",
-    "@open-condo/tsconfig": "workspace:^",
+    "@parapet/bridge": "workspace:^",
+    "@parapet/tsconfig": "workspace:^",
     "@types/http-proxy": "^1.17.16",
     "@types/jest": "^29.5.14",
     "@types/node": "^24",

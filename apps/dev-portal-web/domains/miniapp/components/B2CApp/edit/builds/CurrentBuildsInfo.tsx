@@ -3,8 +3,8 @@ import Link from 'next/link'
 import React, { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { List, Alert, Typography } from '@open-condo/ui'
+import { useCachePersistor } from '@parapet/apollo'
+import { List, Alert, Typography } from '@parapet/ui'
 
 import { useGetB2CAppInfoQuery, AppEnvironment } from '@/gql'
 

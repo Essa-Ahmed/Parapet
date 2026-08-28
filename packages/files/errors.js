@@ -6,7 +6,7 @@ const {
         TOO_MANY_REQUESTS,
         UNAUTHENTICATED,
     },
-} = require('@open-condo/keystone/errors')
+} = require('@parapet/keystone/errors')
 
 const AUTHORIZATION_REQUIRED = 'AUTHORIZATION_REQUIRED'
 const RATE_LIMIT_EXCEEDED = 'RATE_LIMIT_EXCEEDED'

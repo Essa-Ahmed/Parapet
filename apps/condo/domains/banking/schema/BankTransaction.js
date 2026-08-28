@@ -4,8 +4,8 @@
 
 const { get, has } = require('lodash')
 
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/banking/access/BankTransaction')
 const { IMPORT_REMOTE_SYSTEM_VALUES } = require('@condo/domains/banking/constants')

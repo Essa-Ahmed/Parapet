@@ -2,7 +2,7 @@ import { Form, Row, Col } from 'antd'
 import React, { useCallback, useEffect, useState } from 'react'
 import { FormattedMessage, useIntl } from 'react-intl'
 
-import { Typography, Input } from '@open-condo/ui'
+import { Typography, Input } from '@parapet/ui'
 
 import { CONFIRM_EMAIL_ACTION_CODE_LENGTH } from '@dev-portal-api/domains/user/constants'
 

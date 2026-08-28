@@ -2,9 +2,9 @@ import cookie from 'js-cookie'
 import getConfig from 'next/config'
 import React, { useState, useCallback } from 'react'
 
-import { ChevronDown, ChevronUp } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Typography, Button, Space } from '@open-condo/ui'
+import { ChevronDown, ChevronUp } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Typography, Button, Space } from '@parapet/ui'
 
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'
 

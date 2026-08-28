@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { getBankInfo: fakeGetBankInfo, getOrganizationInfo: fakeGetOrganizationInfo } = require('./FakeFinanceInfoClient')
 const { FinanceInfoClient } = require('./FinanceInfoClient')

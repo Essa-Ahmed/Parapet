@@ -1,9 +1,9 @@
 const passport = require('passport')
 const { z } = require('zod')
 
-const conf = require('@open-condo/config')
-const { GQLError } = require('@open-condo/keystone/errors')
-const { wrapWithGQLError } = require('@open-condo/keystone/utils/errors/wrapWithGQLError')
+const conf = require('@parapet/config')
+const { GQLError } = require('@parapet/keystone/errors')
+const { wrapWithGQLError } = require('@parapet/keystone/utils/errors/wrapWithGQLError')
 
 const { User } = require('@condo/domains/user/utils/serverSchema')
 

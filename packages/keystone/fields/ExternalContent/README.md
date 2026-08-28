@@ -19,8 +19,8 @@ The `ExternalContent` field type stores large data externally in files rather th
 Use the `createExternalDataField` utility function to create ExternalContent fields. This is the recommended approach:
 
 ```javascript
-const { ExternalContent: { createExternalDataField } } = require('@open-condo/keystone/fieldsUtils')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const { ExternalContent: { createExternalDataField } } = require('@parapet/keystone/fieldsUtils')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 
 const MyFieldFileAdapter = new FileAdapter('MyFieldFolder') // The folder where files will be stored
 
@@ -43,7 +43,7 @@ const MySchema = {
 The `DEFAULT_PROCESSORS` object is available for import and contains the built-in processor definitions for json, xml, and text formats:
 
 ```javascript
-const { ExternalContent: { DEFAULT_PROCESSORS } } = require('@open-condo/keystone/fieldsUtils')
+const { ExternalContent: { DEFAULT_PROCESSORS } } = require('@parapet/keystone/fieldsUtils')
 
 // Access default processors
 const jsonProcessor = DEFAULT_PROCESSORS.json
@@ -69,8 +69,8 @@ const customProcessors = {
 When you need to read ExternalContent field values in scripts or utilities (outside of GraphQL), use the `resolveExternalContentValue` utility:
 
 ```javascript
-const { ExternalContent: { resolveExternalContentValue } } = require('@open-condo/keystone/fieldsUtils')
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const { ExternalContent: { resolveExternalContentValue } } = require('@parapet/keystone/fieldsUtils')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 
 const BillingReceiptRawFieldFileAdapter = new FileAdapter('BillingReceiptRawField') // The folder where files are stored
 
@@ -101,7 +101,7 @@ const rawValue = await resolveExternalContentValue(receipt.raw, {
 If you prefer to configure the field directly without the helper function:
 
 ```javascript
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
 
 const MyFieldFileAdapter = new FileAdapter('MyFieldFolder') // The folder where files will be stored
 

@@ -3,8 +3,8 @@ import get from 'lodash/get'
 import { useCallback } from 'react'
 import { z } from 'zod'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import type { ApolloError } from '@apollo/client'
 import type { FormInstance } from 'antd'

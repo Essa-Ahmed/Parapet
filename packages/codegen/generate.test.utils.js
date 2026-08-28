@@ -2,7 +2,7 @@ const { faker } = require('@faker-js/faker')
 const { print } = require('graphql')
 const { get, isEmpty, pick, map, toArray } = require('lodash')
 
-const { normalizeQuery } = require('@open-condo/keystone/logging/normalize')
+const { normalizeQuery } = require('@parapet/keystone/logging/normalize')
 
 class TestClientResponseError extends Error {
     constructor (data, errors, context = {}) {

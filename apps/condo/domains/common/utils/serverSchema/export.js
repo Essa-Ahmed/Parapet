@@ -5,9 +5,9 @@ const dayjs = require('dayjs')
 const Upload = require('graphql-upload/Upload.js')
 const { get, isFunction } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { uploadFilesFromServer } = require('@open-condo/files/server')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { uploadFilesFromServer } = require('@parapet/files/server')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { EXPORT_PROCESSING_BATCH_SIZE, COMPLETED } = require('@condo/domains/common/constants/export')
 const { TASK_PROCESSING_STATUS } = require('@condo/domains/common/constants/tasks')

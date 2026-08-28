@@ -1,6 +1,6 @@
 const dayjs = require('dayjs')
 
-const { find } = require('@open-condo/keystone/schema')
+const { find } = require('@parapet/keystone/schema')
 
 const { B2CApp } = require('@condo/domains/miniapp/utils/serverSchema')
 const { Organization } = require('@condo/domains/organization/utils/serverSchema')

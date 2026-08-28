@@ -3,8 +3,8 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { useCallback, useEffect } from 'react'
 
-import { Close } from '@open-condo/icons'
-import { useOrganization } from '@open-condo/next/organization'
+import { Close } from '@parapet/icons'
+import { useOrganization } from '@parapet/next/organization'
 
 import styles from '@condo/domains/common/components/containers/BaseLayout/BaseLayout.module.css'
 import { useLayoutContext } from '@condo/domains/common/components/LayoutContext'

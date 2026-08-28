@@ -1,7 +1,7 @@
 const dayjs = require('dayjs')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx, itemsQuery } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx, itemsQuery } = require('@parapet/keystone/schema')
 
 const { SUBSCRIPTION_PAYMENT_BUFFER_DAYS, SUBSCRIPTION_CONTEXT_STATUS } = require('@condo/domains/subscription/constants')
 const { SubscriptionPaymentAdapter } = require('@condo/domains/subscription/tasks/utils/SubscriptionPaymentAdapter')

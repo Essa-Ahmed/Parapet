@@ -1,6 +1,6 @@
 const dayjs = require('dayjs')
 
-const { getSchemaCtx, itemsQuery } = require('@open-condo/keystone/schema')
+const { getSchemaCtx, itemsQuery } = require('@parapet/keystone/schema')
 
 const { BillingReceipt } = require('@condo/domains/billing/utils/serverSchema')
 const { BillingIntegrationOrganizationContext } = require('@condo/domains/billing/utils/serverSchema')

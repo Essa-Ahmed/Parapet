@@ -1,4 +1,4 @@
-# @open-condo/messaging
+# @parapet/messaging
 
 Real-time messaging package for the Parapet platform. Delivers entity change notifications to browser clients over WebSocket (NATS).
 
@@ -74,8 +74,8 @@ MESSAGING_CONFIG={"enabled":true,"brokerUrl":"nats://localhost:4222","wsUrl":"ws
 Call `setupMessaging()` in your app entry point with per-channel access checkers:
 
 ```javascript
-const { find } = require('@open-condo/keystone/schema')
-const { setupMessaging } = require('@open-condo/messaging')
+const { find } = require('@parapet/keystone/schema')
+const { setupMessaging } = require('@parapet/messaging')
 
 setupMessaging({
     accessCheckers: {
@@ -107,7 +107,7 @@ Publishes entity changes to the organization channel, automatically resolving th
 **Model with direct `organization` field** (e.g. Ticket):
 
 ```javascript
-const { organizationMessaged } = require('@open-condo/messaging')
+const { organizationMessaged } = require('@parapet/messaging')
 
 const Ticket = new GQLListSchema('Ticket', {
     plugins: [organizationMessaged()],
@@ -120,7 +120,7 @@ const Ticket = new GQLListSchema('Ticket', {
 **Model without `organization` field** (e.g. TicketComment → ticket.organization):
 
 ```javascript
-const { organizationMessaged } = require('@open-condo/messaging')
+const { organizationMessaged } = require('@parapet/messaging')
 
 const TicketComment = new GQLListSchema('TicketComment', {
     plugins: [organizationMessaged({ fromField: 'ticket' })],
@@ -134,7 +134,7 @@ const TicketComment = new GQLListSchema('TicketComment', {
 For non-organization channels or custom publishing logic, use the lower-level `messaged` plugin with explicit targets:
 
 ```javascript
-const { messaged } = require('@open-condo/messaging')
+const { messaged } = require('@parapet/messaging')
 
 const Notification = new GQLListSchema('Notification', {
     plugins: [messaged({ targets: [{ channel: 'user', field: 'user' }] })],
@@ -150,7 +150,7 @@ All plugins publish to `<appPrefix>.<channel>.<targetId>.<entityName>` with payl
 ### Manual publishing
 
 ```javascript
-const { publish } = require('@open-condo/messaging')
+const { publish } = require('@parapet/messaging')
 
 await publish({
     topic: 'user.user-123.ticket',
@@ -163,8 +163,8 @@ await publish({
 ### Subscribing to entity changes
 
 ```typescript
-import { useMessagingConnection, useMessagingSubscription } from '@open-condo/messaging/hooks'
-import { useOrganization } from '@open-condo/next/organization'
+import { useMessagingConnection, useMessagingSubscription } from '@parapet/messaging/hooks'
+import { useOrganization } from '@parapet/next/organization'
 
 const { organization } = useOrganization()
 const { connection, isConnected, userId } = useMessagingConnection({
@@ -265,7 +265,7 @@ When a relay is swept (or revoked), a sentinel message `{ __relay_closed: true, 
 When a user is deleted or blocked, revoke their messaging access instantly:
 
 ```javascript
-const { revokeMessagingUser, unrevokeMessagingUser } = require('@open-condo/messaging')
+const { revokeMessagingUser, unrevokeMessagingUser } = require('@parapet/messaging')
 
 await revokeMessagingUser(userId)  // tears down all relays + blocks new connections
 unrevokeMessagingUser(userId)     // re-enables access
@@ -278,7 +278,7 @@ unrevokeMessagingUser(userId)     // re-enables access
 When a user is removed from an organization (e.g. employee blocked/rejected), revoke only their org-scoped access:
 
 ```javascript
-const { revokeMessagingUserOrganization, unrevokeMessagingUserOrganization } = require('@open-condo/messaging')
+const { revokeMessagingUserOrganization, unrevokeMessagingUserOrganization } = require('@parapet/messaging')
 
 await revokeMessagingUserOrganization(userId, organizationId)   // tears down org relays + blocks new org connections
 unrevokeMessagingUserOrganization(userId, organizationId)       // re-enables org access

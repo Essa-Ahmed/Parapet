@@ -2,7 +2,7 @@ const querystring = require('querystring')
 
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { getSbbolSecretStorage } = require('./getSbbolSecretStorage')
 

@@ -9,7 +9,7 @@ const path = require('path')
 
 const get = require('lodash/get')
 
-const { prepareKeystoneExpressApp } = require('@open-condo/keystone/prepareKeystoneApp')
+const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
 const { Address } = require('@address-service/domains/address/utils/serverSchema')
 const { DADATA_PROVIDER, PULLENTI_PROVIDER, GOOGLE_PROVIDER, INJECTIONS_PROVIDER } = require('@address-service/domains/common/constants/providers')

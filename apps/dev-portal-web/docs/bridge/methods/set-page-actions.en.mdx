@@ -38,8 +38,8 @@ When a user clicks a button, the host emits `CondoWebAppActionClickEvent` as a s
 ```typescript jsx
 import React, { useEffect, useMemo, useState } from 'react'
 
-import bridge from '@open-condo/bridge'
-import { useSetPageActionsHandlers } from '@open-condo/miniapp-utils'
+import bridge from '@parapet/bridge'
+import { useSetPageActionsHandlers } from '@parapet/miniapp-utils'
 
 export default function MiniappPage (): React.ReactNode {
     const [actionIds, setActionIds] = useState<string[]>([])
@@ -85,7 +85,7 @@ Actions stay visible while the mini‑app navigates between its internal pages. 
 If you want to clear actions when a specific component unmounts, do it in the `useEffect` cleanup:
 ```typescript jsx
 import React, { useEffect } from 'react'
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 useEffect(() => {
     bridge.send('CondoWebAppSetPageActions', { actions: [/* ... */] })
@@ -100,7 +100,7 @@ useEffect(() => {
 
 To update a button, send a full updated `actions` array again:
 ```typescript
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 
 bridge.send('CondoWebAppSetPageActions', {
     actions: [

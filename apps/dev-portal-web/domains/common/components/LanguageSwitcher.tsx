@@ -4,8 +4,8 @@ import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 import { useIntl } from 'react-intl'
 
-import { Globe } from '@open-condo/icons'
-import { colors } from '@open-condo/ui/colors'
+import { Globe } from '@parapet/icons'
+import { colors } from '@parapet/ui/colors'
 
 import { LOCALES } from '@/domains/common/constants/locales'
 

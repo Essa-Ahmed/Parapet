@@ -1,7 +1,7 @@
 import Head from 'next/head'
 import React from 'react'
 
-import { useAuth } from '@open-condo/next/auth'
+import { useAuth } from '@parapet/next/auth'
 
 import { AuthRequired } from '@condo/domains/common/components/containers/AuthRequired'
 import { PageContent, PageWrapper } from '@condo/domains/common/components/containers/BaseLayout'

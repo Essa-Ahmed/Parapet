@@ -2,7 +2,7 @@ const { Text } = require('@open-keystone/fields')
 const isNil = require('lodash/isNil')
 const set = require('lodash/set')
 
-const { EncryptionManager } = require('@open-condo/keystone/crypto/EncryptionManager')
+const { EncryptionManager } = require('@parapet/keystone/crypto/EncryptionManager')
 
 
 /**

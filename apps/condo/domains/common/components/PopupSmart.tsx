@@ -5,8 +5,8 @@ import getConfig from 'next/config'
 import { useEffect, useRef } from 'react'
 
 
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 const PopupSmart = (): null => {

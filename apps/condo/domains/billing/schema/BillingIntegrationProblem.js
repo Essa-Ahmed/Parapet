@@ -1,5 +1,5 @@
-const { versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@open-condo/keystone/plugins')
-const { GQLListSchema } = require('@open-condo/keystone/schema')
+const { versioned, uuided, tracked, softDeleted, dvAndSender, analytical } = require('@parapet/keystone/plugins')
+const { GQLListSchema } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/BillingIntegrationProblem')
 const { BillingIntegrationOrganizationContext } = require('@condo/domains/billing/utils/serverSchema')

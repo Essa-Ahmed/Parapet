@@ -1,7 +1,7 @@
 const { program } = require('commander')
 const fetch = require('node-fetch')
 
-const { getAppServerUrl } = require('@open-condo/cli')
+const { getAppServerUrl } = require('@parapet/cli')
 
 program.option('-f, --filter <names...>', 'Filters apps by name')
 program.option('-s, --sleep <number>',  'Sleep interval between polling in ms', /\d{1,12}/, '3000')

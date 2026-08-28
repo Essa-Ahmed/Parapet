@@ -9,7 +9,7 @@ import {
     QueryAllMessageAppBlackListsArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MessageAppBlackList as MessageAppBlackListGQL } from '@condo/domains/miniapp/gql'
 

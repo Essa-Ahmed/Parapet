@@ -8,8 +8,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, RadioGroupProps, Radio } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, RadioGroupProps, Radio } from '@parapet/ui'
 
 import { CardVideo } from '@condo/domains/common/components/CardVideo'
 import { BasicEmptyListView } from '@condo/domains/common/components/EmptyListView'

@@ -5,11 +5,11 @@
  */
 const { isEmpty, get } = require('lodash')
 
-const { generateServerUtils, execGqlWithoutAccess } = require('@open-condo/codegen/generate.server.utils')
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find } = require('@open-condo/keystone/schema')
-const { extractReqLocale } = require('@open-condo/locales/extractReqLocale')
+const { generateServerUtils, execGqlWithoutAccess } = require('@parapet/codegen/generate.server.utils')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find } = require('@parapet/keystone/schema')
+const { extractReqLocale } = require('@parapet/locales/extractReqLocale')
 
 const { LOCALES } = require('@condo/domains/common/constants/locale')
 const { MESSAGE_TYPES } = require('@condo/domains/notification/constants/constants')

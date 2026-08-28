@@ -6,7 +6,7 @@ const {
     makeClient,
     expectToThrowAuthenticationError,
     expectToThrowAccessDeniedErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { setPaymentPosReceiptUrlByTestClient, createTestPayment, Payment } = require('@condo/domains/acquiring/utils/testSchema')
 const {

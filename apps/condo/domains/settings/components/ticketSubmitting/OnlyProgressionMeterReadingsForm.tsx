@@ -5,8 +5,8 @@ import get from 'lodash/get'
 import { useRouter } from 'next/router'
 import React, { useMemo, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { ActionBar, Button, Checkbox, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { ActionBar, Button, Checkbox, Typography } from '@parapet/ui'
 
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'
 import { MobileFeatureConfig } from '@condo/domains/settings/utils/clientSchema'

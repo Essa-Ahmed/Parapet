@@ -1,8 +1,8 @@
 import React from 'react'
 
-import type { IconProps } from '@open-condo/icons'
-import * as AllIcons from '@open-condo/icons'
-import { Space, Typography } from '@open-condo/ui/src'
+import type { IconProps } from '@parapet/icons'
+import * as AllIcons from '@parapet/icons'
+import { Space, Typography } from '@parapet/ui/src'
 
 import type { Meta, StoryObj } from '@storybook/react-webpack5'
 

@@ -9,7 +9,7 @@ const {
     makeLoggedInAdminClient, makeClient, UUID_RE, waitFor,
     expectToThrowAuthenticationErrorToResult, expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { MANAGING_COMPANY_TYPE, SERVICE_PROVIDER_TYPE } = require('@condo/domains/organization/constants/common')
 const {

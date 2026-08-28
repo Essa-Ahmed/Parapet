@@ -5,8 +5,8 @@
 const dayjs = require('dayjs')
 const get = require('lodash/get')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
-const { find, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
+const { find, getByCondition } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/miniapp/access/AllMiniAppsService')
 const {

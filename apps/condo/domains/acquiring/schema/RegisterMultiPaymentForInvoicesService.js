@@ -6,8 +6,8 @@ const Big = require('big.js')
 const dayjs = require('dayjs')
 const { uniq, map, get } = require('lodash')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, find, getById } = require('@open-condo/keystone/schema')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, find, getById } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/acquiring/access/RegisterMultiPaymentForInvoicesService')
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')

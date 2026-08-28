@@ -1,4 +1,4 @@
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 async function canResolveAddressDuplicate ({ authentication: { item: user } }) {
     if (!user) return throwAuthenticationError()

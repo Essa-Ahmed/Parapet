@@ -5,8 +5,8 @@
 const { get } = require('lodash')
 const { isEmpty } = require('lodash')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
-const { find, getById } = require('@open-condo/keystone/schema')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
+const { find, getById } = require('@parapet/keystone/schema')
 
 const { canReadBillingEntity, checkBillingIntegrationsAccessRights } = require('@condo/domains/billing/utils/accessSchema')
 const { STAFF, SERVICE } = require('@condo/domains/user/constants/common')

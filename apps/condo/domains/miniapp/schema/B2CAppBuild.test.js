@@ -6,8 +6,8 @@ const path = require('path')
 
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { makeLoggedInAdminClient, makeClient, getUploadingFile, waitFor } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { makeLoggedInAdminClient, makeClient, getUploadingFile, waitFor } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
@@ -15,7 +15,7 @@ const {
     expectToThrowAccessDeniedErrorToObjects,
     expectToThrowValidationFailureError,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     NON_ZIP_FILE_ERROR,

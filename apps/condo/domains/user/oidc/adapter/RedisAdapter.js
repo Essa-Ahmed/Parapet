@@ -2,7 +2,7 @@
 
 const { isEmpty } = require('lodash')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { getKVClient } = require('@parapet/keystone/kv')
 
 const OIDC_REDIS_KEY_PREFIX = 'oidc'
 

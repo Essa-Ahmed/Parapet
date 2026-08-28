@@ -6,8 +6,8 @@ import isFunction from 'lodash/isFunction'
 import isUndefined from 'lodash/isUndefined'
 import React, { ComponentProps, useCallback, useEffect, useRef, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Checkbox } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Checkbox } from '@parapet/ui'
 
 import { useValidations } from '@condo/domains/common/hooks/useValidations'
 

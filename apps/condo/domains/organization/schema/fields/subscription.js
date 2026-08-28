@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { find } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { find } = require('@parapet/keystone/schema')
 
 const { SUBSCRIPTIONS } = require('@condo/domains/common/constants/featureflags')
 const { SUBSCRIPTION_CONTEXT_STATUS, SUBSCRIPTION_PAYMENT_BUFFER_DAYS, SUBSCRIPTION_PLAN_TYPE_SERVICE, SUBSCRIPTION_PLAN_FEATURES } = require('@condo/domains/subscription/constants')

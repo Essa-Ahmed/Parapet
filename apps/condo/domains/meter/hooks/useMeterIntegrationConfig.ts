@@ -1,6 +1,6 @@
 import { useGetB2BAppContextWithMeterIntegrationConfigQuery } from '@app/condo/gql'
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 /**
  * Returns whether the current organization has at least one connected B2BApp

@@ -4,10 +4,10 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import { useMemo, useCallback, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Modal, Typography } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Modal, Typography } from '@parapet/ui'
 
 import { Table } from '@condo/domains/common/components/Table/Index'
 import {

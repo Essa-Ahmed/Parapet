@@ -6,8 +6,8 @@ import Router from 'next/router'
 import { useRouter } from 'next/router'
 import React, { useEffect, useState } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Typography } from '@parapet/ui'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 import { LOCALES } from '@condo/domains/common/constants/locale'

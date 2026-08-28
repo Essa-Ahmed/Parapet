@@ -1,6 +1,6 @@
 const z = require('zod')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 
 function uniqueArray (schema) {

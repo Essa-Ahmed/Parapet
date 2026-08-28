@@ -5,10 +5,10 @@ const { Readable } = require('stream')
 
 const { get, isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT  } } = require('@open-condo/keystone/errors')
-const { DEFAULT_FILE_ADAPTER } = require('@open-condo/keystone/fileAdapter/constants')
-const { GQLCustomSchema, find, getById } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT  } } = require('@parapet/keystone/errors')
+const { DEFAULT_FILE_ADAPTER } = require('@parapet/keystone/fileAdapter/constants')
+const { GQLCustomSchema, find, getById } = require('@parapet/keystone/schema')
 
 const access = require('@condo/domains/billing/access/RegisterBillingReceiptFileService')
 const {

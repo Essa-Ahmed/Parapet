@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 const isEmpty = require('lodash/isEmpty')
 
-const { featureToggleManager } = require('@open-condo/featureflags/featureToggleManager')
-const { getLogger } = require('@open-condo/keystone/logging')
+const { featureToggleManager } = require('@parapet/featureflags/featureToggleManager')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { BANK_INTEGRATION_IDS, SBBOL } = require('@condo/domains/banking/constants')
 const { BankSyncTask, BankAccount, BankIntegrationOrganizationContext } = require('@condo/domains/banking/utils/serverSchema')

@@ -1,7 +1,7 @@
 import styled from '@emotion/styled'
 import React from 'react'
 
-import { Button, ButtonProps, Tooltip } from '@open-condo/ui'
+import { Button, ButtonProps, Tooltip } from '@parapet/ui'
 
 
 type ButtonWithDisabledTooltipProps = ButtonProps & { title: string }

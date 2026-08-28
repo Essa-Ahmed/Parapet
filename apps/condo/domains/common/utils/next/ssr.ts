@@ -4,7 +4,7 @@ import { getCookie } from 'cookies-next'
 import { NextPageContext } from 'next'
 import { createContext, useContext } from 'react'
 
-import { extractApolloState } from '@open-condo/apollo'
+import { extractApolloState } from '@parapet/apollo'
 
 import type { NormalizedCacheObject, ApolloClient } from '@apollo/client'
 

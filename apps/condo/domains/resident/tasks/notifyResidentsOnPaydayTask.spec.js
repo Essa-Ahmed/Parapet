@@ -4,7 +4,7 @@
 
 const index = require('@app/condo/index')
 
-const { setFakeClientMode, setAllFeatureFlags } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, setAllFeatureFlags } = require('@parapet/keystone/test.utils')
 
 const { notifyResidentsOnPaydayCronTask } = require('./notifyResidentsOnPaydayTask')
 

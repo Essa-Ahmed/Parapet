@@ -8,8 +8,8 @@ const { countryPhoneData } = require('phone')
 const { repeat, get, isEmpty } = require('lodash')
 const dayjs = require('dayjs')
 
-const { getRandomString, makeClient, makeLoggedInClient, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
-const { generateGQLTestUtils, throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { getRandomString, makeClient, makeLoggedInClient, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
+const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { TOKEN_TYPES, generateToken } = require('@condo/domains/user/utils/tokens')
 const {

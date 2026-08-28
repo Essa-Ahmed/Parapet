@@ -12,21 +12,21 @@ const mockSendWebhookPayloadTask = {
     delay: jest.fn(),
 }
 
-jest.mock('@open-condo/webhooks/schema/utils/serverSchema', () => ({
+jest.mock('@parapet/webhooks/schema/utils/serverSchema', () => ({
     WebhookPayload: {
         create: jest.fn(() => Promise.resolve(mockWebhookPayload)),
     },
 }))
 
-jest.mock('@open-condo/webhooks/tasks', () => ({
+jest.mock('@parapet/webhooks/tasks', () => ({
     getWebhookTasks: jest.fn(() => ({
         sendWebhookPayload: mockSendWebhookPayloadTask,
     })),
 }))
 
 
-const { WebhookPayload } = require('@open-condo/webhooks/schema/utils/serverSchema')
-const { getWebhookTasks } = require('@open-condo/webhooks/tasks')
+const { WebhookPayload } = require('@parapet/webhooks/schema/utils/serverSchema')
+const { getWebhookTasks } = require('@parapet/webhooks/tasks')
 
 const { queueWebhookPayload } = require('./queueWebhookPayload')
 

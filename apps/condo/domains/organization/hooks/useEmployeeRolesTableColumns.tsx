@@ -8,8 +8,8 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Tooltip, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Tooltip, Typography } from '@parapet/ui'
 
 import { getFilterIcon } from '@condo/domains/common/components/Table/Filters'
 import { FiltersMeta, getFilterDropdownByKey } from '@condo/domains/common/utils/filters.utils'

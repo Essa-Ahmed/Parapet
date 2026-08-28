@@ -4,9 +4,9 @@ import { flexRender, RowData, Table } from '@tanstack/react-table'
 import classNames from 'classnames'
 import React, { useMemo } from 'react'
 
-import { GripHorizontal } from '@open-condo/icons'
-import { Space, Switch, Typography } from '@open-condo/ui/src'
-import type { ColumnDefWithId } from '@open-condo/ui/src/components/Table/types'
+import { GripHorizontal } from '@parapet/icons'
+import { Space, Switch, Typography } from '@parapet/ui/src'
+import type { ColumnDefWithId } from '@parapet/ui/src/components/Table/types'
 
 
 interface ColumnSettingsItemProps<TData extends RowData = RowData> {

@@ -7,8 +7,8 @@ import isEmpty from 'lodash/isEmpty'
 import pick from 'lodash/pick'
 import React, { Dispatch, SetStateAction, useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { useValidations } from '@condo/domains/common/hooks/useValidations'
 import { MeterPageTypes, METER_TAB_TYPES } from '@condo/domains/meter/utils/clientSchema'

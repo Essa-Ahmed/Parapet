@@ -3,12 +3,12 @@ import { BillingRecipient as BillingRecipientType, UserHelpRequestTypeType } fro
 import { Col, Form, Row, notification } from 'antd'
 import React, { useCallback, useMemo, useState } from 'react'
 
-import { ChevronDown, ChevronUp } from '@open-condo/icons'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
-import { useAuth } from '@open-condo/next/auth'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Button, Input, List, Modal, Typography } from '@open-condo/ui'
+import { ChevronDown, ChevronUp } from '@parapet/icons'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
+import { useAuth } from '@parapet/next/auth'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Button, Input, List, Modal, Typography } from '@parapet/ui'
 
 import { useBillingSettingsIntegrationParameters } from '@condo/domains/billing/hooks/useBillingSettingsIntegrationParameters'
 import { useRecipientDetails } from '@condo/domains/billing/hooks/useRecipientDetails'

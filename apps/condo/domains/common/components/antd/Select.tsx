@@ -15,7 +15,7 @@ export interface CustomSelectProps<T> extends SelectProps<T> {
 
 export type SelectValueType = string | number | { value: any, label: any }
 
-/** @deprecated use Select from "@open-condo/ui" instead */
+/** @deprecated use Select from "@parapet/ui" instead */
 const Select = <T extends SelectValueType> (props: CustomSelectProps<T>) => {
     const { onChange, id, ...restProps } = props
 

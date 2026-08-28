@@ -1,5 +1,5 @@
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find } = require('@parapet/keystone/schema')
 
 const {
     Address: AddressServerUtils,

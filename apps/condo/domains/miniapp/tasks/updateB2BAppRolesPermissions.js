@@ -1,9 +1,9 @@
 const chunk = require('lodash/chunk')
 const omit = require('lodash/omit')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find, getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find, getSchemaCtx } = require('@parapet/keystone/schema')
+const { createTask } = require('@parapet/keystone/tasks')
 
 const { B2BAppRole } = require('@condo/domains/miniapp/utils/serverSchema')
 

@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 import React, { useCallback } from 'react'
 
 
-import { useOrganization } from '@open-condo/next/organization'
+import { useOrganization } from '@parapet/next/organization'
 
 import { CreateInvoiceForm } from './CreateInvoiceForm'
 import { UpdateInvoiceForm } from './UpdateInvoiceForm'

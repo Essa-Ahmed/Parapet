@@ -5,10 +5,10 @@ const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 const { map, pick } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const {
     catchErrorFrom, expectToThrowGQLError, makeLoggedInAdminClient, expectToThrowAccessDeniedErrorToResult, expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const {

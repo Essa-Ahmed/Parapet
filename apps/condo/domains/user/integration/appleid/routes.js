@@ -1,8 +1,8 @@
 const { isNil, get } = require('lodash')
 const { generators } = require('openid-client')
 
-const conf = require('@open-condo/config')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const conf = require('@parapet/config')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { APPLE_ID_SESSION_KEY } = require('@condo/domains/user/constants/common')
 const { AppleIdIdentityIntegration } = require('@condo/domains/user/integration/appleid/AppleIdIdentityIntegration')

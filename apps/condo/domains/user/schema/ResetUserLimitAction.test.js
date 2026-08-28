@@ -3,13 +3,13 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { ApolloRateLimitingPlugin } = require('@open-condo/keystone/apolloServerPlugins')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError } = require('@open-condo/keystone/test.utils')
+const { ApolloRateLimitingPlugin } = require('@parapet/keystone/apolloServerPlugins')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { makeLoggedInAdminClient, makeClient, expectToThrowGQLError } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAccessDeniedErrorToObj, expectToThrowAccessDeniedErrorToObjects,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { USER_TYPES } = require('@condo/domains/user/constants/common')
 const {

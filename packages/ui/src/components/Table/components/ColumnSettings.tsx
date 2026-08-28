@@ -16,8 +16,8 @@ import {
 import { RowData, Table } from '@tanstack/react-table'
 import React, { useCallback, useRef } from 'react'
 
-import { ColumnSettingsItem } from '@open-condo/ui/src/components/Table/components/ColumnSettingsItem'
-import type { ColumnDefWithId } from '@open-condo/ui/src/components/Table/types'
+import { ColumnSettingsItem } from '@parapet/ui/src/components/Table/components/ColumnSettingsItem'
+import type { ColumnDefWithId } from '@parapet/ui/src/components/Table/types'
 
 interface ColumnSettingsProps<TData extends RowData = RowData> {
     columns: ColumnDefWithId<TData>[]

@@ -7,16 +7,16 @@ const path = require('path')
 const dayjs = require('dayjs')
 const { pick } = require('lodash')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 const { makeLoggedInAdminClient, makeClient, UUID_RE,  expectToThrowGQLError, catchErrorFrom,
     expectToThrowValidationFailureError, waitFor, expectValuesOfCommonFields,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObj, expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
     getUploadingFile,
-} = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+} = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const {
     _1C_CLIENT_BANK_EXCHANGE,

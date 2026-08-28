@@ -2,7 +2,7 @@ const http2 = require('http2')
 
 const { isEmpty, get } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { getCurrTimeStamp } = require('@condo/domains/common/utils/date')
 

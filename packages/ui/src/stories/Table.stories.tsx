@@ -1,7 +1,7 @@
 import { Meta, StoryObj } from '@storybook/react-webpack5'
 import React, { useRef } from 'react'
 
-import { Select, Table, Input, renderTextWithTooltip } from '@open-condo/ui/src'
+import { Select, Table, Input, renderTextWithTooltip } from '@parapet/ui/src'
 import type {
     TableProps,
     TableColumn,
@@ -11,7 +11,7 @@ import type {
     DefaultColumn,
     RowSelectionOptions,
     TableRef,
-} from '@open-condo/ui/src'
+} from '@parapet/ui/src'
 
 export default {
     parameters: {

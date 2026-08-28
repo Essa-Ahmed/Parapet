@@ -14,7 +14,7 @@ import uniqBy from 'lodash/uniqBy'
 import React from 'react'
 import { IntlShape } from 'react-intl/src/types'
 
-import { Tag, Typography } from '@open-condo/ui'
+import { Tag, Typography } from '@parapet/ui'
 
 import { getDateRender, getTableCellRenderer } from '@condo/domains/common/components/Table/Renders'
 import { getTimeLeftMessage, getTimeLeftMessageType } from '@condo/domains/common/utils/date.utils'

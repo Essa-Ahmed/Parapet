@@ -1,5 +1,5 @@
 {
-  "name": "@open-condo/webhooks",
+  "name": "@parapet/webhooks",
   "description": "Extension that allows you to connect webhooks to an existing keystone v5 application",
   "keywords": [
     "condo",
@@ -22,9 +22,9 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@open-condo/codegen": "workspace:^",
-    "@open-condo/config": "workspace:^",
-    "@open-condo/keystone": "workspace:^",
+    "@parapet/codegen": "workspace:^",
+    "@parapet/config": "workspace:^",
+    "@parapet/keystone": "workspace:^",
     "ajv": "catalog:",
     "dayjs": "catalog:",
     "graphql": "catalog:",

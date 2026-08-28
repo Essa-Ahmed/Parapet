@@ -7,7 +7,7 @@ const {
     makeLoggedInAdminClient,
     makeClient,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { EMAIL_CONFIRMATION_FLOWS } = require('@condo/domains/user/constants/confirmEmailAction')
 const {

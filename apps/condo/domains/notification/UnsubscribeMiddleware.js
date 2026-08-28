@@ -1,8 +1,8 @@
 const express = require('express')
 const { get, isNil } = require('lodash')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { EMAIL_TRANSPORT, SMS_TRANSPORT } = require('@condo/domains/notification/constants/constants')
 const {

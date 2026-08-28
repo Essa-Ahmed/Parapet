@@ -1,8 +1,8 @@
 import getConfig from 'next/config'
 
-import { ListHelper } from '@open-condo/apollo'
-import type { InitCacheConfig, ApolloHelperOptions } from '@open-condo/apollo'
-import { getTracingMiddleware } from '@open-condo/miniapp-utils'
+import { ListHelper } from '@parapet/apollo'
+import type { InitCacheConfig, ApolloHelperOptions } from '@parapet/apollo'
+import { getTracingMiddleware } from '@parapet/miniapp-utils'
 
 import { BILLING_RECEIPT_SERVICE_FIELD_NAME } from '@condo/domains/billing/constants/constants'
 

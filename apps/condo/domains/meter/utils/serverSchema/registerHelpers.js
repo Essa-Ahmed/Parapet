@@ -4,9 +4,9 @@ const isNil = require('lodash/isNil')
 const set = require('lodash/set')
 const uniq = require('lodash/uniq')
 
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { find } = require('@open-condo/keystone/schema')
-const { i18n } = require('@open-condo/locales/loader')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { find } = require('@parapet/keystone/schema')
+const { i18n } = require('@parapet/locales/loader')
 
 const { isDateStrValid: isDateStrValidUtils, tryToISO: tryToISOUtils } = require('@condo/domains/common/utils/import/date')
 const {

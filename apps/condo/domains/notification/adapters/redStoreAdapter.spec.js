@@ -1,7 +1,7 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const {
     PUSH_FAKE_TOKEN_SUCCESS,
@@ -19,8 +19,8 @@ const {
 const adapter = new RedStoreAdapter()
 const REDSTORE_TEST_PUSHTOKEN = conf[REDSTORE_CONFIG_TEST_PUSHTOKEN_ENV] || null
 
-jest.mock('@open-condo/config', () => {
-    const actual = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const actual = jest.requireActual('@parapet/config')
     return {
         ...actual,
         APPS_WITH_DISABLED_NOTIFICATIONS: '["condo.app.clients"]',
@@ -28,7 +28,7 @@ jest.mock('@open-condo/config', () => {
     }
 })
 
-jest.mock('@open-condo/keystone/fetch', () => {
+jest.mock('@parapet/keystone/fetch', () => {
     return {
         fetch: jest.fn().mockImplementation((url, options) => {
             const { body: rawBody, method, headers } = options

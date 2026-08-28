@@ -1,4 +1,4 @@
-const { EncryptionManager } = require('@open-condo/keystone/crypto')
+const { EncryptionManager } = require('@parapet/keystone/crypto')
 
 const encryptionManager = new EncryptionManager()
 

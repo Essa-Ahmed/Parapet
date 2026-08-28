@@ -52,7 +52,7 @@
 const { get, cloneDeep, floor, isEqual } = require('lodash')
 const LRUCache = require('lru-cache')
 
-const { getListAdapters } = require('@open-condo/keystone/databaseAdapters/utils')
+const { getListAdapters } = require('@parapet/keystone/databaseAdapters/utils')
 
 const { getExecutionContext } = require('./executionContext')
 const { getKVClient } = require('./kv')

@@ -3,8 +3,8 @@ const connectRedis = require('connect-redis')
 const dayjs = require('dayjs')
 const session = require('express-session')
 
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { setSession, destroySession } = require('@open-condo/keystone/session')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { setSession, destroySession } = require('@parapet/keystone/session')
 
 const RedisStore = connectRedis(session)
 

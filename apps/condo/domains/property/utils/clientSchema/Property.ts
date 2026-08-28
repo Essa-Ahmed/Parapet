@@ -12,7 +12,7 @@ import {
 import dayjs from 'dayjs'
 import get from 'lodash/get'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { Property as PropertyGQL } from '@condo/domains/property/gql'
 

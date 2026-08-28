@@ -4,7 +4,7 @@
 
 const index = require('@app/condo/index')
 
-const { setFakeClientMode, makeLoggedInAdminClient, makeLoggedInClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient, makeLoggedInClient } = require('@parapet/keystone/test.utils')
 
 const {
     NEWS_ITEM_COMMON_MESSAGE_TYPE,

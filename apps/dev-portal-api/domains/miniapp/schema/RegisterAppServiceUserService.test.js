@@ -5,12 +5,12 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeClient } = require('@open-condo/keystone/test.utils')
+const { makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SERVICE } = require('@app/condo/domains/user/constants/common')
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')

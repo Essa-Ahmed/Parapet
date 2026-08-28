@@ -5,8 +5,8 @@
 const get = require('lodash/get')
 const isNil = require('lodash/isNil')
 
-const { generateQueryWhereInput, generateQuerySortBy } = require('@open-condo/codegen/generate.gql')
-const { GQLCustomSchema, find } = require('@open-condo/keystone/schema')
+const { generateQueryWhereInput, generateQuerySortBy } = require('@parapet/codegen/generate.gql')
+const { GQLCustomSchema, find } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { ACQUIRING_INTEGRATION_ONLINE_PROCESSING_TYPE } = require('@condo/domains/acquiring/constants/integration')

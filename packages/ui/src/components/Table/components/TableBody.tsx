@@ -2,10 +2,10 @@ import { Table, flexRender, RowData } from '@tanstack/react-table'
 import React, { useCallback } from 'react'
 import { createPortal } from 'react-dom'
 
-import { Inbox } from '@open-condo/icons'
+import { Inbox } from '@parapet/icons'
 import type { 
     TableLabels, 
-} from '@open-condo/ui/src/components/Table/types'
+} from '@parapet/ui/src/components/Table/types'
 
 type TableBodyProps<TData extends RowData = RowData> = Readonly<{
     table: Table<TData>

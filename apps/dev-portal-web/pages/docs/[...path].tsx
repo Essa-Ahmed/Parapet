@@ -9,8 +9,8 @@ import { MDXRemote } from 'next-mdx-remote'
 import React, { useMemo } from 'react'
 import { useIntl } from 'react-intl'
 
-import { ChevronLeft, ChevronRight, Edit } from '@open-condo/icons'
-import { Typography, Card, Space } from '@open-condo/ui'
+import { ChevronLeft, ChevronRight, Edit } from '@parapet/icons'
+import { Typography, Card, Space } from '@parapet/ui'
 
 import { BaseLayout } from '@/domains/common/components/BaseLayout'
 import { CollapsibleMenu } from '@/domains/common/components/CollapsibleMenu'

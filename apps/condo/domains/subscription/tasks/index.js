@@ -1,4 +1,4 @@
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const {
     activateSubscriptionForInvoice,

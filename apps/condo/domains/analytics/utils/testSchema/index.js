@@ -5,7 +5,7 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { throwIfError } = require('@open-condo/codegen/generate.test.utils')
+const { throwIfError } = require('@parapet/codegen/generate.test.utils')
 
 const { GET_TICKET_WIDGET_REPORT_DATA, TICKET_ANALYTICS_REPORT_QUERY, EXPORT_TICKET_ANALYTICS_TO_EXCEL } = require('@condo/domains/analytics/gql')
 const { GET_OVERVIEW_DASHBOARD_MUTATION } = require('@condo/domains/analytics/gql')

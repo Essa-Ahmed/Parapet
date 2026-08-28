@@ -1,6 +1,6 @@
 const { pick } = require('lodash')
 
-const { getById } = require('@open-condo/keystone/schema')
+const { getById } = require('@parapet/keystone/schema')
 
 const { RESIDENT_ORGANIZATION_FIELDS } = require('@condo/domains/resident/gql')
 

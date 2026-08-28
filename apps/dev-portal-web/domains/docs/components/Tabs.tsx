@@ -1,8 +1,8 @@
 import get from 'lodash/get'
 import React, { useMemo } from 'react'
 
-import { Tabs as UITabs } from '@open-condo/ui'
-import type { TabItem } from '@open-condo/ui'
+import { Tabs as UITabs } from '@parapet/ui'
+import type { TabItem } from '@parapet/ui'
 
 type TabsProps = {
     labels?: Array<string>

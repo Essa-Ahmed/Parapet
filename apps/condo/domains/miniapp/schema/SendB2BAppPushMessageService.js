@@ -4,10 +4,10 @@
 const { get } = require('lodash')
 const pick = require('lodash/pick')
 
-const conf = require('@open-condo/config')
-const { GQLError, GQLErrorCode: { FORBIDDEN, BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getByCondition } = require('@open-condo/keystone/schema')
-const { isSafeUrl } = require('@open-condo/miniapp-utils/helpers/urls')
+const conf = require('@parapet/config')
+const { GQLError, GQLErrorCode: { FORBIDDEN, BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getByCondition } = require('@parapet/keystone/schema')
+const { isSafeUrl } = require('@parapet/miniapp-utils/helpers/urls')
 
 const { NOT_FOUND, WRONG_VALUE } = require('@condo/domains/common/constants/errors')
 const access = require('@condo/domains/miniapp/access/SendB2BAppPushMessageService')

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-import type { CondoBridge, CondoBridgeSubscriptionListener } from '@open-condo/bridge'
+import type { CondoBridge, CondoBridgeSubscriptionListener } from '@parapet/bridge'
 
 export type ActionHandler = (actionId: string) => void
 export type ActionHandlers = Partial<Record<string, ActionHandler>>

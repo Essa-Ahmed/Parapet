@@ -1,8 +1,8 @@
 const { isNil, get, isEmpty } = require('lodash')
 
-const FileAdapter = require('@open-condo/keystone/fileAdapter/fileAdapter')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
+const FileAdapter = require('@parapet/keystone/fileAdapter/fileAdapter')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { BILLING_RECEIPT_FILE_FOLDER_NAME } = require('@condo/domains/billing/constants/constants')
 const { BillingReceiptFile, BillingReceipt, BillingProperty } = require('@condo/domains/billing/utils/serverSchema')

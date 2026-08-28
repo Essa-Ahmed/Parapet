@@ -4,12 +4,12 @@
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeClient } = require('@open-condo/keystone/test.utils')
+const { makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToResult,
     expectToThrowAccessDeniedErrorToResult,
     catchErrorFrom,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     makeContextWithOrganizationAndIntegrationAsAdmin,

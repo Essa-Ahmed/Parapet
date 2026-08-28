@@ -9,7 +9,7 @@ const { makeLoggedInAdminClient,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowAuthenticationErrorToResult,
     expectToThrowGQLErrorToResult,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { STAFF } = require('@condo/domains/user/constants/common')
 const {

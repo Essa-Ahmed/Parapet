@@ -1,8 +1,8 @@
 import { Col, Image, Row } from 'antd'
 import React, { CSSProperties } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Button, Modal, Space, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Button, Modal, Space, Typography } from '@parapet/ui'
 
 import type { RowProps } from 'antd'
 

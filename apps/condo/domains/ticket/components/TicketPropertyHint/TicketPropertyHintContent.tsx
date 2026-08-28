@@ -2,8 +2,8 @@ import { Col, Row, RowProps } from 'antd'
 import classNames from 'classnames'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Markdown, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Markdown, Typography } from '@parapet/ui'
 
 import styles from './TicketPropertyHintContent.module.css'
 

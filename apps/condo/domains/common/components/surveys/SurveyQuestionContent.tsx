@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react'
 
-import { Checkbox, Input, Markdown, Radio, Space } from '@open-condo/ui'
+import { Checkbox, Input, Markdown, Radio, Space } from '@parapet/ui'
 
 import type { SurveyQuestion } from 'posthog-js'
 

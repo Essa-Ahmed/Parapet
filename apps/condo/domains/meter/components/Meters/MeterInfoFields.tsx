@@ -3,8 +3,8 @@ import dayjs, { Dayjs } from 'dayjs'
 import get from 'lodash/get'
 import React from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
-import { Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Typography } from '@parapet/ui'
 
 import { PageFieldRow } from '@condo/domains/common/components/PageFieldRow'
 

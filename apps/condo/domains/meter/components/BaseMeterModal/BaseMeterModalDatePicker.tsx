@@ -2,7 +2,7 @@ import { Col } from 'antd'
 import dayjs, { Dayjs } from 'dayjs'
 import React, { CSSProperties } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 
 import DatePicker from '@condo/domains/common/components/Pickers/DatePicker'

@@ -9,9 +9,9 @@ const {
     generateUpdateManyGQL,
     generateDeleteGQL,
     generateGqlQueries,
-} = require('@open-condo/codegen/generate.gql')
-const { GQLError, GQLErrorCode, GQLInternalErrorTypes } = require('@open-condo/keystone/errors')
-const { getById } = require('@open-condo/keystone/schema')
+} = require('@parapet/codegen/generate.gql')
+const { GQLError, GQLErrorCode, GQLInternalErrorTypes } = require('@parapet/keystone/errors')
+const { getById } = require('@parapet/keystone/schema')
 
 const isNotUndefined = (x) => typeof x !== 'undefined'
 const ALLOWED_OPTIONS = ['errorMapping', 'doesNotExistError', 'multipleObjectsError']

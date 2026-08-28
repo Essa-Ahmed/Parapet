@@ -1,7 +1,7 @@
 const pickBy = require('lodash/pickBy')
 const nodeFetch = require('node-fetch')
 
-const conf = require('@open-condo/config')
+const conf = require('@parapet/config')
 
 const { getExecutionContext } = require('./executionContext')
 const { getLogger } = require('./logging')

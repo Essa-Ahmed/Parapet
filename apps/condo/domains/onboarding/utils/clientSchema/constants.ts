@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-import { Building, ExternalLink, Meters, PlusCircle, Wallet } from '@open-condo/icons'
+import { Building, ExternalLink, Meters, PlusCircle, Wallet } from '@parapet/icons'
 
 import {
     CREATE_METER_STEP_TYPE,

@@ -1,8 +1,8 @@
 const dayjs = require('dayjs')
 
-const { getLogger } = require('@open-condo/keystone/logging')
-const { find, getSchemaCtx } = require('@open-condo/keystone/schema')
-const { createCronTask } = require('@open-condo/keystone/tasks')
+const { getLogger } = require('@parapet/keystone/logging')
+const { find, getSchemaCtx } = require('@parapet/keystone/schema')
+const { createCronTask } = require('@parapet/keystone/tasks')
 
 const {
     INVOICE_STATUS_PUBLISHED,

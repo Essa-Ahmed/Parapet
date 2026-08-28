@@ -3,8 +3,8 @@
  */
 const { faker } = require('@faker-js/faker')
 
-const { catchErrorFrom, expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj, expectToThrowAccessDeniedErrorToObjects } = require('@open-condo/keystone/test.utils')
-const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@open-condo/keystone/test.utils')
+const { catchErrorFrom, expectToThrowAuthenticationErrorToObjects, expectToThrowAccessDeniedErrorToObj, expectToThrowAuthenticationErrorToObj, expectToThrowAccessDeniedErrorToObjects } = require('@parapet/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient, UUID_RE, DATETIME_RE } = require('@parapet/keystone/test.utils')
 
 const { PHONE_WRONG_FORMAT_ERROR } = require('@condo/domains/common/constants/errors')
 const { Contact, createTestContact, updateTestContact, createTestContacts, updateTestContacts } = require('@condo/domains/contact/utils/testSchema')

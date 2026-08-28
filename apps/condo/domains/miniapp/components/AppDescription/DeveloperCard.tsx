@@ -2,8 +2,8 @@ import { Space } from 'antd'
 import React from 'react'
 
 
-import { useIntl } from '@open-condo/next/intl'
-import { Card, Typography } from '@open-condo/ui'
+import { useIntl } from '@parapet/next/intl'
+import { Card, Typography } from '@parapet/ui'
 
 import type { SpaceProps } from 'antd'
 

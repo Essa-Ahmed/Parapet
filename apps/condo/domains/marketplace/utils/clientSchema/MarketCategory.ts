@@ -9,7 +9,7 @@ import {
     QueryAllMarketCategoriesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MarketCategory as MarketCategoryGQL } from '@condo/domains/marketplace/gql'
 

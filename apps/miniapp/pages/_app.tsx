@@ -10,9 +10,9 @@ import getConfig from 'next/config'
 import Head from 'next/head'
 import React, { useContext, useEffect } from 'react'
 
-import { withApollo } from '@open-condo/next/apollo'
-import { withAuth } from '@open-condo/next/auth'
-import { LocaleContext, useIntl, withIntl } from '@open-condo/next/intl'
+import { withApollo } from '@parapet/next/apollo'
+import { withAuth } from '@parapet/next/auth'
+import { LocaleContext, useIntl, withIntl } from '@parapet/next/intl'
 
 import GlobalStyle from '@app/condo/domains/common/components/containers/GlobalStyle'
 import { AppFrameWrapper } from '@miniapp/domains/common/components/AppFrameWrapper'
@@ -21,7 +21,7 @@ import { useLaunchParams } from '@miniapp/domains/common/hooks/useLaunchParams'
 import { withOidcAuth } from '@miniapp/domains/common/utils/oidcAuth'
 
 import 'antd/dist/antd.less'
-import '@open-condo/ui/dist/styles.min.css'
+import '@parapet/ui/dist/styles.min.css'
 
 
 const emotionCache = createCache({ key: 'css', prepend: true })

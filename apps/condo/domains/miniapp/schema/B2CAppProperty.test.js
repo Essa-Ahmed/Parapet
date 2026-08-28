@@ -8,7 +8,7 @@ const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAccessDeniedErrorToObjects,
     setFeatureFlag,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { SUBSCRIPTIONS } = require('@condo/domains/common/constants/featureflags')
 const {

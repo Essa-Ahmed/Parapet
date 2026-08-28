@@ -1,6 +1,6 @@
 jest.resetModules()
-jest.mock('@open-condo/config', () => {
-    const conf = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const conf = jest.requireActual('@parapet/config')
 
     const getter = (_, name) => {
         if (name === 'PASSPORT_CONFIG') {
@@ -56,8 +56,8 @@ const { faker } = require('@faker-js/faker')
 const nock = require('nock')
 const request = require('supertest')
 
-const { HTTPStatusByGQLErrorCode } = require('@open-condo/keystone/errors')
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { HTTPStatusByGQLErrorCode } = require('@parapet/keystone/errors')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { RESIDENT, STAFF } = require('@condo/domains/user/constants/common')
 const {

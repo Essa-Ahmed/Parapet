@@ -2,8 +2,8 @@ import { Spin } from 'antd'
 import classNames from 'classnames'
 import React, { useMemo } from 'react'
 
-import { Paperclip, Trash } from '@open-condo/icons'
-import { Button, Typography } from '@open-condo/ui'
+import { Paperclip, Trash } from '@parapet/icons'
+import { Button, Typography } from '@parapet/ui'
 
 import styles from './AIChatDocument.module.css'
 

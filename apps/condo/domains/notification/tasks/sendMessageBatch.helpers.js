@@ -1,7 +1,7 @@
 const { get, isString, isEmpty } = require('lodash')
 
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { md5 } = require('@condo/domains/common/utils/crypto')
 const {

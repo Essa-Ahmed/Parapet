@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Space, Typography } from '@open-condo/ui'
+import { Space, Typography } from '@parapet/ui'
 
 export type PaymentsSummaryItem = {
     key: string

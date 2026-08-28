@@ -4,9 +4,9 @@
 
 const { faker } = require('@faker-js/faker')
 
-const conf = require('@open-condo/config')
-const { makeClient } = require('@open-condo/keystone/test.utils')
-const { i18n } = require('@open-condo/locales/loader')
+const conf = require('@parapet/config')
+const { makeClient } = require('@parapet/keystone/test.utils')
+const { i18n } = require('@parapet/locales/loader')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { EXPORT_PAYMENTS_TO_EXCEL } = require('@condo/domains/acquiring/gql')

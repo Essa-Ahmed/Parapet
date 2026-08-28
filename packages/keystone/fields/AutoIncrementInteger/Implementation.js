@@ -1,9 +1,9 @@
 const { Integer } = require('@open-keystone/fields')
 const get = require('lodash/get')
 
-const { castUuidParams } = require('@open-condo/keystone/databaseAdapters/utils')
-const { getKVClient } = require('@open-condo/keystone/kv')
-const { KVLocker } = require('@open-condo/keystone/locks')
+const { castUuidParams } = require('@parapet/keystone/databaseAdapters/utils')
+const { getKVClient } = require('@parapet/keystone/kv')
+const { KVLocker } = require('@parapet/keystone/locks')
 
 class AutoIncrementInteger extends Integer.implementation {
 

@@ -1,7 +1,7 @@
 import { PaymentsFileWhereInput } from '@app/condo/schema'
 import { useMemo } from 'react'
 
-import { useIntl } from '@open-condo/next/intl'
+import { useIntl } from '@parapet/next/intl'
 
 import { PAYMENTS_FILE_NEW_STATUS, PAYMENTS_FILE_DOWNLOADED_STATUS } from '@condo/domains/acquiring/constants/constants'
 import { searchAcquiringIntegration } from '@condo/domains/acquiring/utils/clientSchema/search'

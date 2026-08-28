@@ -21,12 +21,12 @@ API загрузки файлов использует специальные RE
 
 ### Загрузка файлов
 
-Используйте пакет `@open-condo/files` для загрузки файлов:
+Используйте пакет `@parapet/files` для загрузки файлов:
 
 <Tabs labels={['Пример TypeScript', 'Пример JavaScript', 'Пример cURL', 'Ответ']}>
 ```typescript
-import { upload, buildMeta } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { upload, buildMeta } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 import getConfig from 'next/config'
 
 const { publicRuntimeConfig: { fileClientId } } = getConfig()
@@ -52,8 +52,8 @@ async function uploadFile(file: File, userId: string, organizationId?: string) {
 ```
 
 ```javascript
-import { upload, buildMeta } from '@open-condo/files'
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { upload, buildMeta } from '@parapet/files'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 import getConfig from 'next/config'
 
 const { publicRuntimeConfig: { fileClientId } } = getConfig()
@@ -231,7 +231,7 @@ mutation CreateDocument($data: DocumentCreateInput!) {
 
 <Tabs labels={['Пример TypeScript']}>
 ```typescript
-import { upload, buildMeta } from '@open-condo/files'
+import { upload, buildMeta } from '@parapet/files'
 
 const uploadResult = await upload({
   files: [file],
@@ -261,7 +261,7 @@ const uploadResult = await upload({
 
 <Tabs labels={['Пример TypeScript', 'Пример cURL']}>
 ```typescript
-import { share } from '@open-condo/files'
+import { share } from '@parapet/files'
 
 const shareResult = await share({
   payload: {
@@ -303,7 +303,7 @@ curl -X POST "$SERVER/api/files/share" \
 
 <Tabs labels={['Пример TypeScript', 'Пример cURL']}>
 ```typescript
-import { attach } from '@open-condo/files'
+import { attach } from '@parapet/files'
 
 const attachResult = await attach({
   payload: {

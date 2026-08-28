@@ -1,7 +1,7 @@
 import { setCookie } from 'cookies-next'
 import React, { createContext, useContext, useLayoutEffect, useState } from 'react'
 
-import { ScreenMap, useBreakpoints } from '@open-condo/ui/dist/hooks'
+import { ScreenMap, useBreakpoints } from '@parapet/ui/dist/hooks'
 
 import { IS_SIDEBAR_COLLAPSED_COOKIE_NAME } from '@condo/domains/common/utils/next/ssr'
 

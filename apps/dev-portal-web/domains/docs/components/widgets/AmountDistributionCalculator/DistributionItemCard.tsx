@@ -2,8 +2,8 @@ import { Col, Row, RowProps } from 'antd'
 import React, { useEffect, useState } from 'react'
 import { useIntl } from 'react-intl'
 
-import type { DistributionItem } from '@open-condo/billing/utils/paymentSplitter'
-import { Input, Switch, Typography } from '@open-condo/ui'
+import type { DistributionItem } from '@parapet/billing/utils/paymentSplitter'
+import { Input, Switch, Typography } from '@parapet/ui'
 
 import styles from './distributionItemCard.module.css'
 

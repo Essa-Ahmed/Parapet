@@ -1,6 +1,6 @@
 // Mock the entire module before requiring anything
-jest.mock('@open-condo/keystone/fetch', () => {
-    const originalModule = jest.requireActual('@open-condo/keystone/fetch')
+jest.mock('@parapet/keystone/fetch', () => {
+    const originalModule = jest.requireActual('@parapet/keystone/fetch')
     const mockFetch = jest.fn()
     return {
         ...originalModule,
@@ -9,7 +9,7 @@ jest.mock('@open-condo/keystone/fetch', () => {
     }
 })
 
-const fetchModule = require('@open-condo/keystone/fetch')
+const fetchModule = require('@parapet/keystone/fetch')
 
 const { PullentiClient } = require('./PullentiClient')
 

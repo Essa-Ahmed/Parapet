@@ -15,7 +15,7 @@ const {
     expectToThrowAuthenticationErrorToObj,
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { BANK_SYNC_TASK_STATUS, BANK_INTEGRATION_IDS } = require('@condo/domains/banking/constants')
 const {

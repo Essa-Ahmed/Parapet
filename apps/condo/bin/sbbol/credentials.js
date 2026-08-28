@@ -28,7 +28,7 @@ const { GraphQLApp } = require('@open-keystone/app-graphql')
 const Ajv = require('ajv')
 const { values } = require('lodash')
 
-const { getRandomString } = require('@open-condo/keystone/test.utils')
+const { getRandomString } = require('@parapet/keystone/test.utils')
 
 const { changeClientSecret, getSbbolSecretStorage } = require('@condo/domains/organization/integrations/sbbol/utils')
 

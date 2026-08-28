@@ -9,9 +9,9 @@ import {
     OrganizationEmployeeRoleTicketVisibilityTypeType,
 } from '@app/condo/schema'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
 
 import { SPECIAL_CHAR_REGEXP } from '@condo/domains/common/constants/regexps'
 import { Columns, ObjectCreator, RowNormalizer, RowValidator } from '@condo/domains/common/utils/importer'

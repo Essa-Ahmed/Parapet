@@ -1,5 +1,5 @@
-const userAccess = require('@open-condo/keystone/access')
-const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@open-condo/keystone/plugins')
+const userAccess = require('@parapet/keystone/access')
+const { historical, versioned, uuided, tracked, softDeleted, dvAndSender } = require('@parapet/keystone/plugins')
 
 // NOTE: Static false will remove field from Create/Update inputs, but we need it in serverSchema,
 // so we're using false-resolving functions instead

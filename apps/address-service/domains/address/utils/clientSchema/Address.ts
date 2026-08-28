@@ -9,7 +9,7 @@ import {
     QueryAllAddressesArgs,
 } from '@app/address-service/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { Address as AddressGQL } from '@address-service/domains/address/gql'
 

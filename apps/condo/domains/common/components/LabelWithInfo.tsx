@@ -2,7 +2,7 @@ import { QuestionCircleOutlined } from '@ant-design/icons'
 import { Space } from 'antd'
 import React from 'react'
 
-import { Tooltip } from '@open-condo/ui'
+import { Tooltip } from '@parapet/ui'
 
 
 interface ILabelWithInfo {

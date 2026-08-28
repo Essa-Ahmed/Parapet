@@ -4,9 +4,9 @@ const https = require('https')
 const set = require('lodash/set')
 const { Strategy: CustomStrategy } = require('passport-custom')
 
-const  { GQLError } = require('@open-condo/keystone/errors')
-const { fetch } = require('@open-condo/keystone/fetch')
-const  { getByCondition, getSchemaCtx } = require('@open-condo/keystone/schema')
+const  { GQLError } = require('@parapet/keystone/errors')
+const { fetch } = require('@parapet/keystone/fetch')
+const  { getByCondition, getSchemaCtx } = require('@parapet/keystone/schema')
 
 const { ERRORS } = require('@condo/domains/user/integration/passport/errors')
 const {

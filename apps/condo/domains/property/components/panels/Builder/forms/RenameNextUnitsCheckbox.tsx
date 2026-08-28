@@ -1,8 +1,8 @@
 import React, { MutableRefObject, useCallback, useState } from 'react'
 
-import { QuestionCircle } from '@open-condo/icons'
-import { useIntl } from '@open-condo/next/intl'
-import { Checkbox, Space, Tooltip, Typography } from '@open-condo/ui'
+import { QuestionCircle } from '@parapet/icons'
+import { useIntl } from '@parapet/next/intl'
+import { Checkbox, Space, Tooltip, Typography } from '@parapet/ui'
 
 import { MapViewMode } from '../MapConstructor'
 

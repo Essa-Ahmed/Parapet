@@ -3,8 +3,8 @@ import { useRouter } from 'next/router'
 import React, { CSSProperties, useCallback, useEffect, useMemo, useState } from 'react'
 
 
-import { useApolloClient } from '@open-condo/next/apollo'
-import { useIntl } from '@open-condo/next/intl'
+import { useApolloClient } from '@parapet/next/apollo'
+import { useIntl } from '@parapet/next/intl'
 
 import Select from '@condo/domains/common/components/antd/Select'
 import { getFiltersModalPopupContainer } from '@condo/domains/common/utils/filters.utils'

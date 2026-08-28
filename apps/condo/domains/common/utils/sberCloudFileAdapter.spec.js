@@ -4,11 +4,11 @@
 const index = require('@app/condo/index')
 const ObsClient = require('esdk-obs-nodejs')
 
-const { obsRouterHandler } = require('@open-condo/keystone/fileAdapter/sberCloudFileAdapter')
+const { obsRouterHandler } = require('@parapet/keystone/fileAdapter/sberCloudFileAdapter')
 const {
     setFakeClientMode,
     makeLoggedInAdminClient,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     createTestBillingIntegrationOrganizationContext,

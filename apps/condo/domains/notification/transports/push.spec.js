@@ -1,8 +1,8 @@
 /**
  * @jest-environment node
  */
-jest.mock('@open-condo/config', () => {
-    const actual = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const actual = jest.requireActual('@parapet/config')
     const mockedValues = {
         TESTS_FAKE_WORKER_MODE: true,
         PUSH_ADAPTER_SETTINGS: JSON.stringify({
@@ -50,9 +50,9 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const conf = require('@open-condo/config')
-const { getSchemaCtx } = require('@open-condo/keystone/schema')
-const { setFakeClientMode, makeLoggedInAdminClient, waitFor } = require('@open-condo/keystone/test.utils')
+const conf = require('@parapet/config')
+const { getSchemaCtx } = require('@parapet/keystone/schema')
+const { setFakeClientMode, makeLoggedInAdminClient, waitFor } = require('@parapet/keystone/test.utils')
 
 const { DATE_FORMAT_Z } = require('@condo/domains/common/utils/date')
 const { AppleAdapter } = require('@condo/domains/notification/adapters/appleAdapter')
@@ -179,7 +179,7 @@ describe('push transport', () => {
             mockFirebaseAdapterModule(mockFirebaseAdapter)
             mockAppleAdapterModule(mockAppleAdapter)
 
-            jest.doMock('@open-condo/keystone/schema', () => {
+            jest.doMock('@parapet/keystone/schema', () => {
                 return {
                     find: async (schemaName, where) => getSchemaCtx(schemaName).list.adapter.find(where),
                 }
@@ -190,7 +190,7 @@ describe('push transport', () => {
         afterEach(() => {
             unmockFirebaseAdapterModule()
             unmockAppleAdapterModule
-            jest.unmock('@open-condo/keystone/schema')
+            jest.unmock('@parapet/keystone/schema')
         })
 
         test('sends push only to one token when RemoteClient has multiple isPush tokens (restricted by transportPriorityByAppId)', async () => {
@@ -1918,7 +1918,7 @@ describe('push transport', () => {
             jest.doMock(`@condo/domains/notification/adapters/${fileName}`, () => ({
                 [adapterType.name]: jest.fn(() => mock),
             }))
-            jest.doMock('@open-condo/keystone/schema', () => {
+            jest.doMock('@parapet/keystone/schema', () => {
                 return {
                     find: async (schemaName, where) => getSchemaCtx(schemaName).list.adapter.find(where),
                     getSchemaCtx: (schemaName) => getSchemaCtx(schemaName),
@@ -1971,7 +1971,7 @@ describe('push transport', () => {
         ]
 
         afterAll(() => {
-            jest.unmock('@open-condo/keystone/schema')
+            jest.unmock('@parapet/keystone/schema')
             for (const { adapter, adapterFileName } of TEST_CASES) {
                 const fileName = getAdapterFileName({ adapterType: adapter, adapterFileName })
                 jest.unmock(`@condo/domains/notification/adapters/${fileName}`)

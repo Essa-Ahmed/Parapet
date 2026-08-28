@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 
-import { Download } from '@open-condo/icons'
-import { Space, Typography, Tour } from '@open-condo/ui'
+import { Download } from '@parapet/icons'
+import { Space, Typography, Tour } from '@parapet/ui'
 
 import { LastTestingPosReceiptData } from '@condo/domains/acquiring/hooks/usePosIntegrationLastTestingPosReceipt'
 

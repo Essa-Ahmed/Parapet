@@ -11,7 +11,7 @@ const {
     expectToThrowUniqueConstraintViolationError, expectToThrowAccessDeniedErrorToCount,
     expectToThrowAccessDeniedErrorToResult,
     expectToThrowGQLError, expectToThrowGraphQLRequestError, expectToThrowInternalError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { makePayer, createTestPayment, Payment } = require('@condo/domains/acquiring/utils/testSchema')

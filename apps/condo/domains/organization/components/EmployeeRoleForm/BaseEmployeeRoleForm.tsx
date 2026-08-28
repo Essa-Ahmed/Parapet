@@ -18,8 +18,8 @@ import { useRouter } from 'next/router'
 import React, { useCallback, useMemo } from 'react'
 import { Options as ScrollOptions } from 'scroll-into-view-if-needed'
 
-import { IGenerateHooksResult } from '@open-condo/codegen/generate.hooks'
-import { useIntl } from '@open-condo/next/intl'
+import { IGenerateHooksResult } from '@parapet/codegen/generate.hooks'
+import { useIntl } from '@parapet/next/intl'
 import {
     ActionBar,
     Button,
@@ -27,7 +27,7 @@ import {
     RadioGroup,
     Space, Tooltip,
     Typography,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import Input from '@condo/domains/common/components/antd/Input'
 import { FormWithAction } from '@condo/domains/common/components/containers/FormList'

@@ -1,7 +1,7 @@
 import React, { useCallback, useRef, useState } from 'react'
 
-import { Copy, Check } from '@open-condo/icons'
-import { colors } from '@open-condo/ui/src/colors'
+import { Copy, Check } from '@parapet/icons'
+import { colors } from '@parapet/ui/src/colors'
 
 import { Tag } from '../Tag'
 

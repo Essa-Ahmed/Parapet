@@ -1,6 +1,6 @@
 const get = require('lodash/get')
 
-const { throwAuthenticationError } = require('@open-condo/keystone/apolloErrorFormatter')
+const { throwAuthenticationError } = require('@parapet/keystone/apolloErrorFormatter')
 
 async function canSendB2CAppPushMessage ({ args: { data }, authentication: { item: user } }) {
     if (!user) return throwAuthenticationError()

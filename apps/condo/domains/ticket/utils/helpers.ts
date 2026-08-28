@@ -16,7 +16,7 @@ import relativeTime from 'dayjs/plugin/relativeTime'
 import get from 'lodash/get'
 import isNull from 'lodash/isNull'
 
-import { getClientSideSenderInfo } from '@open-condo/miniapp-utils/helpers/sender'
+import { getClientSideSenderInfo } from '@parapet/miniapp-utils/helpers/sender'
 
 import { LOCALES } from '@condo/domains/common/constants/locale'
 import { CLOSED_STATUS_TYPE, CANCELED_STATUS_TYPE, DEFERRED_STATUS_TYPE, COMPLETED_STATUS_TYPE } from '@condo/domains/ticket/constants'

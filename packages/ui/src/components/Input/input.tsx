@@ -5,7 +5,7 @@ import {
 import classNames from 'classnames'
 import React, { InputHTMLAttributes, useMemo } from 'react'
 
-import { Close } from '@open-condo/icons'
+import { Close } from '@parapet/icons'
 
 import type { InputRef } from 'antd/lib/input'
 

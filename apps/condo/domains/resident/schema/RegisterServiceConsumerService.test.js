@@ -5,12 +5,12 @@
 const { faker } = require('@faker-js/faker')
 const express = require('express')
 
-const { initTestExpressApp, getTestExpressApp } = require('@open-condo/keystone/test.utils')
+const { initTestExpressApp, getTestExpressApp } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
     expectToThrowGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { CONTEXT_FINISHED_STATUS: BILLING_CONTEXT_FINISHED_STATUS, CONTEXT_IN_PROGRESS_STATUS: BILLING_CONTEXT_IN_PROGRESS_STATUS } = require('@condo/domains/billing/constants/constants')
 const {

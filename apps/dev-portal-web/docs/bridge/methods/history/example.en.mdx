@@ -11,7 +11,7 @@ Create `hooks/useMiniappRouter.ts`. The hook wraps `push` and `replace` from `ne
 ```typescript
 import { useCallback } from 'react'
 
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 import { useRouter } from 'next/router'
 
 export function useMiniappRouter () {
@@ -44,7 +44,7 @@ In `_app.tsx`, subscribe to `CondoWebAppHistoryPopStateEvent`. When Condo fires 
 ```typescript jsx
 import React, { useEffect } from 'react'
 
-import bridge from '@open-condo/bridge'
+import bridge from '@parapet/bridge'
 import { useRouter } from 'next/router'
 import type { AppProps } from 'next/app'
 

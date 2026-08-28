@@ -25,8 +25,8 @@ import {
     InitializeApollo,
     UseApollo,
     ApolloHelperOptions,
-} from '@open-condo/apollo'
-import { isSSR, prepareSSRContext } from '@open-condo/miniapp-utils'
+} from '@parapet/apollo'
+import { isSSR, prepareSSRContext } from '@parapet/miniapp-utils'
 
 import {
     _useEmitterMutation,

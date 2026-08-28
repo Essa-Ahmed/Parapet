@@ -1,4 +1,4 @@
-const { getByCondition } = require('@open-condo/keystone/schema')
+const { getByCondition } = require('@parapet/keystone/schema')
 
 const { Address } = require('@address-service/domains/address/utils/serverSchema')
 const { PULLENTI_PROVIDER } = require('@address-service/domains/common/constants/providers')

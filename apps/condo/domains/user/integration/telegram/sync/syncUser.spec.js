@@ -1,7 +1,7 @@
 const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 
-const { setFakeClientMode, makeLoggedInAdminClient } = require('@open-condo/keystone/test.utils')
+const { setFakeClientMode, makeLoggedInAdminClient } = require('@parapet/keystone/test.utils')
 
 const { RESIDENT, STAFF } = require('@condo/domains/user/constants/common')
 const { TELEGRAM_IDP_TYPE } = require('@condo/domains/user/constants/identityProviders')

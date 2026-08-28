@@ -7,14 +7,14 @@ const { faker } = require('@faker-js/faker')
 const {
     catchErrorFrom,
     expectToThrowValidationFailureError,
-} = require('@open-condo/keystone/test.utils')
-const { getRandomString } = require('@open-condo/keystone/test.utils')
-const { makeLoggedInAdminClient, makeClient } = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
+const { getRandomString } = require('@parapet/keystone/test.utils')
+const { makeLoggedInAdminClient, makeClient } = require('@parapet/keystone/test.utils')
 const {
     expectToThrowAuthenticationErrorToObjects,
     expectToThrowAccessDeniedErrorToObj,
     expectToThrowAuthenticationErrorToObj,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const {
     BILLING_INTEGRATION_WRONG_GROUP_FORMAT_ERROR,

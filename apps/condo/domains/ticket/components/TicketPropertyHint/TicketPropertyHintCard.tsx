@@ -3,10 +3,10 @@ import styled from '@emotion/styled'
 import { Col, ColProps, Typography } from 'antd'
 import React, { useMemo } from 'react'
 
-import { useCachePersistor } from '@open-condo/apollo'
-import { useIntl } from '@open-condo/next/intl'
-import { Alert } from '@open-condo/ui'
-import { colors } from '@open-condo/ui/colors'
+import { useCachePersistor } from '@parapet/apollo'
+import { useIntl } from '@parapet/next/intl'
+import { Alert } from '@parapet/ui'
+import { colors } from '@parapet/ui/colors'
 
 import { TicketPropertyHintContent } from './TicketPropertyHintContent'
 

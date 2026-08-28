@@ -9,7 +9,7 @@ import {
     QueryAllMarketItemFilesArgs,
 } from '@app/condo/schema'
 
-import { generateReactHooks } from '@open-condo/codegen/generate.hooks'
+import { generateReactHooks } from '@parapet/codegen/generate.hooks'
 
 import { MarketItemFile as MarketItemFileGQL } from '@condo/domains/marketplace/gql'
 

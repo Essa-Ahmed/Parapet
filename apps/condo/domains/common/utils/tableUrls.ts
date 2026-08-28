@@ -7,7 +7,7 @@ import type {
     FullTableState,
     RowSelectionState,
     SortState,
-} from '@open-condo/ui'
+} from '@parapet/ui'
 
 import type { NextRouter } from 'next/router'
 

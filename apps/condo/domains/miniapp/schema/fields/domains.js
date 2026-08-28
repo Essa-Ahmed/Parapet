@@ -1,8 +1,8 @@
 const { z } = require('zod')
 
-const conf = require('@open-condo/config')
-const { getByCondition } = require('@open-condo/keystone/schema')
-const { replaceDomainPrefix } = require('@open-condo/miniapp-utils/helpers/urls')
+const conf = require('@parapet/config')
+const { getByCondition } = require('@parapet/keystone/schema')
+const { replaceDomainPrefix } = require('@parapet/miniapp-utils/helpers/urls')
 
 const { getGQLErrorValidator } = require('@condo/domains/common/schema/json.utils')
 

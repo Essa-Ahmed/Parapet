@@ -4,7 +4,7 @@
 
 const dayjs = require('dayjs')
 
-const { GQLCustomSchema } = require('@open-condo/keystone/schema')
+const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/miniapp/constants')
 const { productionClient, developmentClient } = require('@dev-portal-api/domains/common/utils/serverClients')

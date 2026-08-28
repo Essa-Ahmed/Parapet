@@ -3,8 +3,8 @@ import dayjs from 'dayjs'
 import getConfig from 'next/config'
 import { useMemo, useCallback } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useOrganization } from '@open-condo/next/organization'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useOrganization } from '@parapet/next/organization'
 
 import { SUBSCRIPTIONS } from '@condo/domains/common/constants/featureflags'
 import { SUBSCRIPTION_PAYMENT_BUFFER_DAYS } from '@condo/domains/subscription/constants'

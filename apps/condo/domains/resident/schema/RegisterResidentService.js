@@ -5,10 +5,10 @@ const { get } = require('lodash')
 
 const {
     createInstance: createAddressServiceClientInstance,
-} = require('@open-condo/clients/address-service-client')
-const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
-const { getLogger } = require('@open-condo/keystone/logging')
-const { getById, GQLCustomSchema } = require('@open-condo/keystone/schema')
+} = require('@parapet/clients/address-service-client')
+const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
+const { getLogger } = require('@parapet/keystone/logging')
+const { getById, GQLCustomSchema } = require('@parapet/keystone/schema')
 
 const { CONTEXT_FINISHED_STATUS } = require('@condo/domains/acquiring/constants/context')
 const { BillingAccount } = require('@condo/domains/billing/utils/serverSchema')

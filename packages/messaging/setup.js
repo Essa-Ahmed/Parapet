@@ -1,5 +1,5 @@
-const conf = require('@open-condo/config')
-const { getLogger } = require('@open-condo/keystone/logging')
+const conf = require('@parapet/config')
+const { getLogger } = require('@parapet/keystone/logging')
 
 const { NatsAdapter } = require('./adapters/nats')
 const { initializePublisher } = require('./core/Publisher')
@@ -13,7 +13,7 @@ let adapter = null
 
 /**
  * Initialize the messaging subsystem: adapter, auth service, publisher, relay.
- * Reads configuration from MESSAGING_CONFIG JSON env var via @open-condo/config.
+ * Reads configuration from MESSAGING_CONFIG JSON env var via @parapet/config.
  *
  * @returns {Promise<void>}
  */

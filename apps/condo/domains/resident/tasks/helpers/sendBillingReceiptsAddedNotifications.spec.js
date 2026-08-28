@@ -6,7 +6,7 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { makeLoggedInAdminClient, setFakeClientMode, setFeatureFlag } = require('@open-condo/keystone/test.utils')
+const { makeLoggedInAdminClient, setFakeClientMode, setFeatureFlag } = require('@parapet/keystone/test.utils')
 
 const { registerBillingReceiptsByTestClient } = require('@condo/domains/billing/utils/testSchema')
 const { updateTestBillingIntegration } = require('@condo/domains/billing/utils/testSchema')

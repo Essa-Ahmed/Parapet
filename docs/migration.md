@@ -41,7 +41,7 @@ This will be done for a number of reasons:
 ### Breaking changes
 
 
-- #### `@open-condo/keystone/redis` is renamed to `@open-condo/keystone/kv`
+- #### `@parapet/keystone/redis` is renamed to `@parapet/keystone/kv`
 
 This is done to move away from being tied to Redis as kv storage. 
 Note that we will continue to use [`ioredis`](https://github.com/redis/ioredis), which still has an MIT license, 
@@ -62,14 +62,14 @@ Prefixes will be automatically generated according to the following principle:
 You don't need to change anything in the code of the application itself, IORedis will do everything for you:
 ```typescript
 // Somewhere in apps/condo/**
-const { getKVClient } = require('@open-condo/keystone/kv') 
+const { getKVClient } = require('@parapet/keystone/kv') 
 const kv = getKVClient()
 await kv.set('key:subkey', 'value1') // will be stored as “condo:key:subkey” in db
 const value = await kv.get('key:subkey') // value1
 ```
 ```typescript
 // Somewhere in apps/miniapp/**
-const { getKVClient } = require('@open-condo/keystone/kv')
+const { getKVClient } = require('@parapet/keystone/kv')
 const kv = getKVClient()
 await kv.set('key:subkey', 'value2') // will be stored as “miniapp:key:subkey” in db
 const value = await kv.get('key:subkey') // value2
@@ -84,17 +84,17 @@ We have prepared some guards in migrations and at application startup that will 
 
 Below we have prepared few options for you to migrate existing environments.
 
-### Installing [`@open-condo/migrator`](../packages/migrator/README.md)
+### Installing [`@parapet/migrator`](../packages/migrator/README.md)
 
 We've prepared a dedicated package, which can perform various migrations for you 
-and published it to [npm](https://www.npmjs.com/package/@open-condo/migrator), so you can download it from there or
+and published it to [npm](https://www.npmjs.com/package/@parapet/migrator), so you can download it from there or
 build it from sources locally in [condo monorepo](https://github.com/open-condo-software/condo).
 
 #### Using migrator from npm
 
 To use prebuild and published migrator run the following command:
 ```bash
-npm i -g @open-condo/migrator
+npm i -g @parapet/migrator
 ```
 
 #### Using local migrator
@@ -107,24 +107,24 @@ yarn
 ```
 2. Build migrator using:
 ```bash
-yarn workspace @open-condo/migrator build
+yarn workspace @parapet/migrator build
 ```
 3. Run `yarn` again to transfer built migrator package to your monorepo node_modules folder:
 ```bash
 yarn
 ```
 
-### Local migration using [`@open-condo/migrator`](../packages/migrator/README.md)
+### Local migration using [`@parapet/migrator`](../packages/migrator/README.md)
 
 To migrate monorepo locally, do the following:
 1. Stop all running applications and workers to prevent writing to KV storage.
 2. From monorepo root run the following command and follow the CLI instructions:
 ```bash
-npx @open-condo/migrator add-apps-kv-prefixes
+npx @parapet/migrator add-apps-kv-prefixes
 ```
 3. Start apps as usual using `migrate` and `dev` / `start` / `worker` scripts.
 
-### Remote migration with downtime using [`@open-condo/migrator`](../packages/migrator/README.md)
+### Remote migration with downtime using [`@parapet/migrator`](../packages/migrator/README.md)
 
 This approach will work for you if you can afford a few minutes of downtime and don't want to bother with replication.
 
@@ -140,13 +140,13 @@ This approach is very similar to the local approach described above except for a
     2. Run migrator for specific app using the command below and follow the CLI instructions, 
      where `<app-name>` is name of the app you're currently migrating (`condo`, `address-service`, etc.):
     ```bash
-    npx @open-condo/migrator add-apps-kv-prefixes -f <app-name>   
+    npx @parapet/migrator add-apps-kv-prefixes -f <app-name>   
     ``` 
    3. Redeploy 3.x application (run `migrate` + `start` scripts as you usually do)
 
 As you can see, this approach allows you to stop only 1 application at time, while keep others running.
 
-> Make sure to check [`@open-condo/migrator` docs](../packages/migrator/README.md) to see all available running options.
+> Make sure to check [`@parapet/migrator` docs](../packages/migrator/README.md) to see all available running options.
 
 ### Minimal downtime migration (advanced option)
 

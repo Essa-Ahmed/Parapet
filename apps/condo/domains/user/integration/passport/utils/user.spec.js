@@ -1,5 +1,5 @@
-jest.mock('@open-condo/config', () => {
-    const conf = jest.requireActual('@open-condo/config')
+jest.mock('@parapet/config', () => {
+    const conf = jest.requireActual('@parapet/config')
 
     const getter = (_, name) => {
         if (name === 'PASSPORT_CONFIG') {
@@ -24,12 +24,12 @@ const index = require('@app/condo/index')
 const { faker } = require('@faker-js/faker')
 const dayjs = require('dayjs')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { getById, getByCondition, getSchemaCtx } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { getById, getByCondition, getSchemaCtx } = require('@parapet/keystone/schema')
 const {
     setFakeClientMode,
     expectToThrowRawGQLError,
-} = require('@open-condo/keystone/test.utils')
+} = require('@parapet/keystone/test.utils')
 
 const { STAFF, RESIDENT, SERVICE } = require('@condo/domains/user/constants/common')
 const { User, UserRightsSet } = require('@condo/domains/user/utils/serverSchema')

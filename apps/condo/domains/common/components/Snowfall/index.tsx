@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react'
 
-import { useDeepCompareEffect } from '@open-condo/codegen/utils/useDeepCompareEffect'
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
+import { useDeepCompareEffect } from '@parapet/codegen/utils/useDeepCompareEffect'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
 
 import { useLayoutContext } from '@condo/domains/common/components/containers/BaseLayout'
 import { SNOWFLAKES_SETTINGS } from '@condo/domains/common/constants/featureflags'

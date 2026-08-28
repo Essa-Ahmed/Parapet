@@ -2,7 +2,7 @@ import { Form } from 'antd'
 import React from 'react'
 import { useIntl } from 'react-intl'
 
-import { Button, Checkbox } from '@open-condo/ui'
+import { Button, Checkbox } from '@parapet/ui'
 
 import styles from './PublishForm.module.css'
 

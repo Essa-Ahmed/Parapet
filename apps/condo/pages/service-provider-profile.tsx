@@ -2,8 +2,8 @@ import getConfig from 'next/config'
 import { useRouter } from 'next/router'
 import { useEffect } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
 
 import LoadingOrErrorPage from '@condo/domains/common/components/containers/LoadingOrErrorPage'
 import { SERVICE_PROVIDER_PROFILE, UI_BILLING_SPP_COMBINED_PAGE } from '@condo/domains/common/constants/featureflags'

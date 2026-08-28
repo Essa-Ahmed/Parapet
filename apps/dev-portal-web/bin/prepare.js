@@ -1,6 +1,6 @@
 const path = require('path')
 
-const { getAppServerUrl, updateAppEnvFile, registerAppProxy } = require('@open-condo/cli')
+const { getAppServerUrl, updateAppEnvFile, registerAppProxy } = require('@parapet/cli')
 
 const APP_NAME = path.basename(path.resolve(__dirname, '..')) 
 

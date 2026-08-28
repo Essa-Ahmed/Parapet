@@ -1,7 +1,7 @@
 import { useCallback, useRef, useState } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
 
 import { BIGGER_LIMIT_FOR_IMPORT } from '@condo/domains/common/constants/featureflags'
 import { DEFAULT_RECORDS_LIMIT_FOR_IMPORT } from '@condo/domains/common/constants/import'

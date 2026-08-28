@@ -13,16 +13,16 @@ import { NextPage } from 'next'
 import getConfig from 'next/config'
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react'
 
-import { isSSR } from '@open-condo/miniapp-utils'
-import { useEmbeddingContext } from '@open-condo/miniapp-utils/helpers/embeddingContext'
+import { isSSR } from '@parapet/miniapp-utils'
+import { useEmbeddingContext } from '@parapet/miniapp-utils/helpers/embeddingContext'
 import {
     DEBUG_RERENDERS,
     DEBUG_RERENDERS_BY_WHY_DID_YOU_RENDER,
     getContextIndependentWrappedInitialProps,
     preventInfinityLoop,
-} from '@open-condo/next/_utils'
-import { useAuth } from '@open-condo/next/auth'
-import { useOrganization } from '@open-condo/next/organization'
+} from '@parapet/next/_utils'
+import { useAuth } from '@parapet/next/auth'
+import { useOrganization } from '@parapet/next/organization'
 
 
 const {

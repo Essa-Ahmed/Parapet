@@ -1,7 +1,7 @@
 const { isEmpty } = require('lodash')
 
-const { GQLError } = require('@open-condo/keystone/errors')
-const { GQLCustomSchema, getById, getByCondition } = require('@open-condo/keystone/schema')
+const { GQLError } = require('@parapet/keystone/errors')
+const { GQLCustomSchema, getById, getByCondition } = require('@parapet/keystone/schema')
 
 const { normalizeEmail } = require('@condo/domains/common/utils/mail')
 const { normalizePhone } = require('@condo/domains/common/utils/phone')

@@ -1,10 +1,10 @@
 import { useGetAvailableServiceSubscriptionPlansQuery, GetAvailableServiceSubscriptionPlansQueryResult, useGetPublicB2BAppsByIdsQuery } from '@app/condo/gql'
 import React, { useState, useMemo, useCallback } from 'react'
 
-import { useFeatureFlags } from '@open-condo/featureflags/FeatureFlagsContext'
-import { useIntl } from '@open-condo/next/intl'
-import { useOrganization } from '@open-condo/next/organization'
-import { Space, Radio } from '@open-condo/ui'
+import { useFeatureFlags } from '@parapet/featureflags/FeatureFlagsContext'
+import { useIntl } from '@parapet/next/intl'
+import { useOrganization } from '@parapet/next/organization'
+import { Space, Radio } from '@parapet/ui'
 
 import { Loader } from '@condo/domains/common/components/Loader'
 import { UI_HIDE_PAID_FEATURES } from '@condo/domains/common/constants/featureflags'
