@@ -1,6 +1,9 @@
 # PARAPET
 
-[Parapet](https://github.com/open-condo-software/condo) is an Open Source property management SaaS 
+> Parapet is a rebrand of the open-source [Condo](https://github.com/open-condo-software/condo) property-management
+> platform, with this repo's own AI-assistant feature, copy pass, and rebrand work layered on top.
+
+Parapet is an Open Source property management SaaS 
 that allows users to manage tickets, resident contacts, properties, 
 payment tracking, create invoices, and oversee a service marketplace, 
 all while offering an extension system for mini-apps, 
