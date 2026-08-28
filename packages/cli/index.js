@@ -242,13 +242,13 @@ async function getAppServerUrl (appName) {
 async function prepareCondoAppOidcConfig (appName, { redirectUrl, postLogoutRedirectUrl, useNativeApplicationType = true } = {}) {
     const clientSecret = getRandomString(20)
     const clientId = appName
-    const serverUrl = await getAppServerUrl('condo')
+    const serverUrl = await getAppServerUrl('parapet')
     const callbackUrl = redirectUrl
         ? Array.isArray(redirectUrl)
             ? `'${JSON.stringify(redirectUrl)}'`
             : `'${redirectUrl}'`
         : `'${await getAppServerUrl(appName)}/oidc/callback'`
-    let command = `yarn workspace @app/condo node ./bin/create-oidc-client.js ${appName} ${clientSecret} ${callbackUrl}`
+    let command = `yarn workspace @app/parapet node ./bin/create-oidc-client.js ${appName} ${clientSecret} ${callbackUrl}`
     if (postLogoutRedirectUrl) {
         command += ` ${postLogoutRedirectUrl}`
     }
@@ -269,7 +269,7 @@ async function prepareCondoAppB2BAppConfig (appName, b2bAppName, options = {}) {
     appUrl = withLaunchRoute ? (appUrl + '/launch') : appUrl
     const opts = JSON.stringify({ appUrl, displayPriority: 2 })
     const accessRight = JSON.stringify({ serviceUserEmail, serviceUserAccessRightSetData })
-    await safeExec(`yarn workspace @app/condo node ./bin/create-b2bapp.js ${b2bAppName} ${JSON.stringify(opts)} ${appName} ${JSON.stringify(accessRight)}`)
+    await safeExec(`yarn workspace @app/parapet node ./bin/create-b2bapp.js ${b2bAppName} ${JSON.stringify(opts)} ${appName} ${JSON.stringify(accessRight)}`)
     return { appUrl }
 }
 

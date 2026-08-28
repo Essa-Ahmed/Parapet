@@ -14,7 +14,7 @@ const ADMIN_UNREVOKE_ORG_PREFIX = '_MESSAGING.admin.unrevokeOrg'
 
 /**
  * Derives an app-specific prefix from the nearest package.json name.
- * @returns {string} e.g. 'condo' for @app/condo
+ * @returns {string} e.g. 'parapet' for @app/parapet
  */
 const getAppPrefix = () => {
     const toPath = urlOrPath => urlOrPath instanceof URL ? fileURLToPath(urlOrPath) : urlOrPath

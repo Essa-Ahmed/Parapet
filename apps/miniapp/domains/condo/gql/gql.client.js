@@ -1,7 +1,7 @@
 const { generateGqlQueries } = require('@parapet/codegen/generate.gql')
 
 
-const CONDO_PREFIX = 'condo'
+const CONDO_PREFIX = 'parapet'
 
 const COMMON_FIELDS = 'id dv sender { dv fingerprint } v deletedAt newId createdBy { id name } updatedBy { id name } createdAt updatedAt'
 

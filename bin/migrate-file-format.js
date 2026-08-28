@@ -108,7 +108,7 @@ function buildFileRecord (srcVal, ctx) {
                 fingerprint: meta?.sender?.fingerprint ?? 'migrator',
             },
             user: userId ? { id: userId } : { id: null },
-            fileClientId: meta?.fileClientId ?? 'condo',
+            fileClientId: meta?.fileClientId ?? 'parapet',
             modelNames: Array.isArray(meta?.modelNames) ? meta.modelNames : [ctx.source.table],
             sourceFileClientId: meta?.sourceFileClientId ?? null,
         },

@@ -20,8 +20,8 @@ function getRandomQueueName (): string {
 describe('Key prefixing utils', () => {
     describe('getAppKeyPrefix', () => {
         test('Must omit scope', () => {
-            expect(getAppKeyPrefix('@app/condo')).toEqual('condo')
-            expect(getAppKeyPrefix('@other-long-scope/condo')).toEqual('condo')
+            expect(getAppKeyPrefix('@app/parapet')).toEqual('parapet')
+            expect(getAppKeyPrefix('@other-long-scope/condo')).toEqual('parapet')
         })
         test('Must replace "-" with "_"', () => {
             expect(getAppKeyPrefix('@app/multiple-words-app')).toEqual('multiple_words_app')
@@ -29,13 +29,13 @@ describe('Key prefixing utils', () => {
         })
         test('Must cast result to lower case', () => {
             expect(getAppKeyPrefix('@app/Multiple-WORDS-app')).toEqual('multiple_words_app')
-            expect(getAppKeyPrefix('@aPP/CoNdO')).toEqual('condo')
+            expect(getAppKeyPrefix('@aPP/CoNdO')).toEqual('parapet')
         })
         describe('Real scenarios test', () => {
             const cases = [
                 ['@parapet/keystone', 'keystone'],
                 ['@app/address-service', 'address_service'],
-                ['@app/condo', 'condo'],
+                ['@app/parapet', 'parapet'],
                 ['@app/dev-portal-api', 'dev_portal_api'],
                 ['@app/employee-bot', 'employee_bot'],
                 ['@app/eps', 'eps'],

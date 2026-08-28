@@ -299,7 +299,7 @@ If you're migrating from a `Json` field to `ExternalContent`:
 Use the generic `backfillExternalContentField.js` script to migrate any JSON field to ExternalContent:
 
 ```bash
-yarn workspace @app/condo node bin/backfillExternalContentField.js \
+yarn workspace @app/parapet node bin/backfillExternalContentField.js \
   --schema billing.BillingReceipt \
   --field raw \
   [--filter '{"organization":"<uuid>"}'] \
@@ -318,7 +318,7 @@ yarn workspace @app/condo node bin/backfillExternalContentField.js \
 
 **Example with dry-run:**
 ```bash
-yarn workspace @app/condo node bin/backfillExternalContentField.js \
+yarn workspace @app/parapet node bin/backfillExternalContentField.js \
   --schema billing.BillingReceipt \
   --field raw \
   --dry-run

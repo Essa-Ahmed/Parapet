@@ -9,7 +9,7 @@ const { safeFormatError } = require('@parapet/keystone/apolloErrorFormatter')
 const { GQLError, GQLErrorCode: { BAD_USER_INPUT } } = require('@parapet/keystone/errors')
 const { GQLCustomSchema, getByCondition } = require('@parapet/keystone/schema')
 
-const { EMAIL_ALREADY_REGISTERED_ERROR } = require('@app/condo/domains/user/constants/errors')
+const { EMAIL_ALREADY_REGISTERED_ERROR } = require('@app/parapet/domains/user/constants/errors')
 const { REMOTE_SYSTEM } = require('@dev-portal-api/domains/common/constants/common')
 const { REGISTER_SERVICE_USER_MUTATION } = require('@dev-portal-api/domains/common/gql')
 const { productionClient, developmentClient } = require('@dev-portal-api/domains/common/utils/serverClients')

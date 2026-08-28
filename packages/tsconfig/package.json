@@ -2,7 +2,7 @@
   "name": "@parapet/tsconfig",
   "description": "A set of frequently used tsconfig.json for various typescript applications",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "tsconfig",
     "react",

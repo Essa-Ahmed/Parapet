@@ -162,29 +162,29 @@ jobs:
               - '.yarnrc.yml'
             accruals-gateway:
               - 'apps/accruals-gateway/**'
-              - 'apps/condo/domains/acquiring/**'
+              - 'apps/parapet/domains/acquiring/**'
             address-service:
               - 'apps/address-service/**'
               - 'packages/**'
             dev-portal-api:
               - 'apps/dev-portal-api/**'
-              - 'apps/condo/domains/miniapp/**'
-              - 'apps/condo/domains/user/**'
+              - 'apps/parapet/domains/miniapp/**'
+              - 'apps/parapet/domains/user/**'
               - 'packages/**'
             eps:
               - 'apps/eps'
-              - 'apps/condo/domains/acquiring/**'
-              - 'apps/condo/domains/billing/**'
+              - 'apps/parapet/domains/acquiring/**'
+              - 'apps/parapet/domains/billing/**'
               - 'packages/**'
             meter-importer:
               - 'apps/meter-importer/**'
               - 'packages/**'
             external-api:
               - 'apps/external-api/**'
-              - 'apps/condo/domains/organization/schema/**'
-              - 'apps/condo/domains/ticket/schema/**'
-              - 'apps/condo/domains/billing/schema/**'
-              - 'apps/condo/domains/acquiring/schema/**'
+              - 'apps/parapet/domains/organization/schema/**'
+              - 'apps/parapet/domains/ticket/schema/**'
+              - 'apps/parapet/domains/billing/schema/**'
+              - 'apps/parapet/domains/acquiring/schema/**'
             migrator:
               - 'packages/migrator/**'
             miniapp-utils:
@@ -197,23 +197,23 @@ jobs:
             pos-integration:
               - 'apps/pos-integration/**'
               - 'packages/**'
-              - 'apps/condo/domains/acquiring/**'
-              - 'apps/condo/domains/billing/**'
-              - 'apps/condo/domains/organization/**'
-              - 'apps/condo/domains/miniapp/**'
+              - 'apps/parapet/domains/acquiring/**'
+              - 'apps/parapet/domains/billing/**'
+              - 'apps/parapet/domains/organization/**'
+              - 'apps/parapet/domains/miniapp/**'
             rb:
               - 'apps/rb'
-              - 'apps/condo/domains/acquiring/**'
-              - 'apps/condo/domains/billing/**'
-              - 'apps/condo/domains/organization/**'
-              - 'apps/condo/domains/user/**'
+              - 'apps/parapet/domains/acquiring/**'
+              - 'apps/parapet/domains/billing/**'
+              - 'apps/parapet/domains/organization/**'
+              - 'apps/parapet/domains/user/**'
               - 'packages/**'
             registry-importer:
               - 'apps/registry-importer/**'
-              - 'apps/condo/domains/acquiring/**'
-              - 'apps/condo/domains/billing/**'
-              - 'apps/condo/domains/organization/**'
-              - 'apps/condo/domains/user/**'
+              - 'apps/parapet/domains/acquiring/**'
+              - 'apps/parapet/domains/billing/**'
+              - 'apps/parapet/domains/organization/**'
+              - 'apps/parapet/domains/user/**'
               - 'apps/rb'
               - 'packages/**'
             resident-app:
@@ -361,16 +361,16 @@ jobs:
           yarn --no-immutable
       - name: Build Parapet dependencies
         run: |
-          yarn workspace @app/condo build:deps
+          yarn workspace @app/parapet build:deps
       - name: Prepare local Parapet environment
         run: |
-          node bin/prepare.js -f condo
+          node bin/prepare.js -f parapet
       - name: Build Parapet itself
         run: |
-          yarn workspace @app/condo build
+          yarn workspace @app/parapet build
       - name: Start Parapet app
         run: |
-          yarn workspace @app/condo start & node bin/wait-apps-apis.js -f condo
+          yarn workspace @app/parapet start & node bin/wait-apps-apis.js -f parapet
 
 
   run-address-service-tests:
@@ -491,15 +491,15 @@ jobs:
           docker run -v ./test_logs:/app/test_logs --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo dev-portal-api
+          docker exec condo-container node bin/prepare.js -f parapet dev-portal-api
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/dev-portal-api makemigrations --check
       - name: Run apps and tests
         run: |
-          docker exec condo-container sh -c "yarn workspace @app/condo start" 2>&1 > ./test_logs/dev_portal_api.condo.dev.log &
+          docker exec condo-container sh -c "yarn workspace @app/parapet start" 2>&1 > ./test_logs/dev_portal_api.condo.dev.log &
           docker exec condo-container sh -c "yarn workspace @app/dev-portal-api start" 2>&1 > ./test_logs/dev_portal_api.dev-portal-api.dev.log &
-          docker exec condo-container sh -c "node bin/wait-apps-apis.js -f condo dev-portal-api"
+          docker exec condo-container sh -c "node bin/wait-apps-apis.js -f parapet dev-portal-api"
           docker exec \
           -e PROMETHEUS_RW_SERVER_URL=$PROMETHEUS_RW_SERVER_URL \
           -e PROMETHEUS_USER=$PROMETHEUS_USER \
@@ -557,7 +557,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo eps
+          docker exec condo-container node bin/prepare.js -f parapet eps
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/eps makemigrations --check
@@ -569,9 +569,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/eps start & \
-          node bin/wait-apps-apis.js -f condo eps) && \
+          node bin/wait-apps-apis.js -f parapet eps) && \
           yarn workspace @app/eps test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -609,7 +609,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo meter-importer
+          docker exec condo-container node bin/prepare.js -f parapet meter-importer
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/meter-importer makemigrations --check
@@ -621,9 +621,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/meter-importer start & \
-          node bin/wait-apps-apis.js -f condo meter-importer) && \
+          node bin/wait-apps-apis.js -f parapet meter-importer) && \
           yarn workspace @app/meter-importer test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -661,7 +661,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo pos-integration
+          docker exec condo-container node bin/prepare.js -f parapet pos-integration
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/pos-integration makemigrations --check
@@ -673,9 +673,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/pos-integration start & \
-          node bin/wait-apps-apis.js -f condo pos-integration) && \
+          node bin/wait-apps-apis.js -f parapet pos-integration) && \
           yarn workspace @app/pos-integration test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -713,7 +713,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo accruals-gateway
+          docker exec condo-container node bin/prepare.js -f parapet accruals-gateway
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/accruals-gateway makemigrations --check
@@ -725,9 +725,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/accruals-gateway start & \
-          node bin/wait-apps-apis.js -f condo accruals-gateway) && \
+          node bin/wait-apps-apis.js -f parapet accruals-gateway) && \
           yarn workspace @app/accruals-gateway test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -765,11 +765,11 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo external-api
+          docker exec condo-container node bin/prepare.js -f parapet external-api
       - name: Run apps and tests
         run: |
-          docker exec condo-container sh -c "yarn workspace @app/condo start" &
-          docker exec condo-container sh -c "node bin/wait-apps-apis.js -f condo"
+          docker exec condo-container sh -c "yarn workspace @app/parapet start" &
+          docker exec condo-container sh -c "node bin/wait-apps-apis.js -f parapet"
           docker exec condo-container sh -c "yarn workspace @app/external-api start" &
           docker exec \
           -e PROMETHEUS_RW_SERVER_URL=$PROMETHEUS_RW_SERVER_URL \
@@ -867,7 +867,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo rb
+          docker exec condo-container node bin/prepare.js -f parapet rb
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/rb makemigrations --check
@@ -879,9 +879,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/rb start & \
-          node bin/wait-apps-apis.js -f condo rb) && \
+          node bin/wait-apps-apis.js -f parapet rb) && \
           yarn workspace @app/rb test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -919,7 +919,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo registry-importer rb
+          docker exec condo-container node bin/prepare.js -f parapet registry-importer rb
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/registry-importer makemigrations --check
@@ -931,10 +931,10 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/rb start & \
           yarn workspace @app/registry-importer start & \
-          node bin/wait-apps-apis.js -f condo registry-importer rb) && \
+          node bin/wait-apps-apis.js -f parapet registry-importer rb) && \
           yarn workspace @app/registry-importer test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}
@@ -1000,7 +1000,7 @@ jobs:
           docker run --network="host" --name condo-container -dit ${{ env.DOCKER_IMAGE_FULL }} sh
       - name: Prepare apps
         run: |
-          docker exec condo-container node bin/prepare.js -f condo ecom-gateway
+          docker exec condo-container node bin/prepare.js -f parapet ecom-gateway
       - name: Check migrations state
         run: |
           docker exec condo-container yarn workspace @app/ecom-gateway makemigrations --check
@@ -1012,9 +1012,9 @@ jobs:
           -e PROMETHEUS_PASSWORD=$PROMETHEUS_PASSWORD \
           -e GH_REF_NAME=$GH_REF_NAME \
           condo-container sh -c "(\
-          yarn workspace @app/condo start & \
+          yarn workspace @app/parapet start & \
           yarn workspace @app/ecom-gateway start & \
-          node bin/wait-apps-apis.js -f condo ecom-gateway) && \
+          node bin/wait-apps-apis.js -f parapet ecom-gateway) && \
           yarn workspace @app/ecom-gateway test"
         env:
           PROMETHEUS_RW_SERVER_URL: ${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }}

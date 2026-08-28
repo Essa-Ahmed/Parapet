@@ -7,8 +7,8 @@ const { faker } = require('@faker-js/faker')
 const conf = require('@parapet/config')
 const path = require('path')
 const { generateGQLTestUtils, throwIfError } = require('@parapet/codegen/generate.test.utils')
-const { buildFakeAddressAndMeta } = require('@app/condo/domains/property/utils/testSchema/factories')
-const { registerNewServiceUserByTestClient } = require('@app/condo/domains/user/utils/testSchema')
+const { buildFakeAddressAndMeta } = require('@app/parapet/domains/property/utils/testSchema/factories')
+const { registerNewServiceUserByTestClient } = require('@app/parapet/domains/user/utils/testSchema')
 
 const {
     B2BApp: B2BAppGQL,
@@ -110,7 +110,7 @@ async function createCondoB2CApp (client) {
     const sender = { dv: 1, fingerprint: faker.random.alphaNumeric(8) }
     const logo = await getUploadingFile(FAKE_B2C_APP_LOGO_PATH, {
         user: {id: client?.user?.id},
-        fileClientId: 'condo',
+        fileClientId: 'parapet',
         modelNames: ['B2CApp'],
         dv: 1,
         sender,
@@ -152,7 +152,7 @@ async function createCondoB2CAppBuild (client, app, extraAttrs = {}) {
     const sender = { dv: 1, fingerprint: faker.random.alphaNumeric(8) }
     const data = await getUploadingFile(FAKE_BUILD_ASSET_PATH, {
         user: {id: client?.user?.id},
-        fileClientId: 'condo',
+        fileClientId: 'parapet',
         modelNames: ['B2CAppBuild'],
         dv: 1,
         sender,

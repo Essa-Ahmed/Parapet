@@ -2,7 +2,7 @@
   "name": "@parapet/bridge",
   "description": "A library that allows the client of your mini-application to communicate with the main user's client on different devices, using a common bridge API ",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "client",
     "bridge"

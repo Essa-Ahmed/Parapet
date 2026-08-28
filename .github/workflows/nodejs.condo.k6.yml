@@ -60,7 +60,7 @@ jobs:
           --package babel-loader \
           --package @babel/preset-typescript \
           --package typescript@5.8.3 \
-          webpack --config ./apps/condo/k6/webpack.config.js # NOTE: typescript is pinned to match .yarnrc.yml catalog; newer versions break Yarn's built-in TS patch
+          webpack --config ./apps/parapet/k6/webpack.config.js # NOTE: typescript is pinned to match .yarnrc.yml catalog; newer versions break Yarn's built-in TS patch
           
           export K6_BROWSER_HEADLESS=true
           export K6_PROMETHEUS_RW_SERVER_URL=${{ secrets.K6_PROMETHEUS_RW_SERVER_URL }} 
@@ -72,14 +72,14 @@ jobs:
           export AUTH_PASSWORD=${{ secrets.K6_AUTH_PASSWORD }}
           export ORGANIZATION_ID=${{ secrets.K6_ORGANIZATION_ID }}
           
-          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/condo/k6/dist/ticket.test.js
-          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/condo/k6/dist/payment.test.js
-          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/condo/k6/dist/registerBillingReceipt.test.js
+          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/parapet/k6/dist/ticket.test.js
+          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/parapet/k6/dist/payment.test.js
+          k6 -o experimental-prometheus-rw run --summary-trend-stats="avg,min,med,max,p(90),p(95),p(99)" apps/parapet/k6/dist/registerBillingReceipt.test.js
 
       - name: Upload screenshots
         uses: actions/upload-artifact@v4
         if: failure()
         with:
           name: screenshots
-          path: ./apps/condo/k6/screenshots
+          path: ./apps/parapet/k6/screenshots
           retention-days: 2

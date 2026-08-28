@@ -16,7 +16,7 @@ const main = async ([B2BAppName = '{{name}}']) => {
     // 4) add local admin user
     await prepareAppEnvLocalAdminUsers(appName)
     // 5) add condo url conf
-    const condoUrl = await getAppEnvValue('condo', 'SERVER_URL') || 'http://localhost:3000'
+    const condoUrl = await getAppEnvValue('parapet', 'SERVER_URL') || 'http://localhost:3000'
     await updateAppEnvFile(appName, 'CONDO_DOMAIN', condoUrl)
     console.log('Done')
 }

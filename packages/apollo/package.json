@@ -3,7 +3,7 @@
   "version": "0.0.0-development",
   "description": "A wrapper over @apollo/client that allows you to use persistent cache from local storage, configure TTL, invalidate cache, and use a single configuration for getServerSideProps, SSR, and CSR",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "miniapps",
     "cache",

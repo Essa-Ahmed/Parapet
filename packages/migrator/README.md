@@ -79,7 +79,7 @@ npx @parapet/migrator add-apps-kv-prefixes
 Or you can more precisely run it for single / multiple apps:
 
 ```bash
-npx @parapet/migrator add-apps-kv-prefixes -f condo address-service
+npx @parapet/migrator add-apps-kv-prefixes -f parapet address-service
 ```
 
 ### Running command on remote environments
@@ -90,7 +90,7 @@ since environment variables are passed from external tools and apps are deployed
 For this scenarios you can migrate single app at a time by running commands like this:
 
 ```bash
-REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add-apps-kv-prefixes -f condo
+REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add-apps-kv-prefixes -f parapet
 ```
 
 > NOTE: You can remove REDIS_URL=** part if environment variables are already set (from `export` or other external tool)
@@ -98,7 +98,7 @@ REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add
 You can also run migrator from specific app folder instead of using `--filter` arg:
 
 ```bash
-cd apps/condo
+cd apps/parapet
 npx @parapet/migrator add-apps-kv-prefixes
 ```
 

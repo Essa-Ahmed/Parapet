@@ -25,7 +25,7 @@ program
         '"bull:queue_name:something" -> "{example_keystone:bull:queue_name}:something"',
         '',
         'Example #1 (remote server migration):',
-        'REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add-apps-kv-prefixes -f condo',
+        'REDIS_URL=redis://remote_user:*******@127.0.0.1:6379/6 npx @parapet/migrator add-apps-kv-prefixes -f parapet',
         '',
         'Example #2 (local monorepo migration):',
         'npx @parapet/migrator add-apps-kv-prefixes',

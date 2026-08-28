@@ -12,7 +12,7 @@ Contributions are always welcome. Please follow the next recommendations:
 Unit test files should be named `[filename].test.js`. We use Jest for testing.
 
 To start tests locally:
-1. go to `apps/condo`
+1. go to `apps/parapet`
 2. run `yarn dev` in separated terminal
 3. run `yarn worker` in separated terminal
 4. run `yarn test`

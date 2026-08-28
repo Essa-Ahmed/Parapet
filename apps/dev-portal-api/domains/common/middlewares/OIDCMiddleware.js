@@ -69,7 +69,7 @@ function makeOIDCMiddleware () {
                 list: keystone.lists['User'],
                 meta: {
                     source: 'oidc',
-                    provider: 'condo',
+                    provider: 'parapet',
                     clientID: oidcConfig.clientId,
                 },
             })

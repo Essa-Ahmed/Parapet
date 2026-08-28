@@ -61,7 +61,7 @@ Prefixes will be automatically generated according to the following principle:
 
 You don't need to change anything in the code of the application itself, IORedis will do everything for you:
 ```typescript
-// Somewhere in apps/condo/**
+// Somewhere in apps/parapet/**
 const { getKVClient } = require('@parapet/keystone/kv') 
 const kv = getKVClient()
 await kv.set('key:subkey', 'value1') // will be stored as “condo:key:subkey” in db
@@ -353,7 +353,7 @@ Do not start application code that expects `AddressHeuristic` and `Address.possi
 ```bash
 git pull origin main
 yarn install
-yarn workspace @app/condo build:deps
+yarn workspace @app/parapet build:deps
 ```
 
 ##### 2. Run database migration
@@ -435,5 +435,5 @@ deploying 5.0.0.
 Run the migration script from monorepo root:
 
 ```bash
-yarn workspace @app/condo node bin/migrate-news-templates-placeholders
+yarn workspace @app/parapet node bin/migrate-news-templates-placeholders
 ```

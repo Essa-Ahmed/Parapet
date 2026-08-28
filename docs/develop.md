@@ -7,7 +7,7 @@ This page would be helpful if you want to change something in Parapet. It contai
 
 To launch Parapet, or any other Keystone + Next app in development mode, use this:
 
-`yarn workspace @app/condo dev`
+`yarn workspace @app/parapet dev`
 
 You can change code of the app and inspect changes in `localhost:3000`
 
@@ -20,7 +20,7 @@ Apps are independent applications and cannot use code from each other.
 
 For example: If you need to create a chat app for your residents - you can create new app `apps/chat`
 
-Good example of application is `apps/condo` - it is Keystone + Next based web application that allows you to manage buildings, tickets and residents
+Good example of application is `apps/parapet` - it is Keystone + Next based web application that allows you to manage buildings, tickets and residents
 
 Packages, on the other hand, are internal libraries and can be used in any app
 
@@ -43,8 +43,8 @@ We primarily use Postgres as our main database. MongoDB can be configured in Key
 
 Our database migration process is based on: https://github.com/keystonejs/keystone/discussions/3067
 
-> Note: `apps/condo` is used as an example, but any Keystone + Next based app can be configured to use this migration process. 
-> Please check `apps/condo/package.json` to see how described commands work on the inside
+> Note: `apps/parapet` is used as an example, but any Keystone + Next based app can be configured to use this migration process. 
+> Please check `apps/parapet/package.json` to see how described commands work on the inside
 
 ### How to launch migrations
 
@@ -56,20 +56,20 @@ Our database migration process is based on: https://github.com/keystonejs/keysto
     python3 -m pip install django
     python3 -m pip install psycopg2-binary
     ```
-4. Migrate (create tables as defined in schema) `yarn workspace @app/condo migrate`
+4. Migrate (create tables as defined in schema) `yarn workspace @app/parapet migrate`
 
 ### How to make migrations
 
 If you make any changes in schema, you need to create migrations:
 
-- `yarn workspace @app/condo makemigrations`
+- `yarn workspace @app/parapet makemigrations`
 
 **Complex cases**
 
-- `yarn workspace @app/condo migrate:down` -- Revert last migration
-- `yarn workspace @app/condo migrate:unlock` -- Manually unlock migrations table
+- `yarn workspace @app/parapet migrate:down` -- Revert last migration
+- `yarn workspace @app/parapet migrate:unlock` -- Manually unlock migrations table
 
-Check more in depth [migrations guide with snippets, errors and solutions](/apps/condo/docs/migrations.md)
+Check more in depth [migrations guide with snippets, errors and solutions](/apps/parapet/docs/migrations.md)
 
 
 ## External packages
@@ -99,10 +99,10 @@ yarn upgrade-interactive --latest
 
 ## Testing
 
-We use Jest as our primarily test runner. To launch tests in `apps/condo` - use this command:
+We use Jest as our primarily test runner. To launch tests in `apps/parapet` - use this command:
 
-- `yarn workspace @app/condo test` -- Launch all tests.. Warning, this is going to take a while..
-- `yarn workspace @app/condo test User.test.js` -- Test only User schema
+- `yarn workspace @app/parapet test` -- Launch all tests.. Warning, this is going to take a while..
+- `yarn workspace @app/parapet test User.test.js` -- Test only User schema
 
 ### TESTS_FAKE_CLIENT_MODE
 
@@ -123,7 +123,7 @@ And use IDE integrations for easy debugging.
 
 For postgres you can set env `DEBUG=knex:query,knex:tx`. Example:
 ```bash
-DEBUG=knex:query,knex:tx yarn workspace @app/condo dev
+DEBUG=knex:query,knex:tx yarn workspace @app/parapet dev
 ```
 
 ## Linting
@@ -171,4 +171,4 @@ python3 -m pip install semgrep
 
 **Available CLI-commands:**
 - `yarn analysis` static code analysis (SAST) <- this command runs on CI
-- `yarn analysis -d apps/condo` - run analysis for specific directory
+- `yarn analysis -d apps/parapet` - run analysis for specific directory

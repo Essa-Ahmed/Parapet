@@ -10,7 +10,7 @@ const {
     expectToThrowAuthenticationErrorToObj,
 } = require('@parapet/keystone/test.utils')
 
-const { normalizeEmail } = require('@app/condo/domains/common/utils/mail')
+const { normalizeEmail } = require('@app/parapet/domains/common/utils/mail')
 const {
     createTestB2BApp,
     B2BAppAccessRight,

@@ -38,7 +38,7 @@ export function TablePagination<TData> ({ table }: TablePaginationProps<TData>) 
     return (
         <Pagination
             className='condo-table-pagination'
-            prefixCls='condo'
+            prefixCls='parapet'
             current={currentPage}
             total={totalCount}
             pageSize={pageSize}

@@ -88,7 +88,7 @@ so it is required to build them before launching the main application.
 You can do it using this command:
 
 ```bash
-yarn workspace @app/condo build:deps
+yarn workspace @app/parapet build:deps
 ```
 
 ### 5. Preparing the local app environment
@@ -104,12 +104,12 @@ We have a mechanism in place to get applications ready for launch, specifically:
 
 To launch prepare script, run the following command:
 ```bash
-node bin/prepare -f condo
+node bin/prepare -f parapet
 ```
 
 > This step is only used in local development,
 > so consider manually setting all environment variables
-> and migrating databases using `yarn workspace @app/condo migrate` in real deployment pipelines.
+> and migrating databases using `yarn workspace @app/parapet migrate` in real deployment pipelines.
 
 ### 6. Start app locally in dev / prod mode
 
@@ -119,26 +119,26 @@ node bin/prepare -f condo
 The application is now fully ready to be started. 
 To start the application locally in development mode, simply run the following command:
 ```bash
-yarn workspace @app/condo dev
+yarn workspace @app/parapet dev
 ```
 
 #### Production mode
 
 If, however, you want to build the app in production mode, then to do so, execute:
 ```bash
-yarn workspace @app/condo build
+yarn workspace @app/parapet build
 ```
 
 And then run the project with:
 ```bash
-yarn workspace @app/condo start
+yarn workspace @app/parapet start
 ```
 
 Now open your browser and navigate to http://localhost:4006, where you should see the app running 🥳. 
 
-> You can control the port assigned by manually setting it in `apps/condo/.env` file. 
+> You can control the port assigned by manually setting it in `apps/parapet/.env` file. 
 > Default one is assigned by prepare script during the prepare step
-> (You can verify the `SERVER_URL` and `PORT` in the `apps/condo/.env` file)
+> (You can verify the `SERVER_URL` and `PORT` in the `apps/parapet/.env` file)
 
 To log in, go to http://localhost:4006/admin/signin and enter the following credentials:
 - **Email:** `DEFAULT_TEST_ADMIN_IDENTITY`
@@ -152,12 +152,12 @@ Worker is a separate process that handles asynchronous tasks (such as sending no
 
 To run it, you need to first build the application using:
 ```bash
-yarn workspace @app/condo build
+yarn workspace @app/parapet build
 ```
 
 And then start it using:
 ```bash
-yarn workspace @app/condo worker
+yarn workspace @app/parapet worker
 ```
 
 ## Major version migration guide

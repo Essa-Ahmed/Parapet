@@ -2,7 +2,7 @@
   "name": "@parapet/billing",
   "description": "A set of billing and acquiring utils that shared between apps",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "packages",
     "billing",

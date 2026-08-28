@@ -3,7 +3,7 @@ import withLess from 'next-with-less'
 import conf from '@parapet/config'
 import { nextCamelCaseCSSModulesTransform } from '@parapet/miniapp-utils/helpers/webpack'
 
-import { antGlobalVariables } from '@app/condo/domains/common/constants/style'
+import { antGlobalVariables } from '@app/parapet/domains/common/constants/style'
 import { DEFAULT_LOCALE } from '@miniapp/domains/common/constants'
 
 import type { NextConfig } from 'next'
@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
     transpilePackages: [
         '@parapet/codegen',
         '@parapet/next',
-        '@app/condo',
+        '@app/parapet',
         '@miniapp/domains',
     ],
     compiler: {

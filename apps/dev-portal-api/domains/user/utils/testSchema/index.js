@@ -284,8 +284,8 @@ async function makeLoggedInLocalAdminClient (attrs = {}, serverUrl = conf['DEV_P
 
 async function makeLoggedInCondoAdminClient () {
     const serverUrl = conf['CONDO_DOMAIN']
-    const email = await getAppEnvValue('condo', 'DEFAULT_TEST_ADMIN_IDENTITY')
-    const password = await getAppEnvValue('condo', 'DEFAULT_TEST_ADMIN_SECRET')
+    const email = await getAppEnvValue('parapet', 'DEFAULT_TEST_ADMIN_IDENTITY')
+    const password = await getAppEnvValue('parapet', 'DEFAULT_TEST_ADMIN_SECRET')
     return await makeLoggedInClient({ email, password }, serverUrl)
 }
 

@@ -2,7 +2,7 @@
   "name": "@parapet/webhooks",
   "description": "Extension that allows you to connect webhooks to an existing keystone v5 application",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "keystone",
     "webhooks"

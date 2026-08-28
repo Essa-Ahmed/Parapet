@@ -4,9 +4,9 @@
 
 ## File structure
 
-All files for localization are [stored in folders](https://github.com/open-condo-software/condo/tree/main/apps/condo/lang) distributed by locales `apps/condo/lang/[locale]/`
+All files for localization are [stored in folders](https://github.com/open-condo-software/condo/tree/main/apps/parapet/lang) distributed by locales `apps/parapet/lang/[locale]/`
 ```
-apps/condo/lang/
+apps/parapet/lang/
 ├─ [locale1]/
 │  ├─ [locale1].json
 │  └─ messages/
@@ -26,7 +26,7 @@ Available transports are:
 
 ## Translation strings
 
-Translation strings are stored within json files `apps/condo/lang/[locale]/[locale].json` in key-value manner.
+Translation strings are stored within json files `apps/parapet/lang/[locale]/[locale].json` in key-value manner.
 
 ## Message templates
 
@@ -39,7 +39,7 @@ The name of template file is the name of transport. So, available file names are
 - `default.njk` will used in case there isn't any other template for chosen transport.
 
 Each template file receives two variables:
-1. `message` - the [Message](https://github.com/open-condo-software/condo/blob/main/apps/condo/domains/notification/schema/Message.js) model
+1. `message` - the [Message](https://github.com/open-condo-software/condo/blob/main/apps/parapet/domains/notification/schema/Message.js) model
 2. `env` - the environment. For now contains an object with only one field `serverUrl`.
 
 Example of `default.njk`:

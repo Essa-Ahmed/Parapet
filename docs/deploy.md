@@ -62,8 +62,8 @@ docker save apps:${DOCKER_COMPOSE_APP_IMAGE_TAG}.${DOCKER_COMPOSE_APP_IMAGE_VERS
 export APP=node5
 export APP_VERSION=v5
 export DOCKER_IMAGE=apps:condo
-export START_WEB_COMMAND='yarn workspace @app/condo start'
-export START_WORKER_COMMAND='yarn workspace @app/condo worker'
+export START_WEB_COMMAND='yarn workspace @app/parapet start'
+export START_WORKER_COMMAND='yarn workspace @app/parapet worker'
 
 dokku apps:create ${APP}
 POSTGRES_IMAGE='postgres' POSTGRES_IMAGE_VERSION='13.2' dokku postgres:create ${APP}

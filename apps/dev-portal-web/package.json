@@ -2,7 +2,7 @@
   "name": "@app/dev-portal-web",
   "version": "0.0.0-development",
   "scripts": {
-    "build:deps": "turbo build --filter=@app/dev-portal-web^... --filter=!@app/dev-portal-api --filter=!@app/condo",
+    "build:deps": "turbo build --filter=@app/dev-portal-web^... --filter=!@app/dev-portal-api --filter=!@app/parapet",
     "dev": "yarn build:deps && next dev & yarn types:watch",
     "build": "next build",
     "start": "next start",

@@ -546,9 +546,134 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@app/condo@workspace:^, @app/condo@workspace:apps/condo":
+"@app/dev-portal-api@workspace:^, @app/dev-portal-api@workspace:apps/dev-portal-api":
   version: 0.0.0-use.local
-  resolution: "@app/condo@workspace:apps/condo"
+  resolution: "@app/dev-portal-api@workspace:apps/dev-portal-api"
+  dependencies:
+    "@app/parapet": "workspace:^"
+    "@dev-portal-api/domains": "link:./domains"
+    "@faker-js/faker": "catalog:"
+    "@parapet/apollo-server-client": "workspace:^"
+    "@parapet/cli": "workspace:^"
+    "@parapet/codegen": "workspace:^"
+    "@parapet/config": "workspace:^"
+    "@parapet/keystone": "workspace:^"
+    "@parapet/locales": "workspace:^"
+    "@parapet/miniapp-utils": "workspace:^"
+    "@parapet/webhooks": "workspace:^"
+    "@types/jest": "catalog:"
+    "@types/node": "catalog:"
+    archiver: "npm:7.0.1"
+    cross-env: "catalog:"
+    dayjs: "catalog:"
+    express: "catalog:"
+    got: "npm:^11.8.6"
+    graphql-tag: "catalog:"
+    jest: "catalog:"
+    jest-jasmine2: "catalog:"
+    lodash: "catalog:"
+    node-html-parser: "npm:^7.0.2"
+    phone: "npm:^3.1.41"
+    unzipper: "npm:0.12.3"
+  languageName: unknown
+  linkType: soft
+
+"@app/dev-portal-web@workspace:apps/dev-portal-web":
+  version: 0.0.0-use.local
+  resolution: "@app/dev-portal-web@workspace:apps/dev-portal-web"
+  dependencies:
+    "@ant-design/cssinjs": "npm:^1.24.0"
+    "@apollo/client": "catalog:"
+    "@app/dev-portal-api": "workspace:^"
+    "@graphql-codegen/cli": "catalog:"
+    "@graphql-codegen/typescript": "npm:^5.0.9"
+    "@graphql-codegen/typescript-operations": "npm:^5.0.9"
+    "@graphql-codegen/typescript-react-apollo": "npm:^4.4.1"
+    "@parapet/apollo": "workspace:^"
+    "@parapet/billing": "workspace:^"
+    "@parapet/cli": "workspace:^"
+    "@parapet/config": "workspace:^"
+    "@parapet/files": "workspace:^"
+    "@parapet/icons": "workspace:^"
+    "@parapet/miniapp-utils": "workspace:^"
+    "@parapet/tsconfig": "workspace:^"
+    "@parapet/ui": "workspace:^"
+    "@parcel/watcher": "npm:^2.5.1"
+    "@types/react": "catalog:"
+    "@types/react-dom": "catalog:"
+    "@types/title": "npm:3.4.1"
+    antd: "npm:5.28.0"
+    classnames: "catalog:"
+    cookies-next: "npm:^4.2.1"
+    easymde: "npm:^2.20.0"
+    glob: "npm:8.1.0"
+    graphql: "catalog:"
+    gray-matter: "npm:4.0.3"
+    lodash: "catalog:"
+    next: "catalog:"
+    next-mdx-remote: "npm:4.3.0"
+    next-seo: "npm:^6.4.0"
+    phone: "npm:^3.1.41"
+    react: "catalog:"
+    react-dom: "catalog:"
+    react-intl: "catalog:"
+    react-simplemde-editor: "npm:^5.2.0"
+    rehype-prism-plus: "npm:1.5.1"
+    remark-custom-heading-id: "npm:1.0.0"
+    remark-gfm: "npm:3.0.1"
+    title: "npm:3.5.3"
+    ts-node: "npm:^10.9.2"
+    typescript: "catalog:"
+    usehooks-ts: "npm:^2.9.1"
+    zod: "catalog:"
+  languageName: unknown
+  linkType: soft
+
+"@app/miniapp@workspace:apps/miniapp":
+  version: 0.0.0-use.local
+  resolution: "@app/miniapp@workspace:apps/miniapp"
+  dependencies:
+    "@app/parapet": "workspace:^"
+    "@emotion/cache": "catalog:"
+    "@emotion/react": "catalog:"
+    "@emotion/server": "catalog:"
+    "@emotion/styled": "catalog:"
+    "@miniapp/domains": "link:./domains"
+    "@open-keystone/app-next": "catalog:"
+    "@parapet/bridge": "workspace:^"
+    "@parapet/cli": "workspace:^"
+    "@parapet/codegen": "workspace:^"
+    "@parapet/config": "workspace:^"
+    "@parapet/keystone": "workspace:^"
+    "@parapet/miniapp-utils": "workspace:^"
+    "@parapet/next": "workspace:^"
+    "@parapet/ui": "workspace:^"
+    "@types/node": "catalog:"
+    "@types/react": "catalog:"
+    antd: "catalog:"
+    classnames: "catalog:"
+    cross-env: "catalog:"
+    dayjs: "catalog:"
+    express: "catalog:"
+    graphql-tag: "catalog:"
+    jest: "catalog:"
+    jest-jasmine2: "catalog:"
+    less: "catalog:"
+    less-loader: "catalog:"
+    lodash: "catalog:"
+    next: "catalog:"
+    next-with-less: "catalog:"
+    openid-client: "catalog:"
+    react: "catalog:"
+    react-dom: "catalog:"
+    typescript: "catalog:"
+    uuid: "catalog:"
+  languageName: unknown
+  linkType: soft
+
+"@app/parapet@workspace:^, @app/parapet@workspace:apps/parapet":
+  version: 0.0.0-use.local
+  resolution: "@app/parapet@workspace:apps/parapet"
   dependencies:
     "@ant-design/colors": "npm:^6.0.0"
     "@ant-design/icons": "npm:6.0.0"
@@ -695,131 +820,6 @@ __metadata:
     zod: "catalog:"
   peerDependencies:
     dd-trace: ^4.46.0
-  languageName: unknown
-  linkType: soft
-
-"@app/dev-portal-api@workspace:^, @app/dev-portal-api@workspace:apps/dev-portal-api":
-  version: 0.0.0-use.local
-  resolution: "@app/dev-portal-api@workspace:apps/dev-portal-api"
-  dependencies:
-    "@app/condo": "workspace:^"
-    "@dev-portal-api/domains": "link:./domains"
-    "@faker-js/faker": "catalog:"
-    "@parapet/apollo-server-client": "workspace:^"
-    "@parapet/cli": "workspace:^"
-    "@parapet/codegen": "workspace:^"
-    "@parapet/config": "workspace:^"
-    "@parapet/keystone": "workspace:^"
-    "@parapet/locales": "workspace:^"
-    "@parapet/miniapp-utils": "workspace:^"
-    "@parapet/webhooks": "workspace:^"
-    "@types/jest": "catalog:"
-    "@types/node": "catalog:"
-    archiver: "npm:7.0.1"
-    cross-env: "catalog:"
-    dayjs: "catalog:"
-    express: "catalog:"
-    got: "npm:^11.8.6"
-    graphql-tag: "catalog:"
-    jest: "catalog:"
-    jest-jasmine2: "catalog:"
-    lodash: "catalog:"
-    node-html-parser: "npm:^7.0.2"
-    phone: "npm:^3.1.41"
-    unzipper: "npm:0.12.3"
-  languageName: unknown
-  linkType: soft
-
-"@app/dev-portal-web@workspace:apps/dev-portal-web":
-  version: 0.0.0-use.local
-  resolution: "@app/dev-portal-web@workspace:apps/dev-portal-web"
-  dependencies:
-    "@ant-design/cssinjs": "npm:^1.24.0"
-    "@apollo/client": "catalog:"
-    "@app/dev-portal-api": "workspace:^"
-    "@graphql-codegen/cli": "catalog:"
-    "@graphql-codegen/typescript": "npm:^5.0.9"
-    "@graphql-codegen/typescript-operations": "npm:^5.0.9"
-    "@graphql-codegen/typescript-react-apollo": "npm:^4.4.1"
-    "@parapet/apollo": "workspace:^"
-    "@parapet/billing": "workspace:^"
-    "@parapet/cli": "workspace:^"
-    "@parapet/config": "workspace:^"
-    "@parapet/files": "workspace:^"
-    "@parapet/icons": "workspace:^"
-    "@parapet/miniapp-utils": "workspace:^"
-    "@parapet/tsconfig": "workspace:^"
-    "@parapet/ui": "workspace:^"
-    "@parcel/watcher": "npm:^2.5.1"
-    "@types/react": "catalog:"
-    "@types/react-dom": "catalog:"
-    "@types/title": "npm:3.4.1"
-    antd: "npm:5.28.0"
-    classnames: "catalog:"
-    cookies-next: "npm:^4.2.1"
-    easymde: "npm:^2.20.0"
-    glob: "npm:8.1.0"
-    graphql: "catalog:"
-    gray-matter: "npm:4.0.3"
-    lodash: "catalog:"
-    next: "catalog:"
-    next-mdx-remote: "npm:4.3.0"
-    next-seo: "npm:^6.4.0"
-    phone: "npm:^3.1.41"
-    react: "catalog:"
-    react-dom: "catalog:"
-    react-intl: "catalog:"
-    react-simplemde-editor: "npm:^5.2.0"
-    rehype-prism-plus: "npm:1.5.1"
-    remark-custom-heading-id: "npm:1.0.0"
-    remark-gfm: "npm:3.0.1"
-    title: "npm:3.5.3"
-    ts-node: "npm:^10.9.2"
-    typescript: "catalog:"
-    usehooks-ts: "npm:^2.9.1"
-    zod: "catalog:"
-  languageName: unknown
-  linkType: soft
-
-"@app/miniapp@workspace:apps/miniapp":
-  version: 0.0.0-use.local
-  resolution: "@app/miniapp@workspace:apps/miniapp"
-  dependencies:
-    "@app/condo": "workspace:^"
-    "@emotion/cache": "catalog:"
-    "@emotion/react": "catalog:"
-    "@emotion/server": "catalog:"
-    "@emotion/styled": "catalog:"
-    "@miniapp/domains": "link:./domains"
-    "@open-keystone/app-next": "catalog:"
-    "@parapet/bridge": "workspace:^"
-    "@parapet/cli": "workspace:^"
-    "@parapet/codegen": "workspace:^"
-    "@parapet/config": "workspace:^"
-    "@parapet/keystone": "workspace:^"
-    "@parapet/miniapp-utils": "workspace:^"
-    "@parapet/next": "workspace:^"
-    "@parapet/ui": "workspace:^"
-    "@types/node": "catalog:"
-    "@types/react": "catalog:"
-    antd: "catalog:"
-    classnames: "catalog:"
-    cross-env: "catalog:"
-    dayjs: "catalog:"
-    express: "catalog:"
-    graphql-tag: "catalog:"
-    jest: "catalog:"
-    jest-jasmine2: "catalog:"
-    less: "catalog:"
-    less-loader: "catalog:"
-    lodash: "catalog:"
-    next: "catalog:"
-    next-with-less: "catalog:"
-    openid-client: "catalog:"
-    react: "catalog:"
-    react-dom: "catalog:"
-    typescript: "catalog:"
-    uuid: "catalog:"
   languageName: unknown
   linkType: soft
 
@@ -2736,9 +2736,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@condo/domains@link:./domains::locator=%40app%2Fcondo%40workspace%3Aapps%2Fcondo":
+"@condo/domains@link:./domains::locator=%40app%2Fparapet%40workspace%3Aapps%2Fparapet":
   version: 0.0.0-use.local
-  resolution: "@condo/domains@link:./domains::locator=%40app%2Fcondo%40workspace%3Aapps%2Fcondo"
+  resolution: "@condo/domains@link:./domains::locator=%40app%2Fparapet%40workspace%3Aapps%2Fparapet"
   languageName: node
   linkType: soft
 

@@ -11,5 +11,5 @@ export const YES_OPTION = [
 
 export const FILTER_OPTION = [
     '-f, --filter <names...>',
-    'Filters apps by names, name can be full ("@app/condo") or only non-scoped ("condo")',
+    'Filters apps by names, name can be full ("@app/parapet") or only non-scoped ("parapet")',
 ] as const

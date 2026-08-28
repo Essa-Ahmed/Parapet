@@ -12,7 +12,7 @@ const SOURCE_PATH = 'src/tokens/sets/*.json'
 // Can be expanded with SCSS if someday we will decide to give tokens out
 // It's also possible to generate mobile tokens for iOS and Android here
 const AVAILABLE_WEB_FORMATS = ['css', 'less']
-const BRAND_PREFIX = 'condo'
+const BRAND_PREFIX = 'parapet'
 
 const config = {
     source: [SOURCE_PATH],

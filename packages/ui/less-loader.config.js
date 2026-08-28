@@ -10,7 +10,7 @@ module.exports = {
         'lessOptions': {
             'javascriptEnabled': true,
             'modifyVars': {
-                '@ant-prefix': 'condo',
+                '@ant-prefix': 'parapet',
                 '@text-color': textColor,
                 '@heading-color': textColor,
             },

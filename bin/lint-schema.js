@@ -7,7 +7,7 @@ const { LocalFileAdapter } = require('@open-keystone/file-adapters')
 const { SberCloudFileAdapter } = require('@parapet/keystone/fileAdapter/sberCloudFileAdapter')
 const { prepareKeystoneExpressApp } = require('@parapet/keystone/prepareKeystoneApp')
 
-const APPS = ['condo']
+const APPS = ['parapet']
 const excludedManyRelationshipCheckLists = ['MultiPayment', 'Ticket']
 
 function verifySchema (keystone) {

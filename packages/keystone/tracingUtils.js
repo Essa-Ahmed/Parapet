@@ -16,7 +16,7 @@ function getAppName () {
         return APP
     }
 
-    if (!HOSTNAME.startsWith('condo')) {
+    if (!HOSTNAME.startsWith('parapet')) {
         return HOSTNAME
     }
 

@@ -14,7 +14,7 @@ import { withApollo } from '@parapet/next/apollo'
 import { withAuth } from '@parapet/next/auth'
 import { LocaleContext, useIntl, withIntl } from '@parapet/next/intl'
 
-import GlobalStyle from '@app/condo/domains/common/components/containers/GlobalStyle'
+import GlobalStyle from '@app/parapet/domains/common/components/containers/GlobalStyle'
 import { AppFrameWrapper } from '@miniapp/domains/common/components/AppFrameWrapper'
 import { BaseLayout } from '@miniapp/domains/common/components/containers/BaseLayout'
 import { useLaunchParams } from '@miniapp/domains/common/hooks/useLaunchParams'

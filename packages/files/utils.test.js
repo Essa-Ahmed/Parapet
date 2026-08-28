@@ -39,7 +39,7 @@ const baseMeta = (overrides = {}) => ({
     sender: { dv: 1, fingerprint: 'device-ABC_123' },
     user: { id: USER_UUID },
     organization: { id: ORGANIZATION_UUID },
-    fileClientId: 'condo',
+    fileClientId: 'parapet',
     modelNames: ['Example'],
     ...overrides,
 })
@@ -49,7 +49,7 @@ const baseShare = (overrides = {}) => ({
     sender: { dv: 1, fingerprint: 'device-ABC_123' },
     id: faker.datatype.uuid(),
     user: { id: USER_UUID },
-    fileClientId: 'condo',
+    fileClientId: 'parapet',
     modelNames: ['Example'],
     ...overrides,
 })
@@ -90,7 +90,7 @@ const FileMiddlewareUtilsTests = () => {
                     clients: { condo: { secret: 'some-secret-string' } },
                 })
 
-                expect(out).toHaveProperty(['clients', 'condo', 'secret'], 'some-secret-string')
+                expect(out).toHaveProperty(['clients', 'parapet', 'secret'], 'some-secret-string')
 
                 expect(out).toHaveProperty(['quota', 'default'], 100)
                 expect(out).toHaveProperty(['quota', 'whitelist'])
@@ -105,7 +105,7 @@ const FileMiddlewareUtilsTests = () => {
                     quota: { default: 5 },
                 })
 
-                expect(out).toHaveProperty(['clients', 'condo', 'secret'])
+                expect(out).toHaveProperty(['clients', 'parapet', 'secret'])
                 expect(out).toHaveProperty(['quota', 'default'], 5)
                 // missing props still defaulted
                 expect(out.quota.whitelist).toEqual([])

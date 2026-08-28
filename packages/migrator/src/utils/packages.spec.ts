@@ -22,31 +22,31 @@ function createTestPackageInfo (name: string): PackageInfoWithLocation {
 describe('Utils for detecting packages', () => {
     describe('isNameMatching', () => {
         test('Must return true if filter is not specified', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/condo'))).toEqual(true)
-            expect(isNameMatching(createTestPackageInfo('condo'))).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'))).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('parapet'))).toEqual(true)
         })
         test('Must return false on empty filter', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), [])).toEqual(false)
-            expect(isNameMatching(createTestPackageInfo('condo'), [])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), [])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('parapet'), [])).toEqual(false)
         })
         test('Filter with scope must compare scopes as well', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), ['@scope/condo'])).toEqual(false)
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), ['@app/condo'])).toEqual(true)
-            expect(isNameMatching(createTestPackageInfo('condo'), ['@app/condo'])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), ['@scope/condo'])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), ['@app/parapet'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('parapet'), ['@app/parapet'])).toEqual(false)
         })
         test('Filter without scope must omit scope while comparing', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), ['condo'])).toEqual(true)
-            expect(isNameMatching(createTestPackageInfo('@scope/condo'), ['condo'])).toEqual(true)
-            expect(isNameMatching(createTestPackageInfo('condo'), ['condo'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), ['parapet'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('@scope/condo'), ['parapet'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('parapet'), ['parapet'])).toEqual(true)
         })
         test('Filtering is case-sensitive', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/CONDO'), ['condo'])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('@app/CONDO'), ['parapet'])).toEqual(false)
             // NOTE: scope is omitted
-            expect(isNameMatching(createTestPackageInfo('@APP/condo'), ['condo'])).toEqual(true)
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), ['@APP/condo'])).toEqual(false)
+            expect(isNameMatching(createTestPackageInfo('@APP/condo'), ['parapet'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), ['@APP/condo'])).toEqual(false)
         })
         test('Multiple filters combined with OR', () => {
-            expect(isNameMatching(createTestPackageInfo('@app/condo'), ['@app/other', 'condo', '@app/service'])).toEqual(true)
+            expect(isNameMatching(createTestPackageInfo('@app/parapet'), ['@app/other', 'parapet', '@app/service'])).toEqual(true)
         })
     })
     describe('Find apps', () => {

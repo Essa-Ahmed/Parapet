@@ -52,11 +52,11 @@ async function main () {
     await prepareAppEnvLocalAdminUsers(APP_NAME, 'phone')
 
     // STEP 2. Register proxies
-    const { proxySecret, proxyId } = await registerAppProxy('condo', 'dev-portal-api')
+    const { proxySecret, proxyId } = await registerAppProxy('parapet', 'dev-portal-api')
     await updateAppEnvFile(APP_NAME, 'CONDO_PROXY_CONFIG', JSON.stringify({ proxyId, proxySecret }))
 
     // STEP 3. Prepare file service
-    await updateAppEnvFile('condo', 'FILE_UPLOAD_CONFIG', (prev) => {
+    await updateAppEnvFile('parapet', 'FILE_UPLOAD_CONFIG', (prev) => {
         const newValue = JSON.parse(prev || '{"clients": {}}')
         set(newValue, ['clients', APP_NAME], { secret: APP_NAME + '-secret' })
         return JSON.stringify(newValue)
@@ -84,8 +84,8 @@ async function main () {
 
     const devBotOptions = JSON.stringify({ type: 'service', password: devBotConfig.password, name: '[DEV-PORTAL] Dev bot' })
     const prodBotOptions = JSON.stringify({ type: 'service', password: prodBotConfig.password, name: '[DEV-PORTAL] Prod bot' })
-    const { stdout: devUserOut } = await safeExec(`yarn workspace @app/condo node bin/create-user.js ${JSON.stringify(devBotConfig.email)} ${JSON.stringify(devBotOptions)} ${JSON.stringify(BOT_RIGHTS_SET)}`)
-    const { stdout: prodUserOut } = await safeExec(`yarn workspace @app/condo node bin/create-user.js ${JSON.stringify(prodBotConfig.email)} ${JSON.stringify(prodBotOptions)} ${JSON.stringify(BOT_RIGHTS_SET)}`)
+    const { stdout: devUserOut } = await safeExec(`yarn workspace @app/parapet node bin/create-user.js ${JSON.stringify(devBotConfig.email)} ${JSON.stringify(devBotOptions)} ${JSON.stringify(BOT_RIGHTS_SET)}`)
+    const { stdout: prodUserOut } = await safeExec(`yarn workspace @app/parapet node bin/create-user.js ${JSON.stringify(prodBotConfig.email)} ${JSON.stringify(prodBotOptions)} ${JSON.stringify(BOT_RIGHTS_SET)}`)
 
     const devLines = devUserOut.trim().split('\n')
     const prodLines = prodUserOut.trim().split('\n')
@@ -102,7 +102,7 @@ async function main () {
     await updateAppEnvFile(APP_NAME, 'ENABLE_DIRECT_OIDC', 'true')
 
     // STEP 6. Bypass file rate-limits
-    await updateAppEnvFile('condo', 'FILE_UPLOAD_CONFIG', (prev) => {
+    await updateAppEnvFile('parapet', 'FILE_UPLOAD_CONFIG', (prev) => {
         const newValue = JSON.parse(prev || '{}')
         if (!newValue.quota) {
             newValue.quota = {}

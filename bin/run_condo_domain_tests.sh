@@ -12,7 +12,7 @@ usage() {
 }
 
 setup_and_start_services() {
-    node bin/prepare.js -f condo -r condo -c condo
+    node bin/prepare.js -f parapet -r parapet -c parapet
 
     export NEWS_ITEMS_SENDING_DELAY_SEC=2
     export NEWS_ITEM_SENDING_TTL_SEC=2
@@ -23,18 +23,18 @@ setup_and_start_services() {
     node -e 'console.log(v8.getHeapStatistics().heap_size_limit/(1024*1024))'
 
     # NOTE(pahaz): Keystone not in dev mode trying to check dist/admin folder
-    mkdir -p ./apps/condo/dist/admin
+    mkdir -p ./apps/parapet/dist/admin
 
-    yarn workspace @app/condo start 2>&1 > /app/test_logs/condo.dev.log &
+    yarn workspace @app/parapet start 2>&1 > /app/test_logs/condo.dev.log &
 
-    node bin/wait-apps-apis.js -f condo
+    node bin/wait-apps-apis.js -f parapet
 
     # check migrations
-    yarn workspace @app/condo makemigrations --check &> /dev/null
+    yarn workspace @app/parapet makemigrations --check &> /dev/null
 
     source bin/validate-db-schema-ts-to-match-graphql-api.sh
 
-    yarn workspace @app/condo worker 2>&1 > /app/test_logs/condo.worker.log &
+    yarn workspace @app/parapet worker 2>&1 > /app/test_logs/condo.worker.log &
     sleep 3
 
     # And check background processes!
@@ -80,19 +80,19 @@ if [ -n "$domain_name" ]; then
 
     if [ "$domain_name" != 'others' ]; then
         # TESTS
-        yarn workspace @app/condo test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '/domains/'$domain_name'/schema/(.*)[.]test.js$' 2>&1 > '/app/test_logs/condo.'$domain_name'.tests.log'
+        yarn workspace @app/parapet test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '/domains/'$domain_name'/schema/(.*)[.]test.js$' 2>&1 > '/app/test_logs/condo.'$domain_name'.tests.log'
         # SPECS
-        if [ -n "$(find apps/condo/domains/$domain_name -name '*spec.[j|t]s' 2>/dev/null)" ]; then
-            yarn workspace @app/condo test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=2 --forceExit --silent=false --verbose --bail --testPathPattern '/domains/'$domain_name'/(.*)[.]spec.[j|t]s$' 2>&1 > '/app/test_logs/condo.'$domain_name'.specs.log'
+        if [ -n "$(find apps/parapet/domains/$domain_name -name '*spec.[j|t]s' 2>/dev/null)" ]; then
+            yarn workspace @app/parapet test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=2 --forceExit --silent=false --verbose --bail --testPathPattern '/domains/'$domain_name'/(.*)[.]spec.[j|t]s$' 2>&1 > '/app/test_logs/condo.'$domain_name'.specs.log'
         else
-            echo "Files matching (.*)[.]spec.[j|t]s in directory apps/condo/domains/$domain_name not found! Skipping..."
+            echo "Files matching (.*)[.]spec.[j|t]s in directory apps/parapet/domains/$domain_name not found! Skipping..."
         fi
     else
         # TESTS
-        yarn workspace @app/condo test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '/schema/(.*)[.]test.js$' --testPathIgnorePatterns='/domains/(organization|user|scope|property|acquiring|billing|miniapp|banking|ticket|meter|contact|resident|notification|common)/' 2>&1 > /app/test_logs/condo.others.tests.log
-        yarn workspace @app/condo test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '(.*)[.]test.js$' --testPathIgnorePatterns='/schema/(.*)[.]test.js$' 2>&1 > /app/test_logs/condo.5.test.others.log
+        yarn workspace @app/parapet test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '/schema/(.*)[.]test.js$' --testPathIgnorePatterns='/domains/(organization|user|scope|property|acquiring|billing|miniapp|banking|ticket|meter|contact|resident|notification|common)/' 2>&1 > /app/test_logs/condo.others.tests.log
+        yarn workspace @app/parapet test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=3 --forceExit --silent=false --verbose --bail --testPathPattern '(.*)[.]test.js$' --testPathIgnorePatterns='/schema/(.*)[.]test.js$' 2>&1 > /app/test_logs/condo.5.test.others.log
         # SPECS
-        yarn workspace @app/condo test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=2 --forceExit --silent=false --verbose --bail --testPathPattern '(.*)[.]spec.[j|t]s$' --testPathIgnorePatterns='/domains/(organization|user|scope|property|acquiring|billing|miniapp|banking|ticket|meter|contact|resident|notification|common)/' 2>&1 > /app/test_logs/condo.others.specs.log
+        yarn workspace @app/parapet test --workerIdleMemoryLimit="256MB" --testTimeout=15000 -w=2 --forceExit --silent=false --verbose --bail --testPathPattern '(.*)[.]spec.[j|t]s$' --testPathIgnorePatterns='/domains/(organization|user|scope|property|acquiring|billing|miniapp|banking|ticket|meter|contact|resident|notification|common)/' 2>&1 > /app/test_logs/condo.others.specs.log
     fi
 
     stop_services
@@ -100,7 +100,7 @@ if [ -n "$domain_name" ]; then
     if [ "$domain_name" = 'others' ]; then
         # TODO: INFRA-155 Remove it completely by rewriting a task tests or migrate to jest.setup or smth
         REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @parapet/keystone test
-        yarn workspace @app/condo lint-schema
+        yarn workspace @app/parapet lint-schema
     fi
 
     exit 0
@@ -124,7 +124,7 @@ fi
 setup_and_start_services
 
 # TESTS (.test.js)
-yarn workspace @app/condo test \
+yarn workspace @app/parapet test \
     --workerIdleMemoryLimit="256MB" \
     --testTimeout=15000 \
     -w=3 \
@@ -137,7 +137,7 @@ yarn workspace @app/condo test \
     2>&1 > "/app/test_logs/condo.shard-${shard_index}-of-${shard_total}.tests.log"
 
 # SPECS (.spec.js|.spec.ts)
-yarn workspace @app/condo test \
+yarn workspace @app/parapet test \
     --workerIdleMemoryLimit="256MB" \
     --testTimeout=15000 \
     -w=2 \
@@ -155,5 +155,5 @@ stop_services
 if [ "$shard_index" -eq 1 ]; then
     # TODO: INFRA-155 Remove it completely by rewriting a task tests or migrate to jest.setup or smth
     REDIS_URL='[{"port":7001,"host":"127.0.0.1"},{"port":7002,"host":"127.0.0.1"},{"port":7003,"host":"127.0.0.1"}]' yarn workspace @parapet/keystone test
-    yarn workspace @app/condo lint-schema
+    yarn workspace @app/parapet lint-schema
 fi

@@ -8,7 +8,7 @@ const conf = require('@parapet/config')
 const { GQLError, GQLErrorCode: { BAD_USER_INPUT, TOO_MANY_REQUESTS } } = require('@parapet/keystone/errors')
 const { GQLCustomSchema } = require('@parapet/keystone/schema')
 
-const { normalizeEmail } = require('@app/condo/domains/common/utils/mail')
+const { normalizeEmail } = require('@app/parapet/domains/common/utils/mail')
 const { sendMessage } = require('@dev-portal-api/domains/common/utils/email')
 const { extractReqLocale, getLocalizedMessage } = require('@dev-portal-api/domains/common/utils/messages')
 const access = require('@dev-portal-api/domains/user/access/ConfirmEmailActionService')

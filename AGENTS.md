@@ -61,48 +61,48 @@ docker compose --profile dbs up -d
 yarn install
 
 # 3. Build @parapet packages (required before running apps)
-yarn workspace @app/condo build:deps
+yarn workspace @app/parapet build:deps
 
 # 4. Prepare local environment (creates .env, databases, test users)
-node bin/prepare -f condo
+node bin/prepare -f parapet
 ```
 
 ### Development Commands
 ```bash
 # Start main condo app in dev mode
-yarn workspace @app/condo dev
+yarn workspace @app/parapet dev
 
 # Start worker (handles async tasks)
-yarn workspace @app/condo worker
+yarn workspace @app/parapet worker
 
 # Run tests
-yarn workspace @app/condo test
-yarn workspace @app/condo test User.test.js  # Specific test file
+yarn workspace @app/parapet test
+yarn workspace @app/parapet test User.test.js  # Specific test file
 
 # Build for production
-yarn workspace @app/condo build
-yarn workspace @app/condo start
+yarn workspace @app/parapet build
+yarn workspace @app/parapet start
 ```
 
 ### Database Migrations
 ```bash
 # Run migrations
-yarn workspace @app/condo migrate
+yarn workspace @app/parapet migrate
 
 # Create new migrations after schema changes
-yarn workspace @app/condo makemigrations
+yarn workspace @app/parapet makemigrations
 
 # Revert last migration
-yarn workspace @app/condo migrate:down
+yarn workspace @app/parapet migrate:down
 
 # Unlock migrations table
-yarn workspace @app/condo migrate:unlock
+yarn workspace @app/parapet migrate:unlock
 ```
 
 ### Build Commands
 ```bash
 # Build @parapet dependencies (required before running apps)
-yarn workspace @app/condo build:deps
+yarn workspace @app/parapet build:deps
 
 # Build all packages
 yarn build:packages
@@ -202,7 +202,7 @@ import { MyComponent } from './components'   // internal
 
 ### Test Structure
 
-**Jest Configuration** (`apps/condo/jest.config.js`):
+**Jest Configuration** (`apps/parapet/jest.config.js`):
 - **Test runner:** Jasmine2
 - **Three test projects:**
   1. **Schema tests** (`*.test.js`) - Keystone schema tests
@@ -254,15 +254,15 @@ export function publicFunction() {
 **Test Modes:**
 ```bash
 # Real client mode (HTTP requests to remote server)
-yarn workspace @app/condo test
+yarn workspace @app/parapet test
 
 # Fake client mode (for debugging, single process)
-TESTS_FAKE_CLIENT_MODE=true yarn workspace @app/condo test
+TESTS_FAKE_CLIENT_MODE=true yarn workspace @app/parapet test
 ```
 
 **Debug Database Queries:**
 ```bash
-DEBUG=knex:query,knex:tx yarn workspace @app/condo dev
+DEBUG=knex:query,knex:tx yarn workspace @app/parapet dev
 ```
 
 ### Common Testing Patterns
@@ -316,7 +316,7 @@ yarn lint:deps
 yarn analysis
 
 # Analyze specific directory
-yarn analysis -d apps/condo
+yarn analysis -d apps/parapet
 ```
 
 **Install Semgrep:**
@@ -463,7 +463,7 @@ To discover available components and their APIs:
 1. **Check the main export file:** `/packages/ui/src/index.ts` - Lists all exported components with their types
 2. **Browse component directories:** `/packages/ui/src/components/` - Each component has its own folder
 3. **View Storybook examples:** `/packages/ui/src/stories/*.stories.tsx` - Interactive examples with usage patterns
-4. **Search the codebase:** Use grep to find real-world usage: `grep -r "from '@parapet/ui'" apps/condo/`
+4. **Search the codebase:** Use grep to find real-world usage: `grep -r "from '@parapet/ui'" apps/parapet/`
 5. **Check the package README:** `/packages/ui/README.md` - Installation and basic usage guide
 
 Common component categories include: Layout, Forms & Inputs, Data Display, Feedback, Typography, Navigation, and Utilities.
@@ -621,7 +621,7 @@ const StyledDiv = styled.div`
 **Finding available colors:**
 - Check `/packages/ui/src/colors/index.ts` for color exports
 - Browse component styles: `/packages/ui/src/components/*/style.less` for LESS variable usage
-- Search codebase: `grep -r "colors.*from.*@parapet/ui" apps/condo/`
+- Search codebase: `grep -r "colors.*from.*@parapet/ui" apps/parapet/`
 
 ### Style Variables
 
@@ -640,9 +640,9 @@ import '@parapet/ui/style-vars/css'
 ### Finding Usage Examples
 
 Look for real-world usage patterns in the codebase:
-- Search for imports: `grep -r "from '@parapet/ui'" apps/condo/`
-- Component examples: `/apps/condo/domains/*/components/*.tsx`
-- Page-level usage: `/apps/condo/pages/**/*.tsx`
+- Search for imports: `grep -r "from '@parapet/ui'" apps/parapet/`
+- Component examples: `/apps/parapet/domains/*/components/*.tsx`
+- Page-level usage: `/apps/parapet/pages/**/*.tsx`
 - Storybook examples: `/packages/ui/src/stories/*.stories.tsx`
 
 ### Best Practices
@@ -934,7 +934,7 @@ For complete field definitions and serializers, see:
 4. Check logs in worker process for async tasks
 
 ### Common Pitfalls
-- **Don't forget to build packages** before running apps: `yarn workspace @app/condo build:deps`
+- **Don't forget to build packages** before running apps: `yarn workspace @app/parapet build:deps`
 - **Run prepare script** for new apps: `node bin/prepare -f <app-name>`
 - **Migrations must be created** after schema changes
 - **Worker must be running** for async tasks (notifications, imports, exports)
@@ -989,12 +989,12 @@ For complete field definitions and serializers, see:
 # Full setup from scratch
 docker compose up -d postgresdb redis
 yarn install
-yarn workspace @app/condo build:deps
-node bin/prepare -f condo
-yarn workspace @app/condo dev
+yarn workspace @app/parapet build:deps
+node bin/prepare -f parapet
+yarn workspace @app/parapet dev
 
 # Run tests
-yarn workspace @app/condo test
+yarn workspace @app/parapet test
 
 # Create new app
 yarn createapp
@@ -1008,7 +1008,7 @@ yarn build
 
 ## Admin Access (Local Development)
 
-After running `node bin/prepare -f condo`:
+After running `node bin/prepare -f parapet`:
 - URL: http://localhost:4006/admin/signin
-- Email: Value of `DEFAULT_TEST_ADMIN_IDENTITY` in `apps/condo/.env`
-- Password: Value of `DEFAULT_TEST_ADMIN_SECRET` in `apps/condo/.env`
+- Email: Value of `DEFAULT_TEST_ADMIN_IDENTITY` in `apps/parapet/.env`
+- Password: Value of `DEFAULT_TEST_ADMIN_SECRET` in `apps/parapet/.env`

@@ -18,7 +18,7 @@ _example.js
 codegen.yaml
 
 schema.graphql
-!apps/condo/schema.graphql
+!apps/parapet/schema.graphql
 !apps/miniapp/schema.graphql
 !apps/dev-portal-api/schema.graphql
 
@@ -56,7 +56,7 @@ ignore.*
 /bin/werf
 
 # Condo UI-kit static
-apps/condo/public/ui
+apps/parapet/public/ui
 
 # Turborepo local cache
 .turbo

@@ -47,7 +47,7 @@ const suggestionContexts = {
         [YANDEX_PROVIDER]: {},
     },
     /**
-     * @see apps/condo/domains/common/utils/serverSideAddressApi.js
+     * @see apps/parapet/domains/common/utils/serverSideAddressApi.js
      */
     serverSide: {
         [DADATA_PROVIDER]: {

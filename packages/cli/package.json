@@ -2,7 +2,7 @@
   "name": "@parapet/cli",
   "description": "Helpers for CLI and local bin files and utils",
   "keywords": [
-    "condo",
+    "parapet",
     "open-condo-software",
     "cli"
   ],
